@@ -4,6 +4,10 @@
 
 [書格新版資源集](https://www.shuge.org/collections/) · [書格舊版目錄](https://old.shuge.org/ebooks/) · [悠遊泡泡線上閱讀](https://culture.yoyopop.net/guji/shuge/) · [資料字典與查核方法](docs/DATA.md) · [資料授權](data/LICENSE.md)
 
+## 開源專案
+
+[GitHub](https://github.com/yoyopopculture/guji-catalog) 和 [Gitee](https://gitee.com/YoyoPop/guji-catalog) 同步發布同一份書目、版本對照及檢索工具。在兩站的 `main` 分支查看最新提交編號，即可核對版本。資料內容的日期和校驗值以 [snapshot.json](snapshot.json) 為準。
+
 ## 2026-12-27 快照
 
 | 層級 | 數量 | 計數單位 |
