@@ -38,6 +38,19 @@ La deuxième étape a ajouté 3 586 fichiers. Sur 310 notices en attente, 309 on
 
 Le 2026-12-28, sur 1 055 fichiers examinés, 129 (116 JPEG et 13 PDF) ont complété 10 notices existantes. Le bilan atteint 6 718 fichiers sur 13 490 (49,80 %) pour les mêmes 1 970 notices. Parmi les 6 772 fichiers exclus, 895 attendent une vérification de l’édition. Un schéma a été reclassé comme doublon. Seuls les répertoires centraux des 28 ZIP ont été contrôlés. Les 2 MP4 ne disposent que de références à une collection. Ces 30 fichiers restent exclus.
 
+Les lots initial, catalog et supplement du champ items.review_batch ont été publiés le 2026-12-27 et le lot recheck le 2026-12-28, heure de Pékin. Les notices communes à plusieurs catégories figurent dans chacune, mais une seule fois dans le total. Les ajouts aux notices existantes ne modifient pas leur nombre.
+
+| Catégorie | Notices | Fichiers avant ajout | Ajouts | Notices concernées | Fichiers actuels | Dernier ajout |
+|---|---:|---:|---:|---:|---:|---|
+| Livres anciens | 1200 | 2554 | 11 | 5 | 2565 | 2026-12-28 |
+| Manuscrits | 50 | 345 | 0 | 0 | 345 | 2026-12-27 |
+| Peintures | 437 | 2303 | 31 | 3 | 2334 | 2026-12-28 |
+| Calligraphies | 143 | 229 | 1 | 1 | 230 | 2026-12-28 |
+| Estampages | 50 | 618 | 86 | 1 | 704 | 2026-12-28 |
+| Cartes | 14 | 293 | 0 | 0 | 293 | 2026-12-27 |
+| Photographies | 88 | 280 | 0 | 0 | 280 | 2026-12-27 |
+| Total | 1970 | 6589 | 129 | 10 | 6718 | 2026-12-28 |
+
 | Notice de Shuge et auteur | Fichiers ajoutés | Catalogue |
 |---|---:|---|
 | [澄秋馆藏器拓](https://www.shuge.org/view/cheng_qiu_guan_cang_qi_ta/) · 未曾 | 86 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/12a95c58fb8772de) |

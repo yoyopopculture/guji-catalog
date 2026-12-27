@@ -38,6 +38,19 @@ Round two added 3,586 items. It cleared 309 of 310 pending records (1,692 items)
 
 On 2026-12-28 we checked 1,055 files and added 129 items (116 JPEGs and 13 PDFs) to 10 existing records. The total is 6,718 of 13,490 files (49.80%) across the same 1,970 records. Of the 6,772 remaining files, 895 await edition checks. One duplicate diagram moved to identical copies. Only the central directories of 28 ZIPs were checked. Two MP4s had collection references only. All 30 remain excluded.
 
+In Beijing time, items.review_batch values initial, catalog and supplement correspond to 2026-12-27, and recheck to 2026-12-28. Each category includes all its records. The total counts each record and item once. Adding files to existing records leaves the record count unchanged.
+
+| Category | Records | Previous items | Added items | Records affected | Current items | Last addition |
+|---|---:|---:|---:|---:|---:|---|
+| Rare books | 1200 | 2554 | 11 | 5 | 2565 | 2026-12-28 |
+| Manuscripts | 50 | 345 | 0 | 0 | 345 | 2026-12-27 |
+| Paintings | 437 | 2303 | 31 | 3 | 2334 | 2026-12-28 |
+| Calligraphy | 143 | 229 | 1 | 1 | 230 | 2026-12-28 |
+| Rubbings | 50 | 618 | 86 | 1 | 704 | 2026-12-28 |
+| Maps | 14 | 293 | 0 | 0 | 293 | 2026-12-27 |
+| Photographs | 88 | 280 | 0 | 0 | 280 | 2026-12-27 |
+| Total | 1970 | 6589 | 129 | 10 | 6718 | 2026-12-28 |
+
 | Original Shuge page and author | Added items | Catalogue |
 |---|---:|---|
 | [澄秋馆藏器拓](https://www.shuge.org/view/cheng_qiu_guan_cang_qi_ta/) · 未曾 | 86 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/12a95c58fb8772de) |
