@@ -34,3 +34,7 @@ The private GitLab repository on HomeLab is the sole publication source. Merging
 ## REQ-606　Record notes and sources
 
 Credit the writer and link to the full Shuge entry. Add searchable Chinese notes, the first approval round for each item and aggregate exclusions. Verify each batch against public items and compare each record with its offline page snapshot. All six guides refer to the same data.
+
+## REQ-608　New items and sources
+
+Reconcile evidence for each item with the live index and report only aggregates for excluded files.

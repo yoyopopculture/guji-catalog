@@ -34,3 +34,7 @@ Le dépôt GitLab privé de HomeLab est la seule source de publication. La fusio
 ## REQ-606　Résumés et sources
 
 Conserver la signature et le lien vers le texte intégral de Shuge. Ajouter les résumés chinois interrogeables, la première validation de chaque fichier et les exclusions agrégées. Comparer chaque lot aux fichiers publics et les notices aux pages archivées. Les six guides décrivent les mêmes données.
+
+## REQ-608　Ajouts et sources
+
+Comparer les justificatifs de chaque ajout avec l’index public et conserver les exclusions sous forme agrégée.

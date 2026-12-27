@@ -8,7 +8,7 @@
 
 YoyoPop place sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr) ses travaux d’organisation, de correction et d’enrichissement des notices. Dans la limite de ces droits, vous pouvez les copier, adapter et redistribuer. Citez la source, conservez le lien vers la licence et signalez les modifications. Consultez le [texte juridique](https://creativecommons.org/licenses/by/4.0/legalcode).
 
-Crédit conseillé « Notices publiques de la bibliothèque numérique Shuge (Shuge.org), compilation du catalogue Guji de YoyoPop, 2026-12-27, CC BY 4.0 ». Chaque source figure dans books.source_url. Conservez les champs pertinents et la version des données. Ne suggérez aucun soutien des institutions dépositaires, de Shuge ou de YoyoPop.
+Crédit conseillé « Notices publiques de la bibliothèque numérique Shuge (Shuge.org), compilation du catalogue Guji de YoyoPop, 2026-12-28, CC BY 4.0 ». Chaque source figure dans books.source_url. Conservez les champs pertinents et la version des données. Ne suggérez aucun soutien des institutions dépositaires, de Shuge ou de YoyoPop.
 
 - [Collection actuelle de Shuge](https://www.shuge.org/collections/) et [Ancien catalogue de Shuge](https://old.shuge.org/ebooks/) fournissent les titres, mentions de publication, lieux de conservation et autres éléments publics. Nous extrayons les champs courts, normalisons les espaces et le balisage, rapprochons les URL, distinguons dates, fichiers et lieux de production et précisons les vérifications. Les droits initiaux restent acquis à leurs titulaires.
 - [Lire sur YoyoPop](https://culture.yoyopop.net/guji/shuge/) fournit les titres affichés, classements, datations, rapprochements de fichiers et recherches. YoyoPop est indépendant de Shuge.

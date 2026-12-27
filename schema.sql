@@ -27,7 +27,10 @@ CREATE TABLE items(
  id TEXT PRIMARY KEY NOT NULL, book_id TEXT NOT NULL REFERENCES books, group_id TEXT NOT NULL,
  format TEXT NOT NULL CHECK(format IN ('pdf','jpeg','png','tiff')),
  bytes INTEGER NOT NULL CHECK(bytes>0), item_period TEXT NOT NULL,
- review_batch TEXT NOT NULL CHECK(review_batch IN ('initial','catalog','supplement'))
+ review_batch TEXT NOT NULL CHECK(review_batch IN ('initial','catalog','supplement','recheck')),
+ review_evidence TEXT,
+ CHECK((review_batch='recheck' AND review_evidence IS NOT NULL AND length(trim(review_evidence))>0)
+    OR (review_batch<>'recheck' AND review_evidence IS NULL))
 );
 CREATE INDEX by_title ON books(title);
 CREATE INDEX by_original_title ON books(source_title);
@@ -43,5 +46,5 @@ CREATE VIEW bibliography AS
 CREATE VIEW review AS SELECT * FROM bibliography WHERE flags<>'' OR status='source_only';
 CREATE VIEW item_origins AS
  SELECT i.id AS item_id,i.book_id,i.group_id,i.format,i.bytes,i.item_period,p.sequence,p.scope,p.country,
- p.period,p.edition_date,p.event,p.evidence,i.review_batch
+ p.period,p.edition_date,p.event,p.evidence,i.review_batch,i.review_evidence
  FROM items i JOIN production p ON (p.book_id=i.book_id AND p.group_id=i.group_id);

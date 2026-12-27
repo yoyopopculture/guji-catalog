@@ -8,7 +8,7 @@
 
 YoyoPopによる書誌の編集、校訂、追補には [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) を適用します。該当する権利の範囲で複製、改変、再配布できます。出典とライセンスへのリンクを残し、変更を明記してください。[法的条文](https://creativecommons.org/licenses/by/4.0/legalcode) を参照してください。
 
-推奨表示は「書格数字図書館（Shuge.org）公開書誌、YoyoPop古典籍データベース編、2026-12-27、CC BY 4.0」です。各出典は books.source_url にあります。関連項目とデータ版を残し、所蔵機関、書格、YoyoPopによる推奨を示唆しないでください。
+推奨表示は「書格数字図書館（Shuge.org）公開書誌、YoyoPop古典籍データベース編、2026-12-28、CC BY 4.0」です。各出典は books.source_url にあります。関連項目とデータ版を残し、所蔵機関、書格、YoyoPopによる推奨を示唆しないでください。
 
 - [書格の新コレクション](https://www.shuge.org/collections/) と [書格の旧目録](https://old.shuge.org/ebooks/) は題名、出版、所蔵などの公開記録の出典です。短い項目を抽出し、空白とマークアップを整え、新旧URLを照合し、年代、資料、制作地を分離して確認状況を追記しました。元の権利は各権利者に帰属します。
 - [YoyoPopで閲覧](https://culture.yoyopop.net/guji/shuge/) は表示名、分類、年代、資料の照合と考証を提供します。書格とは独立した運営です。

@@ -8,7 +8,7 @@
 
 悠遊泡泡對本專案自行編排、校訂及補充的書目資料，採用 [CC BY 4.0 國際署名](https://creativecommons.org/licenses/by/4.0/deed.zh-hant) 授權。在權利適用範圍內，歡迎複製、改作和再發布，請保留來源、授權連結並標明修改。參見[完整法律文本](https://creativecommons.org/licenses/by/4.0/legalcode.zh-hant)。
 
-建議署名為「書格數字圖書館（Shuge.org）公開著錄，悠遊泡泡古籍資料庫整理，2026-12-27，CC BY 4.0」。逐條來源保留在 books.source_url。再利用時請保留相應欄位和資料版本，勿暗示館藏機構、書格或悠遊泡泡為使用者背書。
+建議署名為「書格數字圖書館（Shuge.org）公開著錄，悠遊泡泡古籍資料庫整理，2026-12-28，CC BY 4.0」。逐條來源保留在 books.source_url。再利用時請保留相應欄位和資料版本，勿暗示館藏機構、書格或悠遊泡泡為使用者背書。
 
 - [書格資源集](https://www.shuge.org/collections/)及[舊版書目](https://old.shuge.org/ebooks/)提供公開題名、出版資訊、館藏等著錄。本專案摘取短欄位，調整空白與標記，對照新舊網址，拆分年代、原件和製作地，補充查核狀態。原始資料各自保留原有權利。
 - [悠遊泡泡古籍數字資源](https://culture.yoyopop.net/guji/shuge/)提供本站題名、分類、年代、原件對照與考訂。本站與書格各自獨立運作。

@@ -125,3 +125,21 @@ git ls-remote https://gitee.com/YoyoPop/guji-catalog.git HEAD refs/heads/main
 | **한국어** | 서격 작성자와 전문 링크를 표시하고 중국어 설명 검색, 파일별 최초 승인 단계, 미공개 통계를 추가합니다. 공개 자료와 각 단계를 대조하고 저장된 페이지와 서지를 개별 확인합니다. 6개 언어의 안내는 같은 데이터를 사용합니다. |
 | **English** | Credit the writer and link to the full Shuge entry. Add searchable Chinese notes, the first approval round for each item and aggregate exclusions. Verify each batch against public items and compare each record with its offline page snapshot. All six guides refer to the same data. |
 | **Français** | Conserver la signature et le lien vers le texte intégral de Shuge. Ajouter les résumés chinois interrogeables, la première validation de chaque fichier et les exclusions agrégées. Comparer chaque lot aux fichiers publics et les notices aux pages archivées. Les six guides décrivent les mêmes données. |
+
+| 15 | DESIGN |
+| --- | --- |
+| **简体中文** | REQ-608　补件及来源 |
+| **繁體中文** | REQ-608　補件及來源 |
+| **日本語** | REQ-608　追加資料と出典 |
+| **한국어** | REQ-608　추가 자료 및 출처 |
+| **English** | REQ-608　New items and sources |
+| **Français** | REQ-608　Ajouts et sources |
+
+| 16 | DESIGN |
+| --- | --- |
+| **简体中文** | 复核批次按逐件核准依据与线上索引对账，保留未开放汇总。 |
+| **繁體中文** | 復核批次按逐件核准依據與線上索引對帳，保留未開放彙總。 |
+| **日本語** | 資料ごとの根拠と公開索引を照合し、未公開分は集計のみとします。 |
+| **한국어** | 자료별 근거를 공개 색인과 대조하며 미공개 자료는 통계만 남깁니다. |
+| **English** | Reconcile evidence for each item with the live index and report only aggregates for excluded files. |
+| **Français** | Comparer les justificatifs de chaque ajout avec l’index public et conserver les exclusions sous forme agrégée. |

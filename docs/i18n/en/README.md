@@ -14,34 +14,53 @@ Start with a catalogue record to compare when and where different editions were 
 
 [GitHub](https://github.com/yoyopopculture/guji-catalog) and [Gitee](https://gitee.com/YoyoPop/guji-catalog) publish identical records, edition comparisons and search tools. Compare the latest commit IDs on `main`. See [snapshot.json](../../../snapshot.json) for the data date and checksums.
 
-## Snapshot of 27 December 2026
+## Snapshot of 28 December 2026
 
 | Level | Count | Counting rule |
 | --- | ---: | --- |
 | Listings | 2,246 | 774 across 65 new pages and 1,472 across 165 old pages, including repeated entries |
 | Distinct records | 2,015 | By canonical URL. Of 774 new and 1,464 old records, 223 occur in both |
 | Matched sets | 1,970 | At least one approved item per set. The other 45 records have public metadata only |
-| Description groups | 2,142 | Grouped by edition and production details, with 2,147 statements of origin or publication |
-| Digital items | 6,589 | 3,852 PDFs, 2,602 JPEGs, 99 TIFFs and 36 PNGs |
+| Description groups | 2,153 | Grouped by edition and production details, with 2,158 statements of origin or publication |
+| Digital items | 6,718 | 3,865 PDFs, 2,718 JPEGs, 99 TIFFs and 36 PNGs |
 
 A shared title does not establish identity. [《史記》](https://www.shuge.org/view/song_ben_shi_ji/) dates to the Western Han, while the recorded printing dates to the Qingyuan era of the Southern Song. [《毛詩品物圖考》](https://www.shuge.org/view/mao_shi_pin_wu_tu_kao/) has separate groups for Qing China and Edo Japan. [《天龍山石窟》](https://www.shuge.org/view/tian_long_shan_shi_ku/) distinguishes the age of the caves, the photographic exposure and the album publication year.
 
 ## Coverage and review rounds
 
+### First three rounds
+
 All 2,015 distinct public Shuge records are included. Of these, 1,970 (97.77%) have at least one approved item and 45 have metadata only. Of 13,490 inventoried files, cumulative approvals rose from 1,034 (7.66%) to 4,620 (34.25%) and then 6,589 (48.84%). Derivatives and system files count toward the denominator, so the percentage cannot measure completeness of works.
 
 Round two added 3,586 items. It cleared 309 of 310 pending records (1,692 items), added 1,197 from the old catalogue (1,875 items) and supplemented initial records with 19 items. Round three added 1,969 items (1,909 JPEG, 54 PDF, 6 TIFF) to 62 existing records. The number of matched records stayed constant. Of 8,870 pending files, 6,901 remain. The dataset distributes metadata for approved files only.
 
-[Files outside the public collection](https://culture.yoyopop.net/guji/shuge/?info=restricted) · Each file has one primary reason. Of these, 361 are withheld or restricted, 1,581 unclassified and 4,959 fall into the seven groups below.
+### Fourth review
+
+On 2026-12-28 we checked 1,055 files and added 129 items (116 JPEGs and 13 PDFs) to 10 existing records. The total is 6,718 of 13,490 files (49.80%) across the same 1,970 records. Of the 6,772 remaining files, 895 await edition checks. One duplicate diagram moved to identical copies. Only the central directories of 28 ZIPs were checked. Two MP4s had collection references only. All 30 remain excluded.
+
+| Original Shuge page and author | Added items | Catalogue |
+|---|---:|---|
+| [澄秋馆藏器拓](https://www.shuge.org/view/cheng_qiu_guan_cang_qi_ta/) · 未曾 | 86 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/12a95c58fb8772de) |
+| [乾隆南巡驻跸图](https://old.shuge.org/ebook/qian-long-nan-xun-zhu-bi-tu/) · 未曾 | 23 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/6ab79554107903b0) |
+| [耕织图系列](https://old.shuge.org/ebook/geng-zhi-tu/) · 未曾 | 7 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/f346c4167df5412d) |
+| [自杭州行宫游西湖道里图说](https://old.shuge.org/ebook/zi-hangzhou-you-xihu/) · 未曾 | 5 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/62e27865894fccd1) |
+| [北京老地图系列](https://old.shuge.org/ebook/map-of-beijing/) · 未曾 | 2 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2391358f080bbabc) |
+| [合乐图卷](https://old.shuge.org/ebook/he-yue-tu-juan/) · 未曾 | 2 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2cd56af755f7d489) |
+| [中国自然历史绘画](https://old.shuge.org/ebook/natural-history-of-china/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d0454720aab81f04) |
+| [新镌全像孙庞斗志演义](https://old.shuge.org/ebook/sun-pang-dou-zhi-yan-yi/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9f2c49adc90c742f) |
+| [西湖志纂](https://www.shuge.org/view/xi_hu_zhi_zuan/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/03720c21f0661c73) |
+| [龙门二十品](https://old.shuge.org/ebook/longmen-er-shi-pin/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/960405a63d3c0859) |
+
+[Files outside the public collection](https://culture.yoyopop.net/guji/shuge/?info=restricted) · Each file has one primary reason. Of these, 361 are withheld or restricted, 1,581 unclassified and 4,830 fall into the seven groups below.
 
 | Reason | Files | Next check |
 | --- | ---: | --- |
-| Related record, file or edition pending | 1,025 | Prioritize edition, volume, image order, dimensions and size (215 PDFs and 810 images) |
+| Related record, file or edition pending | 895 | Prioritize edition, volume, image order, dimensions and size (202 PDFs and 693 images) |
 | Archives and video | 30 | Inspect 28 ZIP contents and check provenance and rights for 2 MP4s |
 | Same title as an unpublished entry | 1,375 | Verify edition, holding institution and publication status |
 | Berkeley rubbings | 1,415 | Check each accession number, publication evidence and terms |
 | Monochrome and mobile derivatives | 1,046 | Identify separately only when provenance and permissions are clear |
-| Identical copies | 32 | Link to existing records without double counting |
+| Identical copies | 33 | Link to existing records without double counting |
 | System, index and documentation files | 36 | Retain for administration |
 
 Candidates still need approval. Only aggregate figures are provided for these files. Individual records and downloads are excluded.

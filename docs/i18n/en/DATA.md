@@ -21,13 +21,13 @@ books.category, era and subjects record type, classification period and topics. 
 
 work_label and work_period describe composition, creation or the photographed subject. item_label and item_period date the edition, rubbing or exposure. dating_note records the evidence. See production.event for photographic publication, which may differ from exposure. An author's lifetime, preface, colophon, accession or upload date alone cannot date the work.
 
-Of 1,970 sets, 359 have a period for the work or subject, 1,763 have at least one dated item, 322 have both and 170 have neither. Periods are available for 5,908 items and may be approximate dates, intervals or reign eras.
+Of 1,970 sets, 359 have a period for the work or subject, 1,764 have at least one dated item, 322 have both and 169 have neither. Periods are available for 6,032 items and may be approximate dates, intervals or reign eras.
 
 ## Matching procedure
 
 1. Collect public listings from 65 current and 165 earlier pages. Check old links to new.shuge.org on www.shuge.org. Verify redirects for 《東都事略》 and 《宣大山西三鎮圖說》 separately. Preserve the original links in listings. Merge identical canonical URLs only.
 2. Compare canonical links and titles on 2,015 detail pages. Extract short fields, strip HTML, selected notes and excess whitespace, and retain title variants. The catalogue and detail pages may reflect different moments.
-3. Compare IDs, sources, periods and approved sets to the public reader. Check file presence, size, modification time to the second and signature within the first 1,024 bytes read-only. Do not export physical paths, timestamps, filenames or private lists. All 6,589 matched.
+3. Shuge pages were captured on 2026-12-27. The 6,589 previously checked items are retained, and 129 additions were inspected read-only. This did not verify every page. The dataset contains metadata and sources. It excludes originals and individual records for withheld files.
 4. Item IDs use a short digest of book_id and the public attachment ID. Group IDs combine book_id and sorted public attachment IDs in a short digest. Regrouping can change IDs. Several editions may share a record. A group need not represent a distinct physical edition.
 5. For 45 sources without approved matches, generate no reader links, items or inferred dates. These sources may be public and may relate to other records.
 
@@ -40,8 +40,8 @@ Of 1,970 sets, 359 have a period for the work or subject, 1,763 have at least on
 | redirect | Verified redirect | 2 |
 | same_title | Same title at different canonical URLs | 77 |
 | work_unknown | Work or subject date unresolved | 1,611 |
-| item_unknown | At least one item lacks a date | 237 |
-| multiple_groups | Multiple edition groups for a single record | 116 |
+| item_unknown | At least one item lacks a date | 239 |
+| multiple_groups | Multiple edition groups for a single record | 119 |
 
 bibliography summarises records. review contains flagged and source-only records. item_origins joins each item to production statements and repeats items when a group has multiple statements. Count files and bytes directly from items.
 
@@ -51,10 +51,10 @@ For a fresh comparison save lawfully obtained HTML snapshots in a separate direc
 
 YoyoPop generates Chinese description notes offline from public Shuge pages. They identify terms in the introduction, related titles, physical clues and matched items. A mention does not establish subject classification. Quantities can concern other editions. source_keywords combines page keywords and categories. source_features records clues about extent, binding or materials for 1,134 records. See source_url for the complete introduction and images.
 
-All 2,015 records have notes, keywords and a source_byline crediting the page writer, distinct from the creators in responsibility. items.review_batch marks first approval in the initial, catalog or supplement round. The coverage section of snapshot.json lists additions and reasons for withholding. Revised 2026-12-28 using the original snapshot.
+All 2,015 records have notes, keywords and a source_byline crediting the page writer, distinct from the creators in responsibility. First approval is labelled initial, catalog, supplement or recheck. For the fourth round, items.review_evidence gives the relevant checks on title, edition, sequence, dimensions, file size and PDF image structure. Join book_id to books.id for source_title, source_byline and source_url. Cite the page writer 未曾 and the YoyoPop revision. Adding files can change group_id. Match individual items across releases by id.
 
 ```sql
 SELECT review_batch, COUNT(*) AS files, COUNT(DISTINCT book_id) AS records
 FROM items GROUP BY review_batch
-ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 ELSE 3 END;
+ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 WHEN 'supplement' THEN 3 ELSE 4 END;
 ```

@@ -14,34 +14,53 @@
 
 [GitHub](https://github.com/yoyopopculture/guji-catalog) 和 [Gitee](https://gitee.com/YoyoPop/guji-catalog) 同步发布同一份书目、版本对照及检索工具。在两站的 `main` 分支查看最新提交编号，即可核对版本。数据内容的日期和校验值以 [snapshot.json](../../../snapshot.json) 为准。
 
-## 2026-12-27 快照
+## 2026-12-28 快照
 
 | 层级 | 数量 | 计数单位 |
 | --- | ---: | --- |
 | 目录条目 | 2,246 | 新版 65 页 774 条，旧版 165 页 1,472 条，含重复索引 |
 | 独立著录 | 2,015 | 规范网址去重。新版 774 条，旧版 1,464 条，其中 223 条重叠 |
 | 已对照原件 | 1,970 | 每套至少有一件核准原件。其余 45 条仅有公开书目 |
-| 著录分组 | 2,142 | 依照原件的版本与制作信息分组，含 2,147 笔制作地或出版记载 |
-| 数字原件 | 6,589 | PDF 3,852 件、JPEG 2,602 件、TIFF 99 件、PNG 36 件 |
+| 著录分组 | 2,153 | 依照原件的版本与制作信息分组，含 2,158 笔制作地或出版记载 |
+| 数字原件 | 6,718 | PDF 3,865 件、JPEG 2,718 件、TIFF 99 件、PNG 36 件 |
 
 同名不代表同一著录。例见[《史记》](https://www.shuge.org/view/song_ben_shi_ji/)，原著属西汉，所录版本为南宋庆元年间刊本。[《毛诗品物图考》](https://www.shuge.org/view/mao_shi_pin_wu_tu_kao/)包含中国清代与日本江户时代两组，[《天龙山石窟》](https://www.shuge.org/view/tian_long_shan_shi_ku/)分列石窟年代、拍摄时间和影集出版年。
 
 ## 开放度与核准批次
 
+### 前三轮核准记录
+
 按书格详情页去重，2,015 条公开著录全部收录，1,970 条能对应至少一件核准原件（97.77%），45 条仅有书目。以盘点的 13,490 个普通文件为分母，三轮累计核准 1,034 件（7.66%）、4,620 件（34.25%）、6,589 件（48.84%）。分母包含衍生版和系统文件，不能用这个比例衡量藏书完整度。
 
 第二轮新增 3,586 件。原待核 310 套中核准 309 套、1,692 件，旧版新增 1,197 套、1,875 件，首轮书目补齐 19 件。第三轮在既有 62 套下新增 1,969 件（1,909 JPEG、54 PDF、6 TIFF），套数未变。原待核 8,870 件扣除该批后余 6,901 件。数据集只提供这些核准原件的元数据。
 
-[未开放资源](https://culture.yoyopop.net/guji/shuge/?info=restricted) · 每件只计一个主因。未公布或受限 361 件，未分类 1,581 件，其他未开放 4,959 件。后者细分如下。
+### 第四轮逐件复核
+
+2026-12-28 复核 1,055 件，10 套已有书目新增 129 件（116 张 JPEG、13 份 PDF）。累计核准 6,718 / 13,490 件（49.80%），1,970 套不变，仍有 6,772 件未开放。待核版本剩 895 件，一份相同图解转入重复项。28 个 ZIP 只查到中央目录，2 个 MP4 只有相关馆藏线索，均未开放。
+
+| 书格原页及撰稿人 | 新增件数 | 站内书目 |
+|---|---:|---|
+| [澄秋馆藏器拓](https://www.shuge.org/view/cheng_qiu_guan_cang_qi_ta/) · 未曾 | 86 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/12a95c58fb8772de) |
+| [乾隆南巡驻跸图](https://old.shuge.org/ebook/qian-long-nan-xun-zhu-bi-tu/) · 未曾 | 23 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/6ab79554107903b0) |
+| [耕织图系列](https://old.shuge.org/ebook/geng-zhi-tu/) · 未曾 | 7 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/f346c4167df5412d) |
+| [自杭州行宫游西湖道里图说](https://old.shuge.org/ebook/zi-hangzhou-you-xihu/) · 未曾 | 5 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/62e27865894fccd1) |
+| [北京老地图系列](https://old.shuge.org/ebook/map-of-beijing/) · 未曾 | 2 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2391358f080bbabc) |
+| [合乐图卷](https://old.shuge.org/ebook/he-yue-tu-juan/) · 未曾 | 2 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2cd56af755f7d489) |
+| [中国自然历史绘画](https://old.shuge.org/ebook/natural-history-of-china/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d0454720aab81f04) |
+| [新镌全像孙庞斗志演义](https://old.shuge.org/ebook/sun-pang-dou-zhi-yan-yi/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9f2c49adc90c742f) |
+| [西湖志纂](https://www.shuge.org/view/xi_hu_zhi_zuan/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/03720c21f0661c73) |
+| [龙门二十品](https://old.shuge.org/ebook/longmen-er-shi-pin/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/960405a63d3c0859) |
+
+[未开放资源](https://culture.yoyopop.net/guji/shuge/?info=restricted) · 每件只计一个主因。未公布或受限 361 件，未分类 1,581 件，其他未开放 4,830 件。后者细分如下。
 
 | 原因 | 件数 | 核对建议 |
 | --- | ---: | --- |
-| 已有相关公开书目，文件或版本未核准 | 1,025 | 优先对照版本、卷次、图序、尺寸和大小（215 PDF、810 张图像） |
+| 已有相关公开书目，文件或版本未核准 | 895 | 优先对照版本、卷次、图序、尺寸和大小（202 PDF、693 张图像） |
 | 压缩包或视频 | 30 | 逐个核查 28 个 ZIP 的内容与 2 个 MP4 的来源和权利 |
 | 与未发布目录同名 | 1,375 | 比对版次和馆藏，确认是否同一版本及是否已公布 |
 | 伯克利拓片 | 1,415 | 逐幅核对馆藏号、公布证据和使用条件 |
 | 黑白及手机衍生版 | 1,046 | 只在来源与权限明确时单列辅助版本 |
-| 重复原件 | 32 | 关联现有记录，避免重计 |
+| 重复原件 | 33 | 关联现有记录，避免重计 |
 | 系统、索引及说明文件 | 36 | 保留为管理资料 |
 
 候选数量不代表已获准开放。未开放部分只发布汇总，不提供逐件清单或下载链接。

@@ -24,12 +24,12 @@
 
 | 03 | RIGHTS |
 | --- | --- |
-| **简体中文** | 建议署名为「书格数字图书馆（Shuge.org）公开著录，悠游泡泡古籍资料库整理，2026-12-27，CC BY 4.0」。逐条来源保留在 books.source_url。再利用时请保留相应字段和资料版本，勿暗示馆藏机构、书格或悠游泡泡为用户背书。 |
-| **繁體中文** | 建議署名為「書格數字圖書館（Shuge.org）公開著錄，悠遊泡泡古籍資料庫整理，2026-12-27，CC BY 4.0」。逐條來源保留在 books.source_url。再利用時請保留相應欄位和資料版本，勿暗示館藏機構、書格或悠遊泡泡為使用者背書。 |
-| **日本語** | 推奨表示は「書格数字図書館（Shuge.org）公開書誌、YoyoPop古典籍データベース編、2026-12-27、CC BY 4.0」です。各出典は books.source_url にあります。関連項目とデータ版を残し、所蔵機関、書格、YoyoPopによる推奨を示唆しないでください。 |
-| **한국어** | 권장 표기는 “서격 디지털 도서관(Shuge.org) 공개 서지, YoyoPop 고문헌 데이터베이스 편집, 2026-12-27, CC BY 4.0”입니다. 각 출처는 books.source_url 에 있습니다. 관련 필드와 데이터 버전을 보존하고 소장 기관, 서격, YoyoPop이 이용자를 보증하는 듯한 표현을 피하세요. |
-| **English** | Suggested credit “Public records from Shuge Digital Library (Shuge.org), compiled by YoyoPop Guji Catalog, 2026-12-27, CC BY 4.0”. Keep books.source_url for each record, relevant fields and the data version. Avoid implying endorsement by a holding institution, Shuge or YoyoPop. |
-| **Français** | Crédit conseillé « Notices publiques de la bibliothèque numérique Shuge (Shuge.org), compilation du catalogue Guji de YoyoPop, 2026-12-27, CC BY 4.0 ». Chaque source figure dans books.source_url. Conservez les champs pertinents et la version des données. Ne suggérez aucun soutien des institutions dépositaires, de Shuge ou de YoyoPop. |
+| **简体中文** | 建议署名为「书格数字图书馆（Shuge.org）公开著录，悠游泡泡古籍资料库整理，2026-12-28，CC BY 4.0」。逐条来源保留在 books.source_url。再利用时请保留相应字段和资料版本，勿暗示馆藏机构、书格或悠游泡泡为用户背书。 |
+| **繁體中文** | 建議署名為「書格數字圖書館（Shuge.org）公開著錄，悠遊泡泡古籍資料庫整理，2026-12-28，CC BY 4.0」。逐條來源保留在 books.source_url。再利用時請保留相應欄位和資料版本，勿暗示館藏機構、書格或悠遊泡泡為使用者背書。 |
+| **日本語** | 推奨表示は「書格数字図書館（Shuge.org）公開書誌、YoyoPop古典籍データベース編、2026-12-28、CC BY 4.0」です。各出典は books.source_url にあります。関連項目とデータ版を残し、所蔵機関、書格、YoyoPopによる推奨を示唆しないでください。 |
+| **한국어** | 권장 표기는 “서격 디지털 도서관(Shuge.org) 공개 서지, YoyoPop 고문헌 데이터베이스 편집, 2026-12-28, CC BY 4.0”입니다. 각 출처는 books.source_url 에 있습니다. 관련 필드와 데이터 버전을 보존하고 소장 기관, 서격, YoyoPop이 이용자를 보증하는 듯한 표현을 피하세요. |
+| **English** | Suggested credit “Public records from Shuge Digital Library (Shuge.org), compiled by YoyoPop Guji Catalog, 2026-12-28, CC BY 4.0”. Keep books.source_url for each record, relevant fields and the data version. Avoid implying endorsement by a holding institution, Shuge or YoyoPop. |
+| **Français** | Crédit conseillé « Notices publiques de la bibliothèque numérique Shuge (Shuge.org), compilation du catalogue Guji de YoyoPop, 2026-12-28, CC BY 4.0 ». Chaque source figure dans books.source_url. Conservez les champs pertinents et la version des données. Ne suggérez aucun soutien des institutions dépositaires, de Shuge ou de YoyoPop. |
 
 | 04 | RIGHTS |
 | --- | --- |

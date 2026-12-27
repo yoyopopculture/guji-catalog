@@ -21,13 +21,13 @@ books.category、era、subjects 为类型、分类分期和主题。新版依标
 
 work_label、work_period 描述成书、创作或所摄对象的年代。item_label、item_period 描述本版制作、拓印或拍摄年代。dating_note 记录判读依据。影像的出版年见 production.event，不以出版年替代拍摄年。不要把作者生卒、序跋、馆藏登记或上网日期直接当成作品年。
 
-1,970 套中，359 套可列作品或对象分期，1,763 套至少一件可列本件年代，两者兼有 322 套，两栏均待考 170 套。共有 5,908 件原件可列本件分期。「可列分期」涵盖约年、时段及年号，不代表精确年份。
+1,970 套中，359 套可列作品或对象分期，1,764 套至少一件可列本件年代，两者兼有 322 套，两栏均待考 169 套。共有 6,032 件原件可列本件分期。「可列分期」涵盖约年、时段及年号，不代表精确年份。
 
 ## 对照方式
 
 1. 汇总书格新版 65 页、旧版 165 页的公开条目。旧站指向 new.shuge.org 的链接改用 www.shuge.org 核对。另核实《东都事略》与《宣大山西三镇图说》两条重定向，原链接保留于 listings。相同规范网址合并索引，仅同名不合并。
 2. 对照 2,015 个详情页的 canonical 和题名。仅提取简短著录字段，去除 HTML、部分注释与多余空白，保留异题。编目快照与页面可能有时间差。
-3. 以站内公开详情逐套比对书目标识符、来源、分期和核准原件集合。以唯读方式逐件确认文件、大小、秒级修改时间与前 1,024 字节格式签名，不导出实体路径、时间戳、原始文件名或私人清单。6,589 件全数符合。
+3. 书格详情快照采集于 2026-12-27。原有 6,589 件已核验，新增 129 件经只读检查，未逐页鉴定内容。资料库保留元数据与出处，不分发原件或未核准明细。
 4. 原件 ID 由 book_id 和公开附件 ID 组合后取短摘要。著录组由 book_id 及组内公开附件 ID 排序组合后取短摘要。分组改变时 ID 可能改变。多版共用一条书目，著录组不等于独立的物理版本。
 5. 对无核准对照的 45 笔来源不生成阅读网址、原件或推定年代。此状态并不表示来源未公开，也不表示与另一条已收书目无关。
 
@@ -40,8 +40,8 @@ work_label、work_period 描述成书、创作或所摄对象的年代。item_la
 | redirect | 确认重定向 | 2 |
 | same_title | 同题名但规范网址不同 | 77 |
 | work_unknown | 作品或对象年代待考 | 1,611 |
-| item_unknown | 至少一件本件年代待考 | 237 |
-| multiple_groups | 同一书目有多组版本著录 | 116 |
+| item_unknown | 至少一件本件年代待考 | 239 |
+| multiple_groups | 同一书目有多组版本著录 | 119 |
 
 bibliography 按书目汇总，review 收录带标记或仅有来源的记录，item_origins 将原件与对应制作著录连接。一组多笔制作记载时，item_origins 会重复出现同一原件，容量和件数请直接查 items。
 
@@ -51,10 +51,10 @@ bibliography 按书目汇总，review 收录带标记或仅有来源的记录，
 
 description 是悠游泡泡按书格公开详情离线自动编写的中文检索提要，含原介绍出现的词语、相关题名、形制线索和本库对照情况。词语出现不等于主题判定，数字可能涉及其他版本。source_keywords 来自网页关键词及分类标签，source_features 记录数量、装帧或材料线索（1,134 条有记录）。原文和图片请查 source_url。
 
-2,015 条均有提要、检索词和原页撰稿人 source_byline。书格撰稿人与古籍责任人 responsibility 分开记录。items.review_batch 表示首次核准，initial、catalog、supplement 分别为三轮。snapshot.json 的 coverage 记录各轮增量及未开放原因。原始快照日期保留，修订于 2026-12-28。
+2,015 条均有提要、检索词和原页撰稿人 source_byline。书格撰稿人与古籍责任人 responsibility 分开记录。 四轮首次核准批次依次是 initial、catalog、supplement 和 recheck。第四轮核对题名、版本、分幅顺序、像素、容量及相关 PDF 的图像结构，items.review_evidence 记录各补件的核准依据。按 book_id 关联 books 的 source_title、source_byline 和 source_url，引用原页撰稿人未曾及悠游泡泡整理版本。新增同版附件后 group_id 可能变化，跨版本请用原件 id 对照。
 
 ```sql
 SELECT review_batch, COUNT(*) AS files, COUNT(DISTINCT book_id) AS records
 FROM items GROUP BY review_batch
-ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 ELSE 3 END;
+ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 WHEN 'supplement' THEN 3 ELSE 4 END;
 ```

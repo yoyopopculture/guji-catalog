@@ -14,34 +14,53 @@
 
 [GitHub](https://github.com/yoyopopculture/guji-catalog) et [Gitee](https://gitee.com/YoyoPop/guji-catalog) diffusent les mêmes notices, correspondances entre éditions et outils de recherche. Comparez les identifiants des derniers commits de `main`. La date et les sommes de contrôle des données figurent dans [snapshot.json](../../../snapshot.json).
 
-## État au 27 décembre 2026
+## État au 28 décembre 2026
 
 | Niveau | Nombre | Mode de calcul |
 | --- | ---: | --- |
 | Entrées du catalogue | 2,246 | 774 sur 65 pages du nouveau site et 1 472 sur 165 pages de l’ancien, doublons compris |
 | Notices distinctes | 2,015 | Dédoublonnage par URL canonique. Les 774 nouvelles et 1 464 anciennes notices en ont 223 en commun |
 | Ensembles rapprochés | 1,970 | Au moins un fichier autorisé par ensemble. Les 45 autres notices ne contiennent que des métadonnées publiques |
-| Groupes de description | 2,142 | Par édition et caractéristiques de production, avec 2 147 mentions de provenance ou de publication |
-| Fichiers numériques | 6,589 | 3 852 PDF, 2 602 JPEG, 99 TIFF et 36 PNG |
+| Groupes de description | 2,153 | Par édition et caractéristiques de production, avec 2 158 mentions de provenance ou de publication |
+| Fichiers numériques | 6,718 | 3 865 PDF, 2 718 JPEG, 99 TIFF et 36 PNG |
 
 Un même titre peut désigner plusieurs notices. [《史記》](https://www.shuge.org/view/song_ben_shi_ji/) remonte aux Han occidentaux, mais l’édition décrite fut imprimée sous les Song du Sud, durant l’ère Qingyuan. [《毛詩品物圖考》](https://www.shuge.org/view/mao_shi_pin_wu_tu_kao/) distingue la Chine des Qing du Japon d’Edo. [《天龍山石窟》](https://www.shuge.org/view/tian_long_shan_shi_ku/) sépare la datation des grottes, celle des prises de vue et l’année de publication de l’album.
 
 ## Couverture et étapes de vérification
 
+### Trois premières étapes
+
 Les 2 015 notices publiques distinctes de Shuge sont incluses. Parmi elles, 1 970 (97,77 %) ont au moins un fichier approuvé et 45 se limitent à la notice. Sur 13 490 fichiers recensés, le cumul est passé de 1 034 (7,66 %) à 4 620 (34,25 %), puis à 6 589 (48,84 %). Le dénominateur comprend les dérivés et les fichiers système. Il ne mesure pas si les œuvres sont complètes.
 
 La deuxième étape a ajouté 3 586 fichiers. Sur 310 notices en attente, 309 ont été retenues (1 692 fichiers), auxquelles s’ajoutent 1 197 notices de l’ancien catalogue (1 875 fichiers) et 19 compléments aux notices initiales. La troisième a ajouté 1 969 fichiers (1 909 JPEG, 54 PDF, 6 TIFF) à 62 notices existantes, sans augmenter leur nombre. Sur 8 870 fichiers en attente, il en reste 6 901. Seules les métadonnées des fichiers approuvés sont diffusées.
 
-[Ressources non ouvertes](https://culture.yoyopop.net/guji/shuge/?info=restricted) · Un motif principal est attribué à chaque fichier. On compte 361 fichiers non publiés ou restreints, 1 581 non classés et 4 959 autres répartis comme suit.
+### Quatrième vérification
+
+Le 2026-12-28, sur 1 055 fichiers examinés, 129 (116 JPEG et 13 PDF) ont complété 10 notices existantes. Le bilan atteint 6 718 fichiers sur 13 490 (49,80 %) pour les mêmes 1 970 notices. Parmi les 6 772 fichiers exclus, 895 attendent une vérification de l’édition. Un schéma a été reclassé comme doublon. Seuls les répertoires centraux des 28 ZIP ont été contrôlés. Les 2 MP4 ne disposent que de références à une collection. Ces 30 fichiers restent exclus.
+
+| Notice de Shuge et auteur | Fichiers ajoutés | Catalogue |
+|---|---:|---|
+| [澄秋馆藏器拓](https://www.shuge.org/view/cheng_qiu_guan_cang_qi_ta/) · 未曾 | 86 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/12a95c58fb8772de) |
+| [乾隆南巡驻跸图](https://old.shuge.org/ebook/qian-long-nan-xun-zhu-bi-tu/) · 未曾 | 23 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/6ab79554107903b0) |
+| [耕织图系列](https://old.shuge.org/ebook/geng-zhi-tu/) · 未曾 | 7 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/f346c4167df5412d) |
+| [自杭州行宫游西湖道里图说](https://old.shuge.org/ebook/zi-hangzhou-you-xihu/) · 未曾 | 5 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/62e27865894fccd1) |
+| [北京老地图系列](https://old.shuge.org/ebook/map-of-beijing/) · 未曾 | 2 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2391358f080bbabc) |
+| [合乐图卷](https://old.shuge.org/ebook/he-yue-tu-juan/) · 未曾 | 2 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2cd56af755f7d489) |
+| [中国自然历史绘画](https://old.shuge.org/ebook/natural-history-of-china/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d0454720aab81f04) |
+| [新镌全像孙庞斗志演义](https://old.shuge.org/ebook/sun-pang-dou-zhi-yan-yi/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9f2c49adc90c742f) |
+| [西湖志纂](https://www.shuge.org/view/xi_hu_zhi_zuan/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/03720c21f0661c73) |
+| [龙门二十品](https://old.shuge.org/ebook/longmen-er-shi-pin/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/960405a63d3c0859) |
+
+[Ressources non ouvertes](https://culture.yoyopop.net/guji/shuge/?info=restricted) · Un motif principal est attribué à chaque fichier. On compte 361 fichiers non publiés ou restreints, 1 581 non classés et 4 830 autres répartis comme suit.
 
 | Motif | Fichiers | Vérification proposée |
 | --- | ---: | --- |
-| Notice associée, fichier ou édition en attente | 1 025 | Comparer en priorité édition, volume, ordre, dimensions et taille (215 PDF et 810 images) |
+| Notice associée, fichier ou édition en attente | 895 | Comparer en priorité édition, volume, ordre, dimensions et taille (202 PDF et 693 images) |
 | Archives et vidéos | 30 | Examiner le contenu des 28 ZIP et vérifier la provenance et les droits des 2 MP4 |
 | Titre identique à une notice inédite | 1 375 | Comparer éditions et collections puis vérifier la publication |
 | Estampages de Berkeley | 1 415 | Vérifier cote, preuve de publication et conditions pour chaque image |
 | Dérivés monochromes ou mobiles | 1 046 | Les distinguer si la provenance et les droits sont établis |
-| Copies identiques | 32 | Relier aux notices existantes sans double compte |
+| Copies identiques | 33 | Relier aux notices existantes sans double compte |
 | Fichiers système, index et documentation | 36 | Conserver à des fins administratives |
 
 Ces candidats restent à valider. Seuls des totaux sont publiés, sans liste individuelle ni lien de téléchargement.

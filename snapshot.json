@@ -1,18 +1,18 @@
 {
-  "version": "2026.12.27.1",
-  "as_of": "2026-12-27",
+  "version": "2026.12.28",
+  "as_of": "2026-12-28",
   "counts": {
     "books": 2015,
     "listings": 2246,
-    "production": 2147,
-    "items": 6589,
+    "production": 2158,
+    "items": 6718,
     "matched": 1970,
     "source_only": 45,
-    "groups": 2142,
-    "bytes": 2126399776854,
+    "groups": 2153,
+    "bytes": 2129515112714,
     "work_dated": 359,
-    "items_dated": 5908,
-    "books_with_dated_items": 1763,
+    "items_dated": 6032,
+    "books_with_dated_items": 1764,
     "new_records": 774,
     "old_records": 1464
   },
@@ -23,10 +23,10 @@
   ],
   "data_license": "CC-BY-4.0",
   "sha256": {
-    "books": "8a3430440da5f2ec62333c50b4666efd6a7faaa807e12bcfe5d72cca91f73641",
+    "books": "2b0355adddb3d8e6dc5c9d388296f92614d82b7af6204804a954d9132089e2e8",
     "listings": "630a3785804098eda3483ae4fdbb9af58de8a1067da236b8b59dc6616a7b9c9f",
-    "production": "70c6fa58cc19be7b2bd5b72804169bb9b07b14872a9f5776be6d9fe6e4fbd062",
-    "items": "179946db2a502914d37f6e30f40fb028d634c84d5b7f11ef2d8ea56c79fd87b6"
+    "production": "5be8ea666a1c8ee8788c2e4c22175fc70203c82016cb1189cf3dbdff733fa72f",
+    "items": "2831ed3fac1a4727a439f0c73690ef6909d7ef473e547b91e8f45470ed03529a"
   },
   "revised": "2026-12-28",
   "coverage": {
@@ -34,7 +34,8 @@
     "batches": {
       "initial": 1034,
       "catalog": 3586,
-      "supplement": 1969
+      "supplement": 1969,
+      "recheck": 129
     },
     "restricted": {
       "withheld": 361,
@@ -43,11 +44,12 @@
         "derivative": 1046,
         "support": 36,
         "archive_video": 30,
-        "duplicate": 32,
+        "duplicate": 33,
         "title_conflict": 1375,
-        "version_pending": 1025,
+        "version_pending": 895,
         "berkeley": 1415
       }
     }
-  }
+  },
+  "source_pages_as_of": "2026-12-27"
 }
