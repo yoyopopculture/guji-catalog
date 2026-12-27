@@ -1,3 +1,9 @@
+<!-- doc:RIGHTS:zh-Hant -->
+[简体中文](../docs/i18n/zh-Hans/RIGHTS.md) · **繁體中文** · [日本語](../docs/i18n/ja/RIGHTS.md) · [한국어](../docs/i18n/ko/RIGHTS.md) · [English](../docs/i18n/en/RIGHTS.md) · [Français](../docs/i18n/fr/RIGHTS.md) · **[六語對照](../docs/parallel/RIGHTS.md)**
+
+[使用說明](../README.md) · [設計](../DESIGN.md) · [資料字典](../docs/DATA.md) · **資料授權** · [MIT 授權](../docs/MIT.md) · [授權原文](../LICENSE)
+
+<!-- content -->
 # 資料授權與署名
 
 悠遊泡泡對本專案自行編排、校訂及補充的書目資料，採用 [CC BY 4.0 國際署名](https://creativecommons.org/licenses/by/4.0/deed.zh-hant) 授權。在權利適用範圍內，歡迎複製、改作和再發布，請保留來源、授權連結並標明修改。參見[完整法律文本](https://creativecommons.org/licenses/by/4.0/legalcode.zh-hant)。

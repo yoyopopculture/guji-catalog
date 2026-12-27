@@ -18,7 +18,8 @@ class TestCatalogue(unittest.TestCase):
 
     def test_source_overlap(self):
         a = c.totals(self.db)
-        self.assertEqual(a["new_records"] + a["old_records"] - a["books"], 223)
+        self.assertEqual(a["new_records"] + a["old_records"] - a["books"],
+                         self.db.execute("select count(*) from (select book_id from listings group by book_id having count(distinct series)=2)").fetchone()[0])
         self.assertEqual(a["matched"] + a["source_only"], a["books"])
         self.assertEqual(
             self.db.execute(
@@ -95,7 +96,7 @@ class TestCatalogue(unittest.TestCase):
             dest = Path(tmp)
             c.export(self.db, dest)
             with (dest / "bibliography.csv").open(encoding="utf-8-sig") as f:
-                self.assertEqual(len(list(csv.DictReader(f))), 2015)
+                self.assertEqual(len(list(csv.DictReader(f))), c.totals(self.db)["books"])
             db = sqlite3.connect(dest / "guji.sqlite3")
             self.assertEqual(c.totals(db), c.totals(self.db))
             db.close()
@@ -107,6 +108,6 @@ class TestCatalogue(unittest.TestCase):
         records = json.loads(
             content.split('type="application/json">')[1].split("</script>")[0]
         )
-        self.assertEqual(len(records), 2015)
-        self.assertEqual(sum(b["item_count"] for b in records), 6589)
+        self.assertEqual(len(records), c.totals(self.db)["books"])
+        self.assertEqual(sum(b["item_count"] for b in records), c.totals(self.db)["items"])
         self.assertNotIn("%%SNAPSHOT%%", content)

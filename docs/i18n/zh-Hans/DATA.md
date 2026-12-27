@@ -1,0 +1,48 @@
+<!-- doc:DATA:zh-Hans -->
+**简体中文** · [繁體中文](../../DATA.md) · [日本語](../ja/DATA.md) · [한국어](../ko/DATA.md) · [English](../en/DATA.md) · [Français](../fr/DATA.md) · **[六语对照](../../parallel/DATA.md)**
+
+[使用说明](README.md) · [设计](DESIGN.md) · **数据字典** · [数据授权](RIGHTS.md) · [MIT 许可](MIT.md) · [许可原文](../../../LICENSE)
+
+<!-- content -->
+# 数据字典与查核方法
+
+本快照用 UTF-8 JSON Lines 保存，空白来源字段可省略。导出后缺字段为 SQL NULL 或空白 CSV 单元格。「待考」表示已处理该字段但证据不足。空白、待考与没有核准原件是三种不同状态。
+
+## 四份资料
+
+- **books**　每个规范来源网址一笔。id 为网址 UTF-8 的 SHA-256 前 16 个十六进制字符，仅作识别。source_url、source_title 保留原站链接和题名。title 为站内显示题名，无站内资料时沿用来源题名。matched 表示本站有核准原件，source_only 只提供来源。reader_url 只用于前者。item_count 为本次对照件数。
+- **listings**　book_id 关联 books.id。series 的 new、old 分别对应新旧目录。page 为快照页码，随原站新增可能变动。listing_title 与 entry_url 保留当次目录题名及链接，可能重复或重定向。以 books.source_url 为引用主链接。
+- **items**　id 为原件在本数据集的标识符。book_id、group_id 分别表示书目及著录组。format、bytes、item_period 分别为格式、字节数与本件制作或拍摄年代。未提供原件位置。ID 不能用作文件内容摘要。
+- **production**　group_id 和 sequence 构成复合主键。每组只属于一条书目，可能有多笔制作记载。scope 取 domestic（中国境内）、foreign（国外）或 unknown（待考）。country 按版本当时国别或政权著录，period 为交代年代的原有表述，edition_date 为另行考定的制作年代，event 指明出版等事件，evidence 为依据与限定。制作地不由作者籍贯、现藏地或语言推算。
+
+## 题名、年代和文献
+
+books.category、era、subjects 为类型、分类分期和主题。新版依标签，旧版沿用可核准版本的既有分类，没有对照的旧版保留空值。分类分期不等于成书年。responsibility、imprint、holding、rights_note 摘自公开字段，可能包含同页不同版本的资料。legacy_statement 是旧版书名或出版标示。这些字段按来源保留原有文字，并未将每一项自动配给某一份原件。
+
+work_label、work_period 描述成书、创作或所摄对象的年代。item_label、item_period 描述本版制作、拓印或拍摄年代。dating_note 记录判读依据。影像的出版年见 production.event，不以出版年替代拍摄年。不要把作者生卒、序跋、馆藏登记或上网日期直接当成作品年。
+
+1,970 套中，359 套可列作品或对象分期，1,763 套至少一件可列本件年代，两者兼有 322 套，两栏均待考 170 套。共有 5,908 件原件可列本件分期。「可列分期」涵盖约年、时段及年号，不代表精确年份。
+
+## 对照方式
+
+1. 汇总书格新版 65 页、旧版 165 页的公开条目。旧站指向 new.shuge.org 的链接改用 www.shuge.org 核对。另核实《东都事略》与《宣大山西三镇图说》两条重定向，原链接保留于 listings。相同规范网址合并索引，仅同名不合并。
+2. 对照 2,015 个详情页的 canonical 和题名。仅提取简短著录字段，去除 HTML、部分注释与多余空白，保留异题。编目快照与页面可能有时间差。
+3. 以站内公开详情逐套比对书目标识符、来源、分期和核准原件集合。以唯读方式逐件确认文件、大小、秒级修改时间与前 1,024 字节格式签名，不导出实体路径、时间戳、原始文件名或私人清单。6,589 件全数符合。
+4. 原件 ID 由 book_id 和公开附件 ID 组合后取短摘要。著录组由 book_id 及组内公开附件 ID 排序组合后取短摘要。分组改变时 ID 可能改变。多版共用一条书目，著录组不等于独立的物理版本。
+5. 对无核准对照的 45 笔来源不生成阅读网址、原件或推定年代。此状态并不表示来源未公开，也不表示与另一条已收书目无关。
+
+## 标记与视图
+
+| flags（可并存） | 说明 | 本版记录数 |
+| --- | --- | ---: |
+| title_variant | 目录与详情异题，部分是合辑收录的单种 | 21 |
+| spacing | 正规化空白后题名一致 | 1 |
+| redirect | 确认重定向 | 2 |
+| same_title | 同题名但规范网址不同 | 77 |
+| work_unknown | 作品或对象年代待考 | 1,611 |
+| item_unknown | 至少一件本件年代待考 | 237 |
+| multiple_groups | 同一书目有多组版本著录 | 116 |
+
+bibliography 按书目汇总，review 收录带标记或仅有来源的记录，item_origins 将原件与对应制作著录连接。一组多笔制作记载时，item_origins 会重复出现同一原件，容量和件数请直接查 items。
+
+重新验证公开详情时，可将自行合法取得的 HTML 快照按书目 ID 存到独立目录（不加扩展名），执行 `python3 scripts/catalog.py --compare /path/to/snapshots`。程序仅离线核对短字段，不会向来源站发出请求。校正后应重新核对公开范围、记录版本并更新 snapshot.json。现行快照可完全离线重建 SQLite 与 CSV，原件现况核验需要原件保管方另行操作。

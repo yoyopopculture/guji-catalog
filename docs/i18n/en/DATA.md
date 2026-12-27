@@ -1,0 +1,48 @@
+<!-- doc:DATA:en -->
+[简体中文](../zh-Hans/DATA.md) · [繁體中文](../../DATA.md) · [日本語](../ja/DATA.md) · [한국어](../ko/DATA.md) · **English** · [Français](../fr/DATA.md) · **[Compare six languages](../../parallel/DATA.md)**
+
+[Guide](README.md) · [Design](DESIGN.md) · **Data dictionary** · [Data licence](RIGHTS.md) · [MIT licence](MIT.md) · [Original licence](../../../LICENSE)
+
+<!-- content -->
+# Data dictionary and verification
+
+The snapshot uses UTF-8 JSON Lines. Blank source fields may be omitted and export as SQL NULL or empty CSV cells. 待考 indicates a field was examined but evidence was insufficient. A blank, an uncertain date and the absence of approved items are distinct.
+
+## Four datasets
+
+- **books** — One row per canonical source URL. id is the first 16 hexadecimal characters of the SHA-256 of its UTF-8 bytes, for identification only. source_url and source_title retain the link and title. title uses the local display title or falls back to the source. matched means approved items are available, source_only gives only the source. Only matched records have reader_url. item_count counts matched items.
+- **listings** — book_id references books.id. series uses new and old for the respective catalogues. page is the page number at capture and may shift. listing_title and entry_url retain the listed title and link, including duplicates or redirects. Cite books.source_url.
+- **items** — id identifies an item in this dataset. book_id and group_id identify the record and description group. format, bytes and item_period give format, byte count and production or exposure period. File locations are withheld. IDs are not content checksums.
+- **production** — group_id and sequence form the composite primary key. Each group belongs to one record and may have several statements. scope is domestic (within China), foreign or unknown. country identifies the country or polity at production. period retains the source wording, edition_date the independently assessed date, event the action such as publication, and evidence the basis and qualifications. Never infer origin from the author's birthplace, current collection or language.
+
+## Titles, dates and documentation
+
+books.category, era and subjects record type, classification period and topics. New entries use tags. Old entries retain classifications of matched approved editions, leaving unmatched entries blank. Classification does not date composition. responsibility, imprint, holding and rights_note extract public fields that may cover several editions on one page. legacy_statement retains the earlier title or imprint. Preserve the wording without automatically assigning each statement to a file.
+
+work_label and work_period describe composition, creation or the photographed subject. item_label and item_period date the edition, rubbing or exposure. dating_note records the evidence. See production.event for photographic publication, which may differ from exposure. An author's lifetime, preface, colophon, accession or upload date alone cannot date the work.
+
+Of 1,970 sets, 359 have a period for the work or subject, 1,763 have at least one dated item, 322 have both and 170 have neither. Periods are available for 5,908 items and may be approximate dates, intervals or reign eras.
+
+## Matching procedure
+
+1. Collect public listings from 65 current and 165 earlier pages. Check old links to new.shuge.org on www.shuge.org. Verify redirects for 《東都事略》 and 《宣大山西三鎮圖說》 separately. Preserve the original links in listings. Merge identical canonical URLs only.
+2. Compare canonical links and titles on 2,015 detail pages. Extract short fields, strip HTML, selected notes and excess whitespace, and retain title variants. The catalogue and detail pages may reflect different moments.
+3. Compare IDs, sources, periods and approved sets to the public reader. Check file presence, size, modification time to the second and signature within the first 1,024 bytes read-only. Do not export physical paths, timestamps, filenames or private lists. All 6,589 matched.
+4. Item IDs use a short digest of book_id and the public attachment ID. Group IDs combine book_id and sorted public attachment IDs in a short digest. Regrouping can change IDs. Several editions may share a record. A group need not represent a distinct physical edition.
+5. For 45 sources without approved matches, generate no reader links, items or inferred dates. These sources may be public and may relate to other records.
+
+## Flags and views
+
+| Flags (may overlap) | Meaning | Records |
+| --- | --- | ---: |
+| title_variant | Listing and detail titles differ, sometimes an individual title within a collection | 21 |
+| spacing | Titles agree after normalising whitespace | 1 |
+| redirect | Verified redirect | 2 |
+| same_title | Same title at different canonical URLs | 77 |
+| work_unknown | Work or subject date unresolved | 1,611 |
+| item_unknown | At least one item lacks a date | 237 |
+| multiple_groups | Multiple edition groups for a single record | 116 |
+
+bibliography summarises records. review contains flagged and source-only records. item_origins joins each item to production statements and repeats items when a group has multiple statements. Count files and bytes directly from items.
+
+For a fresh comparison save lawfully obtained HTML snapshots in a separate directory named by record ID without extensions. Run `python3 scripts/catalog.py --compare /path/to/snapshots`. The tool compares short fields offline without contacting the source. After corrections check publication scope again, record the version and update snapshot.json. SQLite and CSV can be rebuilt offline. Current original files must be checked separately by their custodian.

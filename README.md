@@ -1,3 +1,9 @@
+<!-- doc:README:zh-Hant -->
+[简体中文](docs/i18n/zh-Hans/README.md) · **繁體中文** · [日本語](docs/i18n/ja/README.md) · [한국어](docs/i18n/ko/README.md) · [English](docs/i18n/en/README.md) · [Français](docs/i18n/fr/README.md) · **[六語對照](docs/parallel/README.md)**
+
+**使用說明** · [設計](DESIGN.md) · [資料字典](docs/DATA.md) · [資料授權](data/LICENSE.md) · [MIT 授權](docs/MIT.md) · [授權原文](LICENSE)
+
+<!-- content -->
 # 悠遊泡泡古籍資料庫 · Guji Catalog
 
 從一條書目查到不同版本的製作年代、來源國、著錄依據及可閱讀的原件。收錄書格新舊站公開著錄，古籍、稿鈔本、書畫、碑拓、輿圖和影像一併編目。

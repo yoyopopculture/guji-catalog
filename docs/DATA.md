@@ -1,3 +1,9 @@
+<!-- doc:DATA:zh-Hant -->
+[简体中文](i18n/zh-Hans/DATA.md) · **繁體中文** · [日本語](i18n/ja/DATA.md) · [한국어](i18n/ko/DATA.md) · [English](i18n/en/DATA.md) · [Français](i18n/fr/DATA.md) · **[六語對照](parallel/DATA.md)**
+
+[使用說明](../README.md) · [設計](../DESIGN.md) · **資料字典** · [資料授權](../data/LICENSE.md) · [MIT 授權](MIT.md) · [授權原文](../LICENSE)
+
+<!-- content -->
 # 資料字典與查核方法
 
 本快照用 UTF-8 JSON Lines 保存，空白來源欄位可省略。匯出後缺欄位為 SQL NULL 或空白 CSV 儲存格。「待考」表示已處理該欄位但證據不足。空白、待考與沒有核准原件是三種不同狀態。

@@ -1,3 +1,9 @@
+<!-- doc:DESIGN:zh-Hant -->
+[简体中文](docs/i18n/zh-Hans/DESIGN.md) · **繁體中文** · [日本語](docs/i18n/ja/DESIGN.md) · [한국어](docs/i18n/ko/DESIGN.md) · [English](docs/i18n/en/DESIGN.md) · [Français](docs/i18n/fr/DESIGN.md) · **[六語對照](docs/parallel/DESIGN.md)**
+
+[使用說明](README.md) · **設計** · [資料字典](docs/DATA.md) · [資料授權](data/LICENSE.md) · [MIT 授權](docs/MIT.md) · [授權原文](LICENSE)
+
+<!-- content -->
 # 悠遊泡泡古籍資料庫
 
 ## REQ-590　公開書目與版本對照
@@ -20,3 +26,7 @@
 git ls-remote https://github.com/yoyopopculture/guji-catalog.git HEAD refs/heads/main
 git ls-remote https://gitee.com/YoyoPop/guji-catalog.git HEAD refs/heads/main
 ```
+
+## REQ-599　發布來源與多語文件
+
+HomeLab 上的私有 GitLab 倉庫是唯一發布來源。合入受保護的 `main` 分支後，GitLab CI/CD 自動檢查並發布，無須啟動個人電腦。對外只提供 GitHub 和 Gitee 兩個入口。各說明文件均可切換六種語言並逐段對讀。識別碼、引文、查詢和資料值維持原文。
