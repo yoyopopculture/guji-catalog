@@ -30,3 +30,7 @@ git ls-remote https://gitee.com/YoyoPop/guji-catalog.git HEAD refs/heads/main
 ## REQ-599　发布来源与多语文档
 
 HomeLab 上的私有 GitLab 仓库是唯一发布来源。合入受保护的 `main` 分支后，GitLab CI/CD 自动检查并发布，无须启动个人电脑。对外只提供 GitHub 和 Gitee 两个入口。各说明文档均可切换六种语言并逐段对读。标识符、引文、查询和数据值维持原文。
+
+## REQ-606　书目提要与来源
+
+按书格原页标明撰稿人，保留完整介绍链接。新增可检索的中文提要、逐件首次核准批次和未开放统计。以公开原件集合校验各批次，逐条比对离线详情快照。六语说明共用同一份数据。

@@ -255,3 +255,36 @@
 | **한국어** | 합법적으로 확보한 HTML을 별도 디렉터리에 확장자 없이 서지 ID로 저장하고 `python3 scripts/catalog.py --compare /path/to/snapshots` 를 실행하세요. 출처에 접속하지 않고 짧은 필드를 오프라인에서 비교합니다. 정정 후 공개 범위를 재확인하고 버전을 기록한 뒤 snapshot.json 을 갱신합니다. SQLite와 CSV는 오프라인으로 다시 만들 수 있습니다. 원본의 현재 상태는 보관자가 별도로 확인해야 합니다. |
 | **English** | For a fresh comparison save lawfully obtained HTML snapshots in a separate directory named by record ID without extensions. Run `python3 scripts/catalog.py --compare /path/to/snapshots`. The tool compares short fields offline without contacting the source. After corrections check publication scope again, record the version and update snapshot.json. SQLite and CSV can be rebuilt offline. Current original files must be checked separately by their custodian. |
 | **Français** | Pour renouveler la vérification, placez les captures HTML obtenues légalement dans un dossier distinct, avec pour nom l’identifiant de notice sans extension. Exécutez `python3 scripts/catalog.py --compare /path/to/snapshots`. Les champs courts sont comparés hors ligne sans contacter la source. Après correction, revérifiez le périmètre de diffusion, consignez la version et actualisez snapshot.json. SQLite et CSV se reconstruisent hors ligne. Seul le dépositaire peut vérifier séparément l’état actuel des originaux. |
+
+| 29 | DATA |
+| --- | --- |
+| **简体中文** | 书目提要与来源 |
+| **繁體中文** | 書目提要與來源 |
+| **日本語** | 書誌解説と出典 |
+| **한국어** | 서지 설명 및 출처 |
+| **English** | Record notes and sources |
+| **Français** | Résumés et sources |
+
+| 30 | DATA |
+| --- | --- |
+| **简体中文** | description 是悠游泡泡按书格公开详情离线自动编写的中文检索提要，含原介绍出现的词语、相关题名、形制线索和本库对照情况。词语出现不等于主题判定，数字可能涉及其他版本。source_keywords 来自网页关键词及分类标签，source_features 记录数量、装帧或材料线索（1,134 条有记录）。原文和图片请查 source_url。 |
+| **繁體中文** | description 是悠遊泡泡按書格公開詳情離線自動編寫的中文檢索提要，含原介紹出現的詞語、相關題名、形制線索和本庫對照情況。詞語出現不等於主題判定，數字可能涉及其他版本。source_keywords 來自網頁關鍵詞及分類標籤，source_features 記錄數量、裝幀或材料線索（1,134 條有記錄）。原文和圖片請查 source_url。 |
+| **日本語** | description は書格の公開ページを基に悠遊泡泡がオフラインで自動作成した中国語の検索用解説です。紹介文に現れる語や関連書名、形態、対応状況を示します。言及は主題の確定を意味せず、数量が別版を指す場合もあります。source_keywords はページのキーワードと分類、source_features は数量・装丁・素材の手掛かり（1,134 件）です。全文と画像は source_url をご覧ください。 |
+| **한국어** | description은 서격의 공개 페이지를 바탕으로 YoyoPop이 오프라인에서 자동 작성한 중국어 검색용 설명입니다. 소개문 속 용어, 관련 서명, 형태 단서와 연결 정보를 담습니다. 용어가 등장해도 주제가 확정되지는 않으며 수량은 다른 판본을 가리킬 수 있습니다. source_keywords는 페이지 키워드와 분류, source_features는 수량·장정·재료 단서(1,134건)입니다. 전문과 이미지는 source_url에서 확인하세요. |
+| **English** | YoyoPop generates Chinese description notes offline from public Shuge pages. They identify terms in the introduction, related titles, physical clues and matched items. A mention does not establish subject classification. Quantities can concern other editions. source_keywords combines page keywords and categories. source_features records clues about extent, binding or materials for 1,134 records. See source_url for the complete introduction and images. |
+| **Français** | YoyoPop génère hors ligne des résumés de recherche en chinois (description) à partir des pages publiques de Shuge. Ils signalent termes, titres associés, indices matériels et correspondances. Une mention ne détermine pas le sujet et les quantités peuvent concerner une autre édition. source_keywords regroupe mots-clés et catégories. source_features indique quantité, reliure ou matériaux pour 1 134 notices. Consulter source_url pour le texte intégral et les images. |
+
+| 31 | DATA |
+| --- | --- |
+| **简体中文** | 2,015 条均有提要、检索词和原页撰稿人 source_byline。书格撰稿人与古籍责任人 responsibility 分开记录。items.review_batch 表示首次核准，initial、catalog、supplement 分别为三轮。snapshot.json 的 coverage 记录各轮增量及未开放原因。原始快照日期保留，修订于 2026-12-28。 |
+| **繁體中文** | 2,015 條均有提要、檢索詞和原頁撰稿人 source_byline。書格撰稿人與古籍責任人 responsibility 分開記錄。items.review_batch 表示首次核准，initial、catalog、supplement 分別為三輪。snapshot.json 的 coverage 記錄各輪增量及未開放原因。原始快照日期保留，修訂於 2026-12-28。 |
+| **日本語** | 2,015 件すべてに解説、検索語、紹介文の筆者 source_byline があり、原著の責任者 responsibility と区別しています。items.review_batch は初回承認の回次（initial、catalog、supplement）を示し、snapshot.json の coverage に各回の追加数と未公開の理由を記載しています。元の収集日を維持し、2026-12-28 に改訂しました。 |
+| **한국어** | 2,015건 전체에 설명, 검색어, 소개문 작성자 source_byline이 있습니다. 원저작물의 책임자 responsibility와 구분합니다. items.review_batch는 최초 승인 단계(initial, catalog, supplement)를 뜻합니다. snapshot.json의 coverage에 단계별 추가 수와 미공개 사유를 기록했습니다. 원래 수집일을 유지하고 2026-12-28에 개정했습니다. |
+| **English** | All 2,015 records have notes, keywords and a source_byline crediting the page writer, distinct from the creators in responsibility. items.review_batch marks first approval in the initial, catalog or supplement round. The coverage section of snapshot.json lists additions and reasons for withholding. Revised 2026-12-28 using the original snapshot. |
+| **Français** | Les 2 015 notices ont un résumé, des mots-clés et une signature source_byline distincte des auteurs de l’œuvre (responsibility). items.review_batch indique la première validation (initial, catalog ou supplement). Le bloc coverage de snapshot.json donne les ajouts successifs et les motifs d’exclusion. Révision du 2026-12-28 sans changer la date de collecte. |
+
+```sql
+SELECT review_batch, COUNT(*) AS files, COUNT(DISTINCT book_id) AS records
+FROM items GROUP BY review_batch
+ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 ELSE 3 END;
+```

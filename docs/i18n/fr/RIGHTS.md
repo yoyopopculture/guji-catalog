@@ -14,3 +14,7 @@ Crédit conseillé « Notices publiques de la bibliothèque numérique Shuge (Sh
 - [Lire sur YoyoPop](https://culture.yoyopop.net/guji/shuge/) fournit les titres affichés, classements, datations, rapprochements de fichiers et recherches. YoyoPop est indépendant de Shuge.
 - Le jeu ne contient ni originaux, ni images, ni couvertures, ni descriptions intégrales, ni marques, ni polices et ne confère aucun droit sur ces éléments. rights_note renvoie à la notice. Un champ vide ne vaut pas autorisation. Vérifiez pour chaque image les conditions de Shuge et de l’institution dépositaire.
 - La licence MIT à la racine du dépôt couvre le code et la documentation des outils. Cette page régit les données.
+
+## Résumés et sources
+
+Citer le titre source_title de Shuge, la signature source_byline (未曾), source_url, la compilation de YoyoPop et sa version. CC BY 4.0 ne concerne que les contributions que YoyoPop peut placer sous licence. Vérifier les conditions propres aux textes, collections et images. Une mention absente ne vaut pas autorisation.

@@ -46,3 +46,15 @@ work_label、work_period 描述成書、創作或所攝對象的年代。item_la
 bibliography 按書目匯總，review 收錄帶旗標或僅有來源的記錄，item_origins 將原件與對應製作著錄連接。一組多筆製作記載時，item_origins 會重複出現同一原件，容量和件數請直接查 items。
 
 重新驗證公開詳情時，可將自行合法取得的 HTML 快照按書目 ID 存到獨立目錄（不加副檔名），執行 `python3 scripts/catalog.py --compare /path/to/snapshots`。程式僅離線核對短欄位，不會向來源站發出請求。校正後應重新核對公開範圍、記錄版本並更新 snapshot.json。現行快照可完全離線重建 SQLite 與 CSV，原件現況核驗需要原件保管方另行操作。
+
+## 書目提要與來源
+
+description 是悠遊泡泡按書格公開詳情離線自動編寫的中文檢索提要，含原介紹出現的詞語、相關題名、形制線索和本庫對照情況。詞語出現不等於主題判定，數字可能涉及其他版本。source_keywords 來自網頁關鍵詞及分類標籤，source_features 記錄數量、裝幀或材料線索（1,134 條有記錄）。原文和圖片請查 source_url。
+
+2,015 條均有提要、檢索詞和原頁撰稿人 source_byline。書格撰稿人與古籍責任人 responsibility 分開記錄。items.review_batch 表示首次核准，initial、catalog、supplement 分別為三輪。snapshot.json 的 coverage 記錄各輪增量及未開放原因。原始快照日期保留，修訂於 2026-12-28。
+
+```sql
+SELECT review_batch, COUNT(*) AS files, COUNT(DISTINCT book_id) AS records
+FROM items GROUP BY review_batch
+ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 ELSE 3 END;
+```

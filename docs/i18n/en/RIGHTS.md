@@ -14,3 +14,7 @@ Suggested credit “Public records from Shuge Digital Library (Shuge.org), compi
 - [Read on YoyoPop](https://culture.yoyopop.net/guji/shuge/) supplies display titles, classifications, dates, item matches and research. YoyoPop and Shuge operate independently.
 - The dataset excludes originals, images, covers, full descriptions, trademarks and fonts and grants no rights to them. rights_note points back to the record. A blank conveys no permission. Check each image against Shuge and the holding institution's terms.
 - The MIT licence in the repository root covers code and tool documentation. This page governs the data.
+
+## Record notes and sources
+
+Cite the Shuge source_title, source_byline (未曾), source_url, YoyoPop compilation and version. CC BY 4.0 applies only to the contributions YoyoPop can license. Check each source for its original text, holdings and image terms. A missing rights note grants no permission.

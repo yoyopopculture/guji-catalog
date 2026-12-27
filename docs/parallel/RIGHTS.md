@@ -66,3 +66,21 @@
 | **한국어** | 코드와 도구 문서에는 최상위 MIT 라이선스를 적용하며 데이터는 이 페이지의 조건을 따릅니다. |
 | **English** | The MIT licence in the repository root covers code and tool documentation. This page governs the data. |
 | **Français** | La licence MIT à la racine du dépôt couvre le code et la documentation des outils. Cette page régit les données. |
+
+| 08 | RIGHTS |
+| --- | --- |
+| **简体中文** | 书目提要与来源 |
+| **繁體中文** | 書目提要與來源 |
+| **日本語** | 書誌解説と出典 |
+| **한국어** | 서지 설명 및 출처 |
+| **English** | Record notes and sources |
+| **Français** | Résumés et sources |
+
+| 09 | RIGHTS |
+| --- | --- |
+| **简体中文** | 引用时请列出书格原题 source_title、撰稿人 source_byline（未曾）、原页 source_url、悠游泡泡整理及版本号。CC BY 4.0 仅适用于悠游泡泡有权授权的整理成果，原文、馆藏和图像各依其来源说明。没有权利注记不等于许可。 |
+| **繁體中文** | 引用時請列出書格原題 source_title、撰稿人 source_byline（未曾）、原頁 source_url、悠遊泡泡整理及版本號。CC BY 4.0 僅適用於悠遊泡泡有權授權的整理成果，原文、館藏和影像各依其來源說明。沒有權利註記不等於許可。 |
+| **日本語** | 引用には書格の source_title、筆者 source_byline（未曾）、source_url、悠遊泡泡の編集と版番号を明記してください。CC BY 4.0 は悠遊泡泡が許諾できる編集部分に限ります。原文・所蔵資料・画像は各出典の条件をご確認ください。権利注記の空欄は許諾を意味しません。 |
+| **한국어** | 인용 시 서격 원제 source_title, 작성자 source_byline(未曾), 원문 source_url, YoyoPop 편집 및 버전을 밝혀 주세요. CC BY 4.0은 YoyoPop이 허락할 수 있는 편집 부분에만 적용됩니다. 원문·소장품·이미지의 조건은 각 출처에서 확인하세요. 권리 정보가 비어 있어도 허가를 뜻하지 않습니다. |
+| **English** | Cite the Shuge source_title, source_byline (未曾), source_url, YoyoPop compilation and version. CC BY 4.0 applies only to the contributions YoyoPop can license. Check each source for its original text, holdings and image terms. A missing rights note grants no permission. |
+| **Français** | Citer le titre source_title de Shuge, la signature source_byline (未曾), source_url, la compilation de YoyoPop et sa version. CC BY 4.0 ne concerne que les contributions que YoyoPop peut placer sous licence. Vérifier les conditions propres aux textes, collections et images. Une mention absente ne vaut pas autorisation. |

@@ -46,3 +46,15 @@ Of 1,970 sets, 359 have a period for the work or subject, 1,763 have at least on
 bibliography summarises records. review contains flagged and source-only records. item_origins joins each item to production statements and repeats items when a group has multiple statements. Count files and bytes directly from items.
 
 For a fresh comparison save lawfully obtained HTML snapshots in a separate directory named by record ID without extensions. Run `python3 scripts/catalog.py --compare /path/to/snapshots`. The tool compares short fields offline without contacting the source. After corrections check publication scope again, record the version and update snapshot.json. SQLite and CSV can be rebuilt offline. Current original files must be checked separately by their custodian.
+
+## Record notes and sources
+
+YoyoPop generates Chinese description notes offline from public Shuge pages. They identify terms in the introduction, related titles, physical clues and matched items. A mention does not establish subject classification. Quantities can concern other editions. source_keywords combines page keywords and categories. source_features records clues about extent, binding or materials for 1,134 records. See source_url for the complete introduction and images.
+
+All 2,015 records have notes, keywords and a source_byline crediting the page writer, distinct from the creators in responsibility. items.review_batch marks first approval in the initial, catalog or supplement round. The coverage section of snapshot.json lists additions and reasons for withholding. Revised 2026-12-28 using the original snapshot.
+
+```sql
+SELECT review_batch, COUNT(*) AS files, COUNT(DISTINCT book_id) AS records
+FROM items GROUP BY review_batch
+ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 ELSE 3 END;
+```

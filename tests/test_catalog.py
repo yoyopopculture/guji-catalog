@@ -52,6 +52,25 @@ class TestCatalogue(unittest.TestCase):
         ).fetchall()
         self.assertEqual(set(r), {("中國", "domestic"), ("日本", "foreign")})
 
+    def test_notes_and_review(self):
+        row = self.db.execute(
+            "SELECT description,source_keywords,source_features,source_byline FROM books "
+            "WHERE source_title='问经堂印谱'"
+        ).fetchone()
+        self.assertIn("全书共三集", row[0])
+        self.assertIn("蓝印本", row[1])
+        self.assertIn("单鱼尾", row[2])
+        self.assertEqual(row[3], "未曾")
+        self.assertIn("問經堂印譜", {r[1] for r in c.search(self.db, "九百三十五方印")})
+        data = json.loads((c.ROOT / "snapshot.json").read_text(encoding="utf-8"))["coverage"]
+        self.assertEqual(sum(data["restricted"]["other"].values()), 4959)
+        self.assertEqual(self.db.execute(
+            "SELECT count(DISTINCT book_id) FROM items WHERE review_batch='supplement'"
+        ).fetchone()[0], 62)
+        data["restricted"]["other"]["duplicate"] += 1
+        with self.assertRaisesRegex(ValueError, "inventory balance"):
+            c.check_coverage(self.db, data)
+
     def test_search(self):
         self.assertIn(
             "澄衷蒙學堂字課圖說", {r[1] for r in c.search(self.db, "字课图说")}

@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.27",
+  "version": "2026.12.27.1",
   "as_of": "2026-12-27",
   "counts": {
     "books": 2015,
@@ -23,9 +23,31 @@
   ],
   "data_license": "CC-BY-4.0",
   "sha256": {
-    "books": "f76a5c0f6d5c77c04b80cb5486a52b124bdedee389d3ae910726da9de3f50214",
+    "books": "8a3430440da5f2ec62333c50b4666efd6a7faaa807e12bcfe5d72cca91f73641",
     "listings": "630a3785804098eda3483ae4fdbb9af58de8a1067da236b8b59dc6616a7b9c9f",
     "production": "70c6fa58cc19be7b2bd5b72804169bb9b07b14872a9f5776be6d9fe6e4fbd062",
-    "items": "85c561bdc0dace2d5277ff17a8a6023ac9adce0e68472f7543e66e8a263623ec"
+    "items": "179946db2a502914d37f6e30f40fb028d634c84d5b7f11ef2d8ea56c79fd87b6"
+  },
+  "revised": "2026-12-28",
+  "coverage": {
+    "inventory_files": 13490,
+    "batches": {
+      "initial": 1034,
+      "catalog": 3586,
+      "supplement": 1969
+    },
+    "restricted": {
+      "withheld": 361,
+      "unclassified": 1581,
+      "other": {
+        "derivative": 1046,
+        "support": 36,
+        "archive_video": 30,
+        "duplicate": 32,
+        "title_conflict": 1375,
+        "version_pending": 1025,
+        "berkeley": 1415
+      }
+    }
   }
 }

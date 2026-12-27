@@ -123,6 +123,123 @@
 
 | 14 | README |
 | --- | --- |
+| **简体中文** | 开放度与核准批次 |
+| **繁體中文** | 開放度與核准批次 |
+| **日本語** | 収録率と審査の経過 |
+| **한국어** | 수록률과 검토 단계 |
+| **English** | Coverage and review rounds |
+| **Français** | Couverture et étapes de vérification |
+
+| 15 | README |
+| --- | --- |
+| **简体中文** | 按书格详情页去重，2,015 条公开著录全部收录，1,970 条能对应至少一件核准原件（97.77%），45 条仅有书目。以盘点的 13,490 个普通文件为分母，三轮累计核准 1,034 件（7.66%）、4,620 件（34.25%）、6,589 件（48.84%）。分母包含衍生版和系统文件，不能用这个比例衡量藏书完整度。 |
+| **繁體中文** | 按書格詳情頁去重，2,015 條公開著錄全部收錄，1,970 條能對應至少一件核准原件（97.77%），45 條僅有書目。以盤點的 13,490 個普通檔案為分母，三輪累計核准 1,034 件（7.66%）、4,620 件（34.25%）、6,589 件（48.84%）。分母包含衍生版和系統檔案，不能用這個比例衡量藏書完整度。 |
+| **日本語** | 書格の公開ページを重複排除した 2,015 件をすべて収録し、1,970 件（97.77%）に承認済みの資料があり、45 件は書誌のみです。棚卸しした 13,490 ファイルのうち、承認済みは累計 1,034 件（7.66%）、4,620 件（34.25%）、6,589 件（48.84%）と増えました。分母には派生版と管理ファイルも含まれ、全巻の揃い具合は示しません。 |
+| **한국어** | 중복을 제거한 서격의 공개 서지 2,015건을 모두 수록했습니다. 1,970건(97.77%)에 승인된 자료가 연결되며 45건은 서지만 있습니다. 조사한 파일 13,490건 중 누적 승인 수는 1,034건(7.66%), 4,620건(34.25%), 6,589건(48.84%)입니다. 분모에는 파생본과 시스템 파일도 포함되므로 완질 여부를 나타내지 않습니다. |
+| **English** | All 2,015 distinct public Shuge records are included. Of these, 1,970 (97.77%) have at least one approved item and 45 have metadata only. Of 13,490 inventoried files, cumulative approvals rose from 1,034 (7.66%) to 4,620 (34.25%) and then 6,589 (48.84%). Derivatives and system files count toward the denominator, so the percentage cannot measure completeness of works. |
+| **Français** | Les 2 015 notices publiques distinctes de Shuge sont incluses. Parmi elles, 1 970 (97,77 %) ont au moins un fichier approuvé et 45 se limitent à la notice. Sur 13 490 fichiers recensés, le cumul est passé de 1 034 (7,66 %) à 4 620 (34,25 %), puis à 6 589 (48,84 %). Le dénominateur comprend les dérivés et les fichiers système. Il ne mesure pas si les œuvres sont complètes. |
+
+| 16 | README |
+| --- | --- |
+| **简体中文** | 第二轮新增 3,586 件。原待核 310 套中核准 309 套、1,692 件，旧版新增 1,197 套、1,875 件，首轮书目补齐 19 件。第三轮在既有 62 套下新增 1,969 件（1,909 JPEG、54 PDF、6 TIFF），套数未变。原待核 8,870 件扣除该批后余 6,901 件。数据集只提供这些核准原件的元数据。 |
+| **繁體中文** | 第二輪新增 3,586 件。原待核 310 套中核准 309 套、1,692 件，舊版新增 1,197 套、1,875 件，首輪書目補齊 19 件。第三輪在既有 62 套下新增 1,969 件（1,909 JPEG、54 PDF、6 TIFF），套數未變。原待核 8,870 件扣除該批後餘 6,901 件。資料集僅提供這些核准原件的詮釋資料。 |
+| **日本語** | 第2回は 3,586 件を追加しました。保留 310 点のうち 309 点（1,692 件）、旧目録から 1,197 点（1,875 件）、初回分への補足 19 件です。第3回は既存の 62 点に 1,969 件（JPEG 1,909、PDF 54、TIFF 6）を追加し、対応書誌数は変わりません。保留 8,870 件のうち 6,901 件が残りました。承認済み資料についてはメタデータのみを配布します。 |
+| **한국어** | 2차에서 3,586건을 추가했습니다. 보류된 310종 중 309종(1,692건), 옛 목록 1,197종(1,875건), 최초 수록분 보완 19건입니다. 3차에서는 기존 62종에 1,969건(JPEG 1,909건, PDF 54건, TIFF 6건)을 추가해 연결된 종수는 그대로입니다. 보류된 8,870건 중 6,901건이 남았습니다. 승인된 자료의 메타데이터만 배포합니다. |
+| **English** | Round two added 3,586 items. It cleared 309 of 310 pending records (1,692 items), added 1,197 from the old catalogue (1,875 items) and supplemented initial records with 19 items. Round three added 1,969 items (1,909 JPEG, 54 PDF, 6 TIFF) to 62 existing records. The number of matched records stayed constant. Of 8,870 pending files, 6,901 remain. The dataset distributes metadata for approved files only. |
+| **Français** | La deuxième étape a ajouté 3 586 fichiers. Sur 310 notices en attente, 309 ont été retenues (1 692 fichiers), auxquelles s’ajoutent 1 197 notices de l’ancien catalogue (1 875 fichiers) et 19 compléments aux notices initiales. La troisième a ajouté 1 969 fichiers (1 909 JPEG, 54 PDF, 6 TIFF) à 62 notices existantes, sans augmenter leur nombre. Sur 8 870 fichiers en attente, il en reste 6 901. Seules les métadonnées des fichiers approuvés sont diffusées. |
+
+| 17 | README |
+| --- | --- |
+| **简体中文** | [未开放资源](https://culture.yoyopop.net/guji/shuge/?info=restricted) · 每件只计一个主因。未公布或受限 361 件，未分类 1,581 件，其他未开放 4,959 件。后者细分如下。 |
+| **繁體中文** | [未開放資源](https://culture.yoyopop.net/guji/shuge/?info=restricted) · 每件只計一個主因。未公布或受限 361 件，未分類 1,581 件，其他未開放 4,959 件。後者細分如下。 |
+| **日本語** | [未公開資料](https://culture.yoyopop.net/guji/shuge/?info=restricted) · 主な理由を各ファイルに一つ割り当てました。未発表または制限付き 361 件、未分類 1,581 件、その他 4,959 件の内訳は次のとおりです。 |
+| **한국어** | [미공개 자료](https://culture.yoyopop.net/guji/shuge/?info=restricted) · 파일마다 주된 사유를 하나씩 집계했습니다. 미발표 또는 제한 361건, 미분류 1,581건, 그 외 미공개 4,959건입니다. 마지막 그룹의 세부 사유는 다음과 같습니다. |
+| **English** | [Files outside the public collection](https://culture.yoyopop.net/guji/shuge/?info=restricted) · Each file has one primary reason. Of these, 361 are withheld or restricted, 1,581 unclassified and 4,959 fall into the seven groups below. |
+| **Français** | [Ressources non ouvertes](https://culture.yoyopop.net/guji/shuge/?info=restricted) · Un motif principal est attribué à chaque fichier. On compte 361 fichiers non publiés ou restreints, 1 581 non classés et 4 959 autres répartis comme suit. |
+
+| 18 | README |
+| --- | --- |
+| **简体中文** | 原因 · 件数 · 核对建议 |
+| **繁體中文** | 原因 · 件數 · 核對建議 |
+| **日本語** | 理由 · 件数 · 確認事項 |
+| **한국어** | 사유 · 파일 수 · 검토 사항 |
+| **English** | Reason · Files · Next check |
+| **Français** | Motif · Fichiers · Vérification proposée |
+
+| 19 | README |
+| --- | --- |
+| **简体中文** | 已有相关公开书目，文件或版本未核准 · 1,025 · 优先对照版本、卷次、图序、尺寸和大小（215 PDF、810 张图像） |
+| **繁體中文** | 已有相關公開書目，檔案或版本未核准 · 1,025 · 優先對照版本、卷次、圖序、尺寸和大小（215 PDF、810 張影像） |
+| **日本語** | 関連書誌あり、版や資料の照合待ち · 1,025 · 版、巻、画像順、寸法、容量を優先照合（PDF 215 件、画像 810 件） |
+| **한국어** | 관련 서지가 있으나 파일 또는 판본 미승인 · 1,025 · 판본, 권차, 이미지 순서, 규격 및 용량 우선 대조(PDF 215건, 이미지 810건) |
+| **English** | Related record, file or edition pending · 1,025 · Prioritize edition, volume, image order, dimensions and size (215 PDFs and 810 images) |
+| **Français** | Notice associée, fichier ou édition en attente · 1 025 · Comparer en priorité édition, volume, ordre, dimensions et taille (215 PDF et 810 images) |
+
+| 20 | README |
+| --- | --- |
+| **简体中文** | 压缩包或视频 · 30 · 逐个核查 28 个 ZIP 的内容与 2 个 MP4 的来源和权利 |
+| **繁體中文** | 壓縮檔或影片 · 30 · 逐一核查 28 個 ZIP 的內容與 2 個 MP4 的來源和權利 |
+| **日本語** | 圧縮ファイル・動画 · 30 · ZIP 28 件の内容と MP4 2 件の出所・権利を確認 |
+| **한국어** | 압축 파일과 영상 · 30 · ZIP 28건의 내용 및 MP4 2건의 출처와 권리 확인 |
+| **English** | Archives and video · 30 · Inspect 28 ZIP contents and check provenance and rights for 2 MP4s |
+| **Français** | Archives et vidéos · 30 · Examiner le contenu des 28 ZIP et vérifier la provenance et les droits des 2 MP4 |
+
+| 21 | README |
+| --- | --- |
+| **简体中文** | 与未发布目录同名 · 1,375 · 比对版次和馆藏，确认是否同一版本及是否已公布 |
+| **繁體中文** | 與未發布目錄同名 · 1,375 · 比對版次和館藏，確認是否同一版本及是否已公布 |
+| **日本語** | 未発表目録と同名 · 1,375 · 版と所蔵先を照合し公開状況を確認 |
+| **한국어** | 미발표 목록과 같은 제목 · 1,375 · 판본과 소장처를 대조해 공개 여부 확인 |
+| **English** | Same title as an unpublished entry · 1,375 · Verify edition, holding institution and publication status |
+| **Français** | Titre identique à une notice inédite · 1 375 · Comparer éditions et collections puis vérifier la publication |
+
+| 22 | README |
+| --- | --- |
+| **简体中文** | 伯克利拓片 · 1,415 · 逐幅核对馆藏号、公布证据和使用条件 |
+| **繁體中文** | 伯克利拓片 · 1,415 · 逐幅核對館藏號、公布證據和使用條件 |
+| **日本語** | バークレーの拓本 · 1,415 · 各画像の所蔵番号、公開根拠、利用条件を確認 |
+| **한국어** | 버클리 탁본 · 1,415 · 이미지별 소장 번호, 공개 근거와 이용 조건 확인 |
+| **English** | Berkeley rubbings · 1,415 · Check each accession number, publication evidence and terms |
+| **Français** | Estampages de Berkeley · 1 415 · Vérifier cote, preuve de publication et conditions pour chaque image |
+
+| 23 | README |
+| --- | --- |
+| **简体中文** | 黑白及手机衍生版 · 1,046 · 只在来源与权限明确时单列辅助版本 |
+| **繁體中文** | 黑白及手機衍生版 · 1,046 · 僅在來源與權限明確時單列輔助版本 |
+| **日本語** | 白黒版・携帯向け派生版 · 1,046 · 出所と許諾が明確な場合のみ別掲 |
+| **한국어** | 흑백 및 모바일 파생본 · 1,046 · 출처와 허가가 명확한 경우에만 보조본으로 별도 표시 |
+| **English** | Monochrome and mobile derivatives · 1,046 · Identify separately only when provenance and permissions are clear |
+| **Français** | Dérivés monochromes ou mobiles · 1 046 · Les distinguer si la provenance et les droits sont établis |
+
+| 24 | README |
+| --- | --- |
+| **简体中文** | 重复原件 · 32 · 关联现有记录，避免重计 |
+| **繁體中文** | 重複原件 · 32 · 關聯現有記錄，避免重計 |
+| **日本語** | 同一の複製 · 32 · 既存記録に関連付け、重複集計を回避 |
+| **한국어** | 동일 사본 · 32 · 기존 기록에 연결하여 중복 집계 방지 |
+| **English** | Identical copies · 32 · Link to existing records without double counting |
+| **Français** | Copies identiques · 32 · Relier aux notices existantes sans double compte |
+
+| 25 | README |
+| --- | --- |
+| **简体中文** | 系统、索引及说明文件 · 36 · 保留为管理资料 |
+| **繁體中文** | 系統、索引及說明檔案 · 36 · 保留為管理資料 |
+| **日本語** | システム・索引・説明用 · 36 · 管理資料として保存 |
+| **한국어** | 시스템·색인·설명 파일 · 36 · 관리 자료로 보존 |
+| **English** | System, index and documentation files · 36 · Retain for administration |
+| **Français** | Fichiers système, index et documentation · 36 · Conserver à des fins administratives |
+
+| 26 | README |
+| --- | --- |
+| **简体中文** | 候选数量不代表已获准开放。未开放部分只发布汇总，不提供逐件清单或下载链接。 |
+| **繁體中文** | 候選數量不代表已獲准開放。未開放部分只發布彙總，不提供逐件清單或下載連結。 |
+| **日本語** | 候補は承認前です。未公開資料は集計値のみを示し、個別の一覧やダウンロード先は公開しません。 |
+| **한국어** | 후보는 아직 승인되지 않았습니다. 미공개 자료는 통계만 제공하며 개별 목록이나 다운로드 링크는 공개하지 않습니다. |
+| **English** | Candidates still need approval. Only aggregate figures are provided for these files. Individual records and downloads are excluded. |
+| **Français** | Ces candidats restent à valider. Seuls des totaux sont publiés, sans liste individuelle ni lien de téléchargement. |
+
+| 27 | README |
+| --- | --- |
 | **简体中文** | 使用 |
 | **繁體中文** | 使用 |
 | **日本語** | 使い方 |
@@ -130,7 +247,7 @@
 | **English** | Getting started |
 | **Français** | Utilisation |
 
-| 15 | README |
+| 28 | README |
 | --- | --- |
 | **简体中文** | 资料可直接从 [books.jsonl](../../data/books.jsonl) 读取，每行一笔 UTF-8 JSON。Python 3.9 以上，仅使用标准库。以下指令在项目根目录执行，无须网络、账号或生产数据库。 |
 | **繁體中文** | 資料可直接從 [books.jsonl](../../data/books.jsonl) 讀取，每行一筆 UTF-8 JSON。Python 3.9 以上，僅使用標準函式庫。以下指令在專案根目錄執行，無須網路、帳號或生產資料庫。 |
@@ -146,7 +263,7 @@ python3 scripts/explorer.py
 python3 -m unittest discover -s tests
 ```
 
-| 17 | README |
+| 30 | README |
 | --- | --- |
 | **简体中文** | 也可执行 `make build`。双击 `dist/index.html` 即可离线搜寻、比较版本。只有主动点选来源或阅读链接才需联网。电子表格用户可开启 `dist/bibliography.csv`，导入时将标识符指定为文字，以保留开头的零。使用 SQLite 的读者可开启 `dist/guji.sqlite3`。 |
 | **繁體中文** | 也可執行 `make build`。雙擊 `dist/index.html` 即可離線搜尋、比較版本。只有主動點選來源或閱讀連結才需連網。試算表用戶可開啟 `dist/bibliography.csv`，匯入時將識別碼指定為文字，以保留開頭的零。使用 SQLite 的讀者可開啟 `dist/guji.sqlite3`。 |
@@ -155,7 +272,7 @@ python3 -m unittest discover -s tests
 | **English** | Alternatively run `make build`. Double-click `dist/index.html` to search and compare editions offline. Only source and reading links need a connection. Import `dist/bibliography.csv` with IDs set to text to keep leading zeros, or open `dist/guji.sqlite3` with SQLite. |
 | **Français** | Vous pouvez aussi lancer `make build`. Ouvrez `dist/index.html` par un double clic pour chercher et comparer les éditions hors ligne. Seuls les liens vers les sources ou la lecture nécessitent une connexion. Pour conserver les zéros initiaux, importez les identifiants de `dist/bibliography.csv` comme texte dans votre tableur. Avec SQLite, ouvrez `dist/guji.sqlite3`. |
 
-| 18 | README |
+| 31 | README |
 | --- | --- |
 | **简体中文** | 查询同书的不同制作地 |
 | **繁體中文** | 查詢同書的不同製作地 |
@@ -171,7 +288,7 @@ WHERE b.source_title='毛诗品物图考'
 ORDER BY p.country;
 ```
 
-| 20 | README |
+| 33 | README |
 | --- | --- |
 | **简体中文** | 以件为单位统计格式和容量 |
 | **繁體中文** | 以件為單位統計格式和容量 |
@@ -185,7 +302,7 @@ SELECT format, count(*) AS files, sum(bytes) AS total_bytes
 FROM items GROUP BY format;
 ```
 
-| 22 | README |
+| 35 | README |
 | --- | --- |
 | **简体中文** | 查核与勘误 |
 | **繁體中文** | 查核與勘誤 |
@@ -194,7 +311,7 @@ FROM items GROUP BY format;
 | **English** | Verification and corrections |
 | **Français** | Vérification et corrections |
 
-| 23 | README |
+| 36 | README |
 | --- | --- |
 | **简体中文** | 原始目录和详情采同日公开页面快照。已核对每条来源网址与题名，逐套对照阅读平台，逐件检查核准索引、大小、修改时间和文件格式签名。未对原件逐页验证，文件头检查不能证明整件完整或全书无缺。来源撤下或权利异动时，请以目前馆藏及阅读平台为准。 |
 | **繁體中文** | 原始目錄和詳情採同日公開頁面快照。已核對每條來源網址與題名，逐套對照閱讀平台，逐件檢查核准索引、大小、修改時間和檔案格式簽名。未對原件逐頁驗證，檔案頭檢查不能證明整件完整或全書無缺。來源撤下或權利異動時，請以目前館藏及閱讀平台為準。 |
@@ -203,7 +320,7 @@ FROM items GROUP BY format;
 | **English** | We captured the public listings and detail pages on the same day, checked every source URL and title, matched sets to the reader and checked each file against the approved index, size, modification time and format signature. We did not inspect every page. A matching header cannot establish file integrity or completeness of a volume. For withdrawals or rights changes consult the current holding institution and reader. |
 | **Français** | Les listes et fiches publiques ont été enregistrées le même jour. Nous avons vérifié chaque URL et titre, comparé chaque ensemble au site de lecture et contrôlé pour chaque fichier l’index autorisé, la taille, la date de modification et la signature du format. Nous n’avons pas examiné chaque page. Un en-tête conforme ne garantit ni l’intégrité du fichier ni la présence de tous les feuillets. En cas de retrait ou de modification des droits, consultez les informations actuelles du dépositaire et du site de lecture. |
 
-| 24 | README |
+| 37 | README |
 | --- | --- |
 | **简体中文** | 请用书目 ID、字段、修正值及可查来源提出勘误。不要在议题或提交中上传原件、账号资料、内网络径、下载凭证或未公开资料。 |
 | **繁體中文** | 請用書目 ID、欄位、修正值及可查來源提出勘誤。不要在議題或提交中上傳原件、帳號資料、內網路徑、下載憑證或未公開資料。 |
@@ -212,7 +329,7 @@ FROM items GROUP BY format;
 | **English** | Report the record ID, field, proposed value and verifiable source. Keep originals, account details, internal paths, download credentials and unpublished material out of issues and commits. |
 | **Français** | Indiquez l’identifiant de la notice, le champ, la valeur proposée et une source vérifiable. Ne joignez aux signalements et commits ni originaux, ni données de compte, ni chemins internes, ni secrets de téléchargement, ni documents inédits. |
 
-| 25 | README |
+| 38 | README |
 | --- | --- |
 | **简体中文** | 授权 |
 | **繁體中文** | 授權 |
@@ -221,7 +338,7 @@ FROM items GROUP BY format;
 | **English** | Licensing |
 | **Français** | Licences |
 
-| 26 | README |
+| 39 | README |
 | --- | --- |
 | **简体中文** | 数据整理采 [CC BY 4.0](../i18n/zh-Hans/RIGHTS.md)，代码及其文档采 [MIT](../../LICENSE)。数据集不包含影像、古籍原件或完整网页，不代表任何馆藏机构授权转载原件。项目由悠游泡泡整理，与书格各自独立运作。 |
 | **繁體中文** | 資料整理採 [CC BY 4.0](../../data/LICENSE.md)，程式碼及其文件採 [MIT](../../LICENSE)。資料集不包含影像、古籍原件或完整網頁，不代表任何館藏機構授權轉載原件。專案由悠遊泡泡整理，與書格各自獨立運作。 |

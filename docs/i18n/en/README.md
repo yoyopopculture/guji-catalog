@@ -26,6 +26,26 @@ Start with a catalogue record to compare when and where different editions were 
 
 A shared title does not establish identity. [《史記》](https://www.shuge.org/view/song_ben_shi_ji/) dates to the Western Han, while the recorded printing dates to the Qingyuan era of the Southern Song. [《毛詩品物圖考》](https://www.shuge.org/view/mao_shi_pin_wu_tu_kao/) has separate groups for Qing China and Edo Japan. [《天龍山石窟》](https://www.shuge.org/view/tian_long_shan_shi_ku/) distinguishes the age of the caves, the photographic exposure and the album publication year.
 
+## Coverage and review rounds
+
+All 2,015 distinct public Shuge records are included. Of these, 1,970 (97.77%) have at least one approved item and 45 have metadata only. Of 13,490 inventoried files, cumulative approvals rose from 1,034 (7.66%) to 4,620 (34.25%) and then 6,589 (48.84%). Derivatives and system files count toward the denominator, so the percentage cannot measure completeness of works.
+
+Round two added 3,586 items. It cleared 309 of 310 pending records (1,692 items), added 1,197 from the old catalogue (1,875 items) and supplemented initial records with 19 items. Round three added 1,969 items (1,909 JPEG, 54 PDF, 6 TIFF) to 62 existing records. The number of matched records stayed constant. Of 8,870 pending files, 6,901 remain. The dataset distributes metadata for approved files only.
+
+[Files outside the public collection](https://culture.yoyopop.net/guji/shuge/?info=restricted) · Each file has one primary reason. Of these, 361 are withheld or restricted, 1,581 unclassified and 4,959 fall into the seven groups below.
+
+| Reason | Files | Next check |
+| --- | ---: | --- |
+| Related record, file or edition pending | 1,025 | Prioritize edition, volume, image order, dimensions and size (215 PDFs and 810 images) |
+| Archives and video | 30 | Inspect 28 ZIP contents and check provenance and rights for 2 MP4s |
+| Same title as an unpublished entry | 1,375 | Verify edition, holding institution and publication status |
+| Berkeley rubbings | 1,415 | Check each accession number, publication evidence and terms |
+| Monochrome and mobile derivatives | 1,046 | Identify separately only when provenance and permissions are clear |
+| Identical copies | 32 | Link to existing records without double counting |
+| System, index and documentation files | 36 | Retain for administration |
+
+Candidates still need approval. Only aggregate figures are provided for these files. Individual records and downloads are excluded.
+
 ## Getting started
 
 Read [books.jsonl](../../../data/books.jsonl) directly, one UTF-8 JSON object per line. Run the commands below from the repository root with Python 3.9 or later and its standard library. No network, account or production database is required.

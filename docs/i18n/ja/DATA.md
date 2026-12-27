@@ -46,3 +46,15 @@ work_label と work_period は成立、創作、被写体の年代を表し、it
 bibliography は書誌単位の集計、review はフラグ付きまたは出典のみの書誌、item_origins は資料と制作記録の結合です。複数の記録があると同じ資料が繰り返されるため、容量と点数は items から集計します。
 
 再照合は適法に取得したHTMLを別のディレクトリに書誌IDのみのファイル名（拡張子なし）で保存し、`python3 scripts/catalog.py --compare /path/to/snapshots` を実行します。出典には接続せず、短い項目だけをオフラインで比較します。訂正後は公開範囲を再確認し、版を記録して snapshot.json を更新します。SQLiteとCSVはオフラインで再構築できます。原資料の現状確認は保管者が別途行います。
+
+## 書誌解説と出典
+
+description は書格の公開ページを基に悠遊泡泡がオフラインで自動作成した中国語の検索用解説です。紹介文に現れる語や関連書名、形態、対応状況を示します。言及は主題の確定を意味せず、数量が別版を指す場合もあります。source_keywords はページのキーワードと分類、source_features は数量・装丁・素材の手掛かり（1,134 件）です。全文と画像は source_url をご覧ください。
+
+2,015 件すべてに解説、検索語、紹介文の筆者 source_byline があり、原著の責任者 responsibility と区別しています。items.review_batch は初回承認の回次（initial、catalog、supplement）を示し、snapshot.json の coverage に各回の追加数と未公開の理由を記載しています。元の収集日を維持し、2026-12-28 に改訂しました。
+
+```sql
+SELECT review_batch, COUNT(*) AS files, COUNT(DISTINCT book_id) AS records
+FROM items GROUP BY review_batch
+ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 ELSE 3 END;
+```

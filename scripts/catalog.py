@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 import sqlite3
 import tempfile
-from source import uid, detail
+from source import uid, detail, notes
 
 ROOT = Path(__file__).resolve().parents[1]
 TABLES = ("books", "listings", "production", "items")
@@ -114,6 +114,18 @@ def validate(db):
     require(db.execute("PRAGMA integrity_check").fetchone() == ("ok",), "integrity")
 
 
+def check_coverage(db, coverage):
+    batches = dict(db.execute("SELECT review_batch,count(*) FROM items GROUP BY review_batch"))
+    require(batches == coverage["batches"], "review batches")
+    rest = coverage["restricted"]
+    other = rest["other"]
+    require(set(other) == {"derivative", "support", "archive_video", "duplicate",
+                           "title_conflict", "version_pending", "berkeley"}, "review reasons")
+    counts = [rest["withheld"], rest["unclassified"], *other.values()]
+    require(all(type(n) is int and n >= 0 for n in counts), "restricted counts")
+    require(sum(batches.values()) + sum(counts) == coverage["inventory_files"], "inventory balance")
+
+
 def build(verify=True):
     db = sqlite3.connect(":memory:")
     db.executescript((ROOT / "schema.sql").read_text(encoding="utf-8"))
@@ -127,6 +139,7 @@ def build(verify=True):
     if verify:
         manifest = json.loads((ROOT / "snapshot.json").read_text(encoding="utf-8"))
         require(totals(db) == manifest["counts"], "snapshot counts")
+        check_coverage(db, manifest["coverage"])
         for name in TABLES:
             data = (ROOT / "data" / f"{name}.jsonl").read_bytes()
             require(
@@ -178,7 +191,13 @@ def export(db, directory):
 
 def compare(db, folder):
     for k, u in db.execute("SELECT id,source_url FROM books"):
-        title, meta = detail((folder / k).read_text(encoding="utf-8"), u)
+        page = (folder / k).read_text(encoding="utf-8")
+        title, meta = detail(page, u)
+        cur = db.execute("SELECT * FROM books WHERE id=?", (k,))
+        row = dict(zip((c[0] for c in cur.description), cur.fetchone()))
+        extracted = notes(page, row)
+        for field in ("source_byline", "source_features", "source_keywords", "description"):
+            require(row[field] == extracted.get(field), "source drift " + k + " " + field)
         r = db.execute(
             "SELECT source_title,responsibility,imprint,holding,rights_note,legacy_statement FROM books WHERE id=?",
             (k,),
@@ -207,8 +226,9 @@ def search(db, term):
            FROM books b JOIN listings l ON b.id=l.book_id LEFT JOIN production p ON b.id=p.book_id
            WHERE instr(b.title,?) OR instr(b.source_title,?) OR instr(l.listing_title,?)
               OR instr(b.responsibility,?) OR instr(b.legacy_statement,?) OR instr(p.country,?)
+              OR instr(b.source_keywords,?) OR instr(b.description,?) OR instr(b.source_features,?)
            ORDER BY b.title,b.id"""
-    return db.execute(sql, [term] * 6).fetchall()
+    return db.execute(sql, [term] * 9).fetchall()
 
 
 if __name__ == "__main__":

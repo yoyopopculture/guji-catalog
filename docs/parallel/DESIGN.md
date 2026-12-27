@@ -107,3 +107,21 @@ git ls-remote https://gitee.com/YoyoPop/guji-catalog.git HEAD refs/heads/main
 | **한국어** | HomeLab의 비공개 GitLab 저장소만 배포 원본으로 사용합니다. 보호된 `main` 에 병합하면 개인 컴퓨터를 켜지 않아도 GitLab CI/CD가 자동으로 검증하고 배포합니다. GitHub와 Gitee만 공개합니다. 문서는 6개 언어로 전환하고 문단별로 대조할 수 있습니다. 식별자, 인용문, 질의문, 데이터 값은 원문을 유지합니다. |
 | **English** | The private GitLab repository on HomeLab is the sole publication source. Merging into protected `main` triggers validation and release by GitLab CI/CD independently of personal computers. Only GitHub and Gitee are public. Each document offers six languages and paragraph-by-paragraph comparison. Identifiers, quotations, queries and data values retain their original form. |
 | **Français** | Le dépôt GitLab privé de HomeLab est la seule source de publication. La fusion dans la branche protégée `main` déclenche les contrôles et la publication par GitLab CI/CD, même si les ordinateurs personnels sont éteints. Seuls GitHub et Gitee sont publics. Chaque document se lit en six langues avec une comparaison par paragraphe. Identifiants, citations, requêtes et valeurs conservent leur forme d’origine. |
+
+| 13 | DESIGN |
+| --- | --- |
+| **简体中文** | REQ-606　书目提要与来源 |
+| **繁體中文** | REQ-606　書目提要與來源 |
+| **日本語** | REQ-606　書誌解説と出典 |
+| **한국어** | REQ-606　서지 설명 및 출처 |
+| **English** | REQ-606　Record notes and sources |
+| **Français** | REQ-606　Résumés et sources |
+
+| 14 | DESIGN |
+| --- | --- |
+| **简体中文** | 按书格原页标明撰稿人，保留完整介绍链接。新增可检索的中文提要、逐件首次核准批次和未开放统计。以公开原件集合校验各批次，逐条比对离线详情快照。六语说明共用同一份数据。 |
+| **繁體中文** | 按書格原頁標明撰稿人，保留完整介紹連結。新增可檢索的中文提要、逐件首次核准批次和未開放統計。以公開原件集合校驗各批次，逐條比對離線詳情快照。六語說明共用同一份資料。 |
+| **日本語** | 書格の筆者と全文へのリンクを記録し、中国語解説の検索、資料別の初回承認、未公開集計を追加します。公開資料と各回を照合し、書誌を保存済みのページと突き合わせます。6 言語の説明で同じデータを使います。 |
+| **한국어** | 서격 작성자와 전문 링크를 표시하고 중국어 설명 검색, 파일별 최초 승인 단계, 미공개 통계를 추가합니다. 공개 자료와 각 단계를 대조하고 저장된 페이지와 서지를 개별 확인합니다. 6개 언어의 안내는 같은 데이터를 사용합니다. |
+| **English** | Credit the writer and link to the full Shuge entry. Add searchable Chinese notes, the first approval round for each item and aggregate exclusions. Verify each batch against public items and compare each record with its offline page snapshot. All six guides refer to the same data. |
+| **Français** | Conserver la signature et le lien vers le texte intégral de Shuge. Ajouter les résumés chinois interrogeables, la première validation de chaque fichier et les exclusions agrégées. Comparer chaque lot aux fichiers publics et les notices aux pages archivées. Les six guides décrivent les mêmes données. |

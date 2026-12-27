@@ -6,6 +6,9 @@ CREATE TABLE books(
  category TEXT, era TEXT, subjects TEXT, responsibility TEXT, imprint TEXT, holding TEXT,
  rights_note TEXT, legacy_statement TEXT, work_label TEXT, work_period TEXT, item_label TEXT,
  item_period TEXT, dating_note TEXT, flags TEXT NOT NULL,
+ source_byline TEXT NOT NULL CHECK(length(trim(source_byline))>0),
+ source_keywords TEXT NOT NULL CHECK(length(trim(source_keywords))>0),
+ source_features TEXT, description TEXT NOT NULL CHECK(length(trim(description))>0),
  CHECK((status='source_only' AND item_count=0 AND reader_url IS NULL)
     OR (status='matched' AND item_count>0 AND reader_url IS NOT NULL AND work_period IS NOT NULL
         AND item_period IS NOT NULL AND category IS NOT NULL))
@@ -23,7 +26,8 @@ CREATE TABLE production(
 CREATE TABLE items(
  id TEXT PRIMARY KEY NOT NULL, book_id TEXT NOT NULL REFERENCES books, group_id TEXT NOT NULL,
  format TEXT NOT NULL CHECK(format IN ('pdf','jpeg','png','tiff')),
- bytes INTEGER NOT NULL CHECK(bytes>0), item_period TEXT NOT NULL
+ bytes INTEGER NOT NULL CHECK(bytes>0), item_period TEXT NOT NULL,
+ review_batch TEXT NOT NULL CHECK(review_batch IN ('initial','catalog','supplement'))
 );
 CREATE INDEX by_title ON books(title);
 CREATE INDEX by_original_title ON books(source_title);
@@ -39,5 +43,5 @@ CREATE VIEW bibliography AS
 CREATE VIEW review AS SELECT * FROM bibliography WHERE flags<>'' OR status='source_only';
 CREATE VIEW item_origins AS
  SELECT i.id AS item_id,i.book_id,i.group_id,i.format,i.bytes,i.item_period,p.sequence,p.scope,p.country,
- p.period,p.edition_date,p.event,p.evidence
+ p.period,p.edition_date,p.event,p.evidence,i.review_batch
  FROM items i JOIN production p ON (p.book_id=i.book_id AND p.group_id=i.group_id);

@@ -30,3 +30,7 @@ git ls-remote https://gitee.com/YoyoPop/guji-catalog.git HEAD refs/heads/main
 ## REQ-599 · Publication source and translations
 
 The private GitLab repository on HomeLab is the sole publication source. Merging into protected `main` triggers validation and release by GitLab CI/CD independently of personal computers. Only GitHub and Gitee are public. Each document offers six languages and paragraph-by-paragraph comparison. Identifiers, quotations, queries and data values retain their original form.
+
+## REQ-606　Record notes and sources
+
+Credit the writer and link to the full Shuge entry. Add searchable Chinese notes, the first approval round for each item and aggregate exclusions. Verify each batch against public items and compare each record with its offline page snapshot. All six guides refer to the same data.

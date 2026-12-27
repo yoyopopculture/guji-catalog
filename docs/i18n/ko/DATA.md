@@ -46,3 +46,15 @@ work_label 과 work_period 는 저술, 창작 또는 피사체의 연대입니�
 bibliography 는 서지별 요약입니다. review 는 플래그가 있거나 출처만 있는 서지를 담습니다. item_origins 는 원본과 제작 기록을 연결합니다. 제작 기록이 여러 건이면 같은 원본이 반복되므로 용량과 수량은 items 에서 집계하세요.
 
 합법적으로 확보한 HTML을 별도 디렉터리에 확장자 없이 서지 ID로 저장하고 `python3 scripts/catalog.py --compare /path/to/snapshots` 를 실행하세요. 출처에 접속하지 않고 짧은 필드를 오프라인에서 비교합니다. 정정 후 공개 범위를 재확인하고 버전을 기록한 뒤 snapshot.json 을 갱신합니다. SQLite와 CSV는 오프라인으로 다시 만들 수 있습니다. 원본의 현재 상태는 보관자가 별도로 확인해야 합니다.
+
+## 서지 설명 및 출처
+
+description은 서격의 공개 페이지를 바탕으로 YoyoPop이 오프라인에서 자동 작성한 중국어 검색용 설명입니다. 소개문 속 용어, 관련 서명, 형태 단서와 연결 정보를 담습니다. 용어가 등장해도 주제가 확정되지는 않으며 수량은 다른 판본을 가리킬 수 있습니다. source_keywords는 페이지 키워드와 분류, source_features는 수량·장정·재료 단서(1,134건)입니다. 전문과 이미지는 source_url에서 확인하세요.
+
+2,015건 전체에 설명, 검색어, 소개문 작성자 source_byline이 있습니다. 원저작물의 책임자 responsibility와 구분합니다. items.review_batch는 최초 승인 단계(initial, catalog, supplement)를 뜻합니다. snapshot.json의 coverage에 단계별 추가 수와 미공개 사유를 기록했습니다. 원래 수집일을 유지하고 2026-12-28에 개정했습니다.
+
+```sql
+SELECT review_batch, COUNT(*) AS files, COUNT(DISTINCT book_id) AS records
+FROM items GROUP BY review_batch
+ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 ELSE 3 END;
+```

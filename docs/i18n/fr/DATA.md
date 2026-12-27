@@ -46,3 +46,15 @@ Sur 1 970 ensembles, 359 ont une période pour l’œuvre ou le sujet, 1 763
 bibliography récapitule les notices. review regroupe les notices signalées ou sans autre donnée que la source. item_origins relie fichiers et mentions de production. Plusieurs mentions par groupe répètent le même fichier. Calculer les tailles et quantités directement dans items.
 
 Pour renouveler la vérification, placez les captures HTML obtenues légalement dans un dossier distinct, avec pour nom l’identifiant de notice sans extension. Exécutez `python3 scripts/catalog.py --compare /path/to/snapshots`. Les champs courts sont comparés hors ligne sans contacter la source. Après correction, revérifiez le périmètre de diffusion, consignez la version et actualisez snapshot.json. SQLite et CSV se reconstruisent hors ligne. Seul le dépositaire peut vérifier séparément l’état actuel des originaux.
+
+## Résumés et sources
+
+YoyoPop génère hors ligne des résumés de recherche en chinois (description) à partir des pages publiques de Shuge. Ils signalent termes, titres associés, indices matériels et correspondances. Une mention ne détermine pas le sujet et les quantités peuvent concerner une autre édition. source_keywords regroupe mots-clés et catégories. source_features indique quantité, reliure ou matériaux pour 1 134 notices. Consulter source_url pour le texte intégral et les images.
+
+Les 2 015 notices ont un résumé, des mots-clés et une signature source_byline distincte des auteurs de l’œuvre (responsibility). items.review_batch indique la première validation (initial, catalog ou supplement). Le bloc coverage de snapshot.json donne les ajouts successifs et les motifs d’exclusion. Révision du 2026-12-28 sans changer la date de collecte.
+
+```sql
+SELECT review_batch, COUNT(*) AS files, COUNT(DISTINCT book_id) AS records
+FROM items GROUP BY review_batch
+ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 ELSE 3 END;
+```
