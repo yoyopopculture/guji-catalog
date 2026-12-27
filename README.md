@@ -1,0 +1,56 @@
+# 悠遊泡泡古籍資料庫 · Guji Catalog
+
+從一條書目查到不同版本的製作年代、來源國、著錄依據及可閱讀的原件。收錄書格新舊站公開著錄，古籍、稿鈔本、書畫、碑拓、輿圖和影像一併編目。
+
+[書格新版資源集](https://www.shuge.org/collections/) · [書格舊版目錄](https://old.shuge.org/ebooks/) · [悠遊泡泡線上閱讀](https://culture.yoyopop.net/guji/shuge/) · [資料字典與查核方法](docs/DATA.md) · [資料授權](data/LICENSE.md)
+
+## 2026-12-27 快照
+
+| 層級 | 數量 | 計數單位 |
+| --- | ---: | --- |
+| 目錄條目 | 2,246 | 新版 65 頁 774 條，舊版 165 頁 1,472 條，含重複索引 |
+| 獨立著錄 | 2,015 | 規範網址去重。新版 774 條，舊版 1,464 條，其中 223 條重疊 |
+| 已對照原件 | 1,970 | 每套至少有一件核准原件。其餘 45 條僅有公開書目 |
+| 著錄分組 | 2,142 | 依照原件的版本與製作資訊分組，含 2,147 筆製作地或出版記載 |
+| 數位原件 | 6,589 | PDF 3,852 件、JPEG 2,602 件、TIFF 99 件、PNG 36 件 |
+
+同名不代表同一著錄。例見[《史記》](https://www.shuge.org/view/song_ben_shi_ji/)，原著屬西漢，所錄版本為南宋慶元年間刊本。[《毛詩品物圖考》](https://www.shuge.org/view/mao_shi_pin_wu_tu_kao/)包含中國清代與日本江戶時代兩組，[《天龍山石窟》](https://www.shuge.org/view/tian_long_shan_shi_ku/)分列石窟年代、拍攝時間和影集出版年。
+
+## 使用
+
+資料可直接從 [books.jsonl](data/books.jsonl) 讀取，每行一筆 UTF-8 JSON。Python 3.9 以上，僅使用標準函式庫。以下指令在專案根目錄執行，無須網路、帳號或生產資料庫。
+
+```bash
+python3 scripts/catalog.py --search 医说
+python3 scripts/catalog.py --out dist
+python3 scripts/explorer.py
+python3 -m unittest discover -s tests
+```
+
+也可執行 `make build`。雙擊 `dist/index.html` 即可離線搜尋、比較版本。只有主動點選來源或閱讀連結才需連網。試算表用戶可開啟 `dist/bibliography.csv`，匯入時將識別碼指定為文字，以保留開頭的零。使用 SQLite 的讀者可開啟 `dist/guji.sqlite3`。
+
+### 查詢同書的不同製作地
+
+```sql
+SELECT b.title, b.work_period, p.country, p.period, p.evidence
+FROM books b JOIN production p ON p.book_id=b.id
+WHERE b.source_title='毛诗品物图考'
+ORDER BY p.country;
+```
+
+### 以件為單位統計格式和容量
+
+```sql
+SELECT format, count(*) AS files, sum(bytes) AS total_bytes
+FROM items GROUP BY format;
+```
+
+## 查核與勘誤
+
+原始目錄和詳情採同日公開頁面快照。已核對每條來源網址與題名，逐套對照閱讀平台，逐件檢查核准索引、大小、修改時間和檔案格式簽名。未對原件逐頁驗證，檔案頭檢查不能證明整件完整或全書無缺。來源撤下或權利異動時，請以目前館藏及閱讀平台為準。
+
+請用書目 ID、欄位、修正值及可查來源提出勘誤。不要在議題或提交中上傳原件、帳號資料、內網路徑、下載憑證或未公開資料。
+
+## 授權
+
+資料整理採 [CC BY 4.0](data/LICENSE.md)，程式碼及其文件採 [MIT](LICENSE)。資料集不包含影像、古籍原件或完整網頁，不代表任何館藏機構授權轉載原件。專案由悠遊泡泡整理，與書格各自獨立運作。

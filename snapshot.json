@@ -1,0 +1,31 @@
+{
+  "version": "2026.12.27",
+  "as_of": "2026-12-27",
+  "counts": {
+    "books": 2015,
+    "listings": 2246,
+    "production": 2147,
+    "items": 6589,
+    "matched": 1970,
+    "source_only": 45,
+    "groups": 2142,
+    "bytes": 2126399776854,
+    "work_dated": 359,
+    "items_dated": 5908,
+    "books_with_dated_items": 1763,
+    "new_records": 774,
+    "old_records": 1464
+  },
+  "sources": [
+    "https://www.shuge.org/collections/",
+    "https://old.shuge.org/ebooks/",
+    "https://culture.yoyopop.net/guji/shuge/"
+  ],
+  "data_license": "CC-BY-4.0",
+  "sha256": {
+    "books": "f76a5c0f6d5c77c04b80cb5486a52b124bdedee389d3ae910726da9de3f50214",
+    "listings": "630a3785804098eda3483ae4fdbb9af58de8a1067da236b8b59dc6616a7b9c9f",
+    "production": "70c6fa58cc19be7b2bd5b72804169bb9b07b14872a9f5776be6d9fe6e4fbd062",
+    "items": "85c561bdc0dace2d5277ff17a8a6023ac9adce0e68472f7543e66e8a263623ec"
+  }
+}

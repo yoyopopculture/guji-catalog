@@ -1,0 +1,40 @@
+"""Build a network-independent browser from the validated snapshot."""
+
+from pathlib import Path
+import json
+import sqlite3
+from catalog import ROOT, build
+
+
+def render(db):
+    db.row_factory = sqlite3.Row
+    records = {}
+    for r in db.execute("SELECT * FROM books ORDER BY status, title, id"):
+        records[r["id"]] = dict(r, listings=[], groups={})
+    for r in db.execute("SELECT * FROM listings"):
+        records[r["book_id"]]["listings"].append(
+            [r["series"], r["page"], r["listing_title"]]
+        )
+    for r in db.execute(
+        "SELECT book_id,group_id,format,count(*) AS n FROM items GROUP BY book_id,group_id,format"
+    ):
+        g = records[r["book_id"]]["groups"].setdefault(
+            r["group_id"], dict(formats=[], places=[])
+        )
+        g["formats"].append([r["format"], r["n"]])
+    for r in db.execute("SELECT * FROM production ORDER BY group_id,sequence"):
+        records[r["book_id"]]["groups"][r["group_id"]]["places"].append(dict(r))
+    raw = json.dumps(
+        list(records.values()), ensure_ascii=False, separators=(",", ":")
+    ).replace("<", r"\u003c")
+    return (
+        (ROOT / "scripts/explorer.html")
+        .read_text(encoding="utf-8")
+        .replace("%%SNAPSHOT%%", raw)
+    )
+
+
+if __name__ == "__main__":
+    dest = Path("dist")
+    dest.mkdir(exist_ok=True)
+    (dest / "index.html").write_text(render(build()), encoding="utf-8")

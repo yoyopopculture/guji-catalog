@@ -1,0 +1,42 @@
+# 資料字典與查核方法
+
+本快照用 UTF-8 JSON Lines 保存，空白來源欄位可省略。匯出後缺欄位為 SQL NULL 或空白 CSV 儲存格。「待考」表示已處理該欄位但證據不足。空白、待考與沒有核准原件是三種不同狀態。
+
+## 四份資料
+
+- **books**　每個規範來源網址一筆。id 為網址 UTF-8 的 SHA-256 前 16 個十六進位字元，僅作識別。source_url、source_title 保留原站連結和題名。title 為站內顯示題名，無站內資料時沿用來源題名。matched 表示本站有核准原件，source_only 只提供來源。reader_url 只用於前者。item_count 為本次對照件數。
+- **listings**　book_id 關聯 books.id。series 的 new、old 分別對應新舊目錄。page 為快照頁碼，隨原站新增可能變動。listing_title 與 entry_url 保留當次目錄題名及連結，可能重複或重新導向。以 books.source_url 為引用主連結。
+- **items**　id 為原件在本資料集的識別碼。book_id、group_id 分別表示書目及著錄組。format、bytes、item_period 分別為格式、位元組數與本件製作或拍攝年代。未提供原件位置。ID 不能用作檔案內容摘要。
+- **production**　group_id 和 sequence 構成複合主鍵。每組只屬於一條書目，可能有多筆製作記載。scope 取 domestic（中國境內）、foreign（國外）或 unknown（待考）。country 按版本當時國別或政權著錄，period 為交代年代的原有表述，edition_date 為另行考定的製作年代，event 指明出版等事件，evidence 為依據與限定。製作地不由作者籍貫、現藏地或語言推算。
+
+## 題名、年代和文獻
+
+books.category、era、subjects 為類型、分類分期和主題。新版依標籤，舊版沿用可核准版本的既有分類，沒有對照的舊版保留空值。分類分期不等於成書年。responsibility、imprint、holding、rights_note 摘自公開欄位，可能包含同頁不同版本的資料。legacy_statement 是舊版書名或出版標示。這些欄位按來源保留原有文字，並未將每一項自動配給某一份原件。
+
+work_label、work_period 描述成書、創作或所攝對象的年代。item_label、item_period 描述本版製作、拓印或拍攝年代。dating_note 記錄判讀依據。影像的出版年見 production.event，不以出版年替代拍攝年。不要把作者生卒、序跋、館藏登記或上網日期直接當成作品年。
+
+1,970 套中，359 套可列作品或對象分期，1,763 套至少一件可列本件年代，兩者兼有 322 套，兩欄均待考 170 套。共有 5,908 件原件可列本件分期。「可列分期」涵蓋約年、時段及年號，不代表精確年份。
+
+## 對照方式
+
+1. 匯總書格新版 65 頁、舊版 165 頁的公開條目。舊站指向 new.shuge.org 的連結改用 www.shuge.org 核對。另核實《東都事略》與《宣大山西三鎮圖說》兩條轉址，原連結保留於 listings。相同規範網址合併索引，僅同名不合併。
+2. 對照 2,015 個詳情頁的 canonical 和題名。僅提取簡短著錄欄位，去除 HTML、部分註釋與多餘空白，保留異題。編目快照與頁面可能有時間差。
+3. 以站內公開詳情逐套比對書目識別碼、來源、分期和核准原件集合。以唯讀方式逐件確認檔案、大小、秒級修改時間與前 1,024 位元組格式簽名，不匯出實體路徑、時間戳、原始檔名或私人清單。6,589 件全數符合。
+4. 原件 ID 由 book_id 和公開附件 ID 組合後取短摘要。著錄組由 book_id 及組內公開附件 ID 排序組合後取短摘要。分組改變時 ID 可能改變。多版共用一條書目，著錄組不等於獨立的物理版本。
+5. 對無核准對照的 45 筆來源不生成閱讀網址、原件或推定年代。此狀態並不表示來源未公開，也不表示與另一條已收書目無關。
+
+## 旗標與視圖
+
+| flags（可並存） | 說明 | 本版記錄數 |
+| --- | --- | ---: |
+| title_variant | 目錄與詳情異題，部分是合輯收錄的單種 | 21 |
+| spacing | 正規化空白後題名一致 | 1 |
+| redirect | 確認轉址 | 2 |
+| same_title | 同題名但規範網址不同 | 77 |
+| work_unknown | 作品或對象年代待考 | 1,611 |
+| item_unknown | 至少一件本件年代待考 | 237 |
+| multiple_groups | 同一書目有多組版本著錄 | 116 |
+
+bibliography 按書目匯總，review 收錄帶旗標或僅有來源的記錄，item_origins 將原件與對應製作著錄連接。一組多筆製作記載時，item_origins 會重複出現同一原件，容量和件數請直接查 items。
+
+重新驗證公開詳情時，可將自行合法取得的 HTML 快照按書目 ID 存到獨立目錄（不加副檔名），執行 `python3 scripts/catalog.py --compare /path/to/snapshots`。程式僅離線核對短欄位，不會向來源站發出請求。校正後應重新核對公開範圍、記錄版本並更新 snapshot.json。現行快照可完全離線重建 SQLite 與 CSV，原件現況核驗需要原件保管方另行操作。
