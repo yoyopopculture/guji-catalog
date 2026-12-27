@@ -116,3 +116,7 @@ Report the record ID, field, proposed value and verifiable source. Keep original
 ## Licensing
 
 [CC BY 4.0](RIGHTS.md) covers the compilation. [MIT](../../../LICENSE) covers code and its documentation. No images, originals or complete web pages are included. This release conveys no institutional permission to republish originals. YoyoPop maintains the project independently of Shuge.
+
+## Weekly check of originals
+
+Every Monday, Beijing time, we compare approved originals with their records. The nas_check entry in snapshot.json keeps this check separate from catalog acquisition and first publication dates. checked_on gives the date. verified counts files whose size and modification time match the approved record. changed and missing list the items.id values for files that differ or could not be found, respectively. We do not hash entire files or inspect individual pages in this check. New files and replacements require separate approval.

@@ -116,3 +116,7 @@ Indiquez l’identifiant de la notice, le champ, la valeur proposée et une sour
 ## Licences
 
 La compilation relève de [CC BY 4.0](RIGHTS.md), le code et sa documentation de [MIT](../../../LICENSE). Le jeu de données ne contient ni images, ni originaux, ni pages web intégrales. Il ne vaut pas autorisation de reproduire les originaux par les institutions qui les conservent. YoyoPop gère ce projet indépendamment de Shuge.
+
+## Vérification hebdomadaire des originaux
+
+Chaque lundi, heure de Pékin, nous vérifions les originaux approuvés. Le champ nas_check de snapshot.json conserve ce relevé sans modifier les dates de collecte des notices ni de première publication. checked_on indique la date de vérification. verified compte les fichiers dont la taille et la date de modification correspondent au relevé approuvé. changed et missing énumèrent les identifiants items.id des fichiers modifiés et introuvables respectivement. Ce contrôle exclut le calcul des empreintes des fichiers entiers et l’examen page par page. Les ajouts et les remplacements exigent une approbation distincte.

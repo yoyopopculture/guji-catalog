@@ -562,3 +562,21 @@ FROM items GROUP BY format;
 | **한국어** | 편집 데이터에는 [CC BY 4.0](../i18n/ko/RIGHTS.md), 코드와 그 문서에는 [MIT](../../LICENSE) 를 적용합니다. 이미지, 고서 원본, 웹 페이지 전체는 포함하지 않습니다. 소장 기관이 원본 전재를 허락한 것으로 볼 수 없습니다. YoyoPop은 서격과 독립적으로 이 프로젝트를 운영합니다. |
 | **English** | [CC BY 4.0](../i18n/en/RIGHTS.md) covers the compilation. [MIT](../../LICENSE) covers code and its documentation. No images, originals or complete web pages are included. This release conveys no institutional permission to republish originals. YoyoPop maintains the project independently of Shuge. |
 | **Français** | La compilation relève de [CC BY 4.0](../i18n/fr/RIGHTS.md), le code et sa documentation de [MIT](../../LICENSE). Le jeu de données ne contient ni images, ni originaux, ni pages web intégrales. Il ne vaut pas autorisation de reproduire les originaux par les institutions qui les conservent. YoyoPop gère ce projet indépendamment de Shuge. |
+
+| 64 | README |
+| --- | --- |
+| **简体中文** | 每周原件核对 |
+| **繁體中文** | 每週原件核對 |
+| **日本語** | 毎週の原資料の照合 |
+| **한국어** | 매주 원본 대조 |
+| **English** | Weekly check of originals |
+| **Français** | Vérification hebdomadaire des originaux |
+
+| 65 | README |
+| --- | --- |
+| **简体中文** | 每周一按北京时间核对已核准原件。snapshot.json 中的 nas_check 单独记录本次核对，不改变书目采集日期或首次开放日期。checked_on 为核对日期，verified 为文件大小和修改时间均符合核准记录的件数。changed 和 missing 分别列出发生变化和未找到的 items.id。核对不包括全文哈希或逐页鉴定。新增文件和替换版本须另行核准。 |
+| **繁體中文** | 每週一按北京時間核對已核准原件。snapshot.json 中的 nas_check 單獨記錄本次核對，不改變書目採集日期或首次開放日期。checked_on 為核對日期，verified 為檔案大小和修改時間均符合核准記錄的件數。changed 和 missing 分別列出發生變化和未找到的 items.id。核對不包括全文雜湊或逐頁鑑定。新增檔案和替換版本須另行核准。 |
+| **日本語** | 毎週月曜日（北京時間）に承認済みの原資料を照合します。snapshot.json の nas_check は書誌の収集日や初回公開日とは別に記録します。checked_on は照合日、verified はファイルサイズと更新日時が承認記録に一致した件数です。changed と missing にはそれぞれ変更された資料と見つからなかった資料の items.id を記載します。ファイル全体のハッシュ計算や各ページの鑑定は行いません。新規ファイルと差し替え版には別途承認が必要です。 |
+| **한국어** | 매주 월요일 베이징 시간 기준으로 승인된 원본을 대조합니다. snapshot.json의 nas_check는 서지 수집일 및 최초 공개일과 별도로 기록합니다. checked_on은 대조 날짜이며 verified는 파일 크기와 수정 시각이 승인 기록과 일치한 건수입니다. changed와 missing에는 각각 변경된 원본과 찾을 수 없는 원본의 items.id를 나열합니다. 파일 전체의 해시 계산이나 페이지별 감정은 포함하지 않습니다. 새 파일과 교체본은 별도 승인이 필요합니다. |
+| **English** | Every Monday, Beijing time, we compare approved originals with their records. The nas_check entry in snapshot.json keeps this check separate from catalog acquisition and first publication dates. checked_on gives the date. verified counts files whose size and modification time match the approved record. changed and missing list the items.id values for files that differ or could not be found, respectively. We do not hash entire files or inspect individual pages in this check. New files and replacements require separate approval. |
+| **Français** | Chaque lundi, heure de Pékin, nous vérifions les originaux approuvés. Le champ nas_check de snapshot.json conserve ce relevé sans modifier les dates de collecte des notices ni de première publication. checked_on indique la date de vérification. verified compte les fichiers dont la taille et la date de modification correspondent au relevé approuvé. changed et missing énumèrent les identifiants items.id des fichiers modifiés et introuvables respectivement. Ce contrôle exclut le calcul des empreintes des fichiers entiers et l’examen page par page. Les ajouts et les remplacements exigent une approbation distincte. |

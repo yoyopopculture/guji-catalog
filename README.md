@@ -116,3 +116,7 @@ FROM items GROUP BY format;
 ## 授權
 
 資料整理採 [CC BY 4.0](data/LICENSE.md)，程式碼及其文件採 [MIT](LICENSE)。資料集不包含影像、古籍原件或完整網頁，不代表任何館藏機構授權轉載原件。專案由悠遊泡泡整理，與書格各自獨立運作。
+
+## 每週原件核對
+
+每週一按北京時間核對已核准原件。snapshot.json 中的 nas_check 單獨記錄本次核對，不改變書目採集日期或首次開放日期。checked_on 為核對日期，verified 為檔案大小和修改時間均符合核准記錄的件數。changed 和 missing 分別列出發生變化和未找到的 items.id。核對不包括全文雜湊或逐頁鑑定。新增檔案和替換版本須另行核准。
