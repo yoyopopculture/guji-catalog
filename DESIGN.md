@@ -9,3 +9,14 @@
 悠遊泡泡的開源專案僅發布至 GitHub 和 Gitee，取代原訂的三平台發布方式。內部 GitLab 繼續用於團隊開發及 CI/CD。
 
 古籍資料庫在 GitHub 使用 `yoyopopculture/guji-catalog`，在 Gitee 使用 `YoyoPop/guji-catalog`。每次發布後，須確認兩站均可匿名讀取，且 `main` 指向同一筆 Git 提交。
+
+## REQ-598　雙站自動同步與查核
+
+公開書目主分支更新時，逐筆檢查新提交、快照摘要、關聯完整性與原件公開範圍。驗證通過後自動發布到兩站。兩站預設分支的提交編號一致，且可匿名讀取該提交，才視為同步完成。若網路中斷，恢復後只補發落後的一站。分支有衝突時停止發布，保留既有歷史供維護者核對。
+
+讀者可分別執行下列指令，比對兩站的第一欄提交編號。
+
+```sh
+git ls-remote https://github.com/yoyopopculture/guji-catalog.git HEAD refs/heads/main
+git ls-remote https://gitee.com/YoyoPop/guji-catalog.git HEAD refs/heads/main
+```
