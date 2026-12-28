@@ -348,7 +348,7 @@
 {"id":"0d2c8f9b62c06713","book_id":"d9589dd5f0793601","group_id":"4099b79372bcb219","format":"jpeg","bytes":3836271,"item_period":"南宋","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"0d3f13e289dfa733","book_id":"830fc1faab820738","group_id":"32c99355fd07c67f","format":"pdf","bytes":306406607,"item_period":"明代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"0d4724026f3a027b","book_id":"7bf26c96c4dc4bf9","group_id":"a6a154a21a51ba91","format":"pdf","bytes":46540896,"item_period":"清嘉慶十年（1805）","review_batch":"catalog","access":"download","rights_note":""}
-{"id":"0d4d08fa60ae2e67","book_id":"18648640618fbd6a","group_id":"d78c2b6a1c0aaa83","format":"pdf","bytes":13187338,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"0d4d08fa60ae2e67","book_id":"18648640618fbd6a","group_id":"d78c2b6a1c0aaa83","format":"pdf","bytes":13187338,"item_period":"1911年（版權年）","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"0d540e28654659e4","book_id":"a0c43dd29137b003","group_id":"7ff58ef3a1650658","format":"pdf","bytes":24133730,"item_period":"明代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"0d5b1ba4a907086a","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2003892,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。","access":"download","rights_note":""}
 {"id":"0d6791842feab9a5","book_id":"4e96f0641672e6a0","group_id":"0dff8cdcc0bd4f17","format":"pdf","bytes":1118810845,"item_period":"明天啓四年","review_batch":"catalog","access":"download","rights_note":""}
@@ -653,7 +653,7 @@
 {"id":"19430b89fe88b212","book_id":"e2b63b08eb14b1b1","group_id":"06eeea71c03c3fc2","format":"pdf","bytes":442820936,"item_period":"清代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"19460c98356ac55c","book_id":"7860dbfe9c289814","group_id":"17ec4830c06e1260","format":"pdf","bytes":325609477,"item_period":"1922至1928年","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"1961845ad214f913","book_id":"706b0ac0a90e575c","group_id":"b8946ec663aa0684","format":"pdf","bytes":1230603097,"item_period":"清乾隆二十八年","review_batch":"initial","access":"download","rights_note":""}
-{"id":"196f8b80c5f048e6","book_id":"7c22146d520c5556","group_id":"1aa214011276d2ac","format":"pdf","bytes":23633448,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"196f8b80c5f048e6","book_id":"7c22146d520c5556","group_id":"1aa214011276d2ac","format":"pdf","bytes":23633448,"item_period":"約天保十二年（1841）","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"1970a792dfd74b7c","book_id":"b29f713ef1eed8f8","group_id":"6c008d585d5c00ff","format":"pdf","bytes":75979285,"item_period":"清光緒二年","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"1972601e6f4ff567","book_id":"92053dced3bcf34c","group_id":"5a023d73b0345149","format":"pdf","bytes":6087782,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"197d61b9beb4482b","book_id":"a57d155395fc8247","group_id":"d364e4e2c60faa86","format":"pdf","bytes":912109801,"item_period":"清道光十九年（1839）","review_batch":"versions","review_evidence":"书格明列道光十九年初印甲本，四份合四十卷，约 3.41 GiB。","access":"download","rights_note":""}
@@ -933,7 +933,7 @@
 {"id":"24696bea3dc21690","book_id":"99fed3d9d4a7759b","group_id":"87a5ce2d15a673dc","format":"pdf","bytes":1200791668,"item_period":"南宋紹興十七年（1147）","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"246cebf854eeb401","book_id":"bf40acd7ac161354","group_id":"13ee1b8a078cf1bf","format":"pdf","bytes":663034746,"item_period":"明代","review_batch":"initial","access":"download","rights_note":""}
 {"id":"2479f941640e79ea","book_id":"177ae9c1a3c382a4","group_id":"a91a106d68948106","format":"pdf","bytes":353644296,"item_period":"清康熙五十六年","review_batch":"catalog","access":"download","rights_note":""}
-{"id":"249e23a41cf921e8","book_id":"7e31642f907223bc","group_id":"df76249bfb60c3dd","format":"pdf","bytes":227855564,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"249e23a41cf921e8","book_id":"7e31642f907223bc","group_id":"df76249bfb60c3dd","format":"pdf","bytes":227855564,"item_period":"1889年","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"24a38059148f234d","book_id":"429922e548c5fe63","group_id":"fb8741e6050b3fca","format":"pdf","bytes":23018450,"item_period":"明代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"24ac7ab182829479","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":12623986,"item_period":"待考","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"24b30fcdc4d24f80","book_id":"cb4c76efb8224277","group_id":"5538a2d00797098e","format":"pdf","bytes":247702306,"item_period":"清末民初","review_batch":"catalog","access":"download","rights_note":""}
@@ -1272,7 +1272,7 @@
 {"id":"3163b987c85e0dc9","book_id":"be5de9fa7b07f722","group_id":"30ddc560addd514e","format":"jpeg","bytes":3593051,"item_period":"北宋大觀二年","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"3164739ab3c72858","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":3484483,"item_period":"約1949至1988年","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"316507a4a9403bbb","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":68883275,"item_period":"民國","review_batch":"supplement","access":"download","rights_note":""}
-{"id":"31671b3d2a01f89d","book_id":"c9eb8059dd06d72e","group_id":"74a1f323657aa188","format":"pdf","bytes":41371948,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"31671b3d2a01f89d","book_id":"c9eb8059dd06d72e","group_id":"74a1f323657aa188","format":"pdf","bytes":41371948,"item_period":"延寶七年（1679）","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"317c4b470464e697","book_id":"2874c3c4c8335065","group_id":"85d3d92ea1b2b463","format":"jpeg","bytes":2488388,"item_period":"清代","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"319184ef9c33f20d","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":9744215,"item_period":"待考","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"31974eea5f4f2cc5","book_id":"878fd64ee2985aff","group_id":"42444a52512a83cf","format":"jpeg","bytes":3516179,"item_period":"約1860至1871年","review_batch":"supplement","access":"download","rights_note":""}
@@ -1316,7 +1316,7 @@
 {"id":"3348f3a018510100","book_id":"2874c3c4c8335065","group_id":"85d3d92ea1b2b463","format":"jpeg","bytes":2769155,"item_period":"清代","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"33732a40c2c3a60e","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":8684096,"item_period":"待考","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"3387e4b79a2d82db","book_id":"a0c43dd29137b003","group_id":"7ff58ef3a1650658","format":"pdf","bytes":268618831,"item_period":"明代","review_batch":"catalog","access":"download","rights_note":""}
-{"id":"338fadd6c1122d0e","book_id":"9f29e07cc15522a9","group_id":"907336d413be2e15","format":"pdf","bytes":157669514,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"338fadd6c1122d0e","book_id":"9f29e07cc15522a9","group_id":"20aa33fa44a2d6b1","format":"pdf","bytes":157669514,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"33902b19b17b3533","book_id":"2833adc795c07664","group_id":"8fa3e90d688f19cc","format":"pdf","bytes":112948174,"item_period":"清代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"3392178096ff2a8a","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":10397470,"item_period":"約1949至1988年","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"33979ff3c74ed5f0","book_id":"f1c725c995f91782","group_id":"f3eebb5717b645e1","format":"pdf","bytes":594981257,"item_period":"明代","review_batch":"catalog","access":"download","rights_note":""}
@@ -1503,7 +1503,7 @@
 {"id":"3b13fdd981677404","book_id":"12a95c58fb8772de","group_id":"a98bc66c27214148","format":"jpeg","bytes":4976936,"item_period":"民國十五年（1926）","review_batch":"recheck","review_evidence":"書格明列上冊全形拓 JPG。001 至 086 圖序連續，逐幅像素尺寸均與上冊 PDF 的對應圖像相符。","access":"download","rights_note":""}
 {"id":"3b1e7863e0684b4a","book_id":"4f658465c44e01bc","group_id":"3f6ab0dc44d9aae1","format":"pdf","bytes":367624197,"item_period":"清代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"3b20778f91d3b397","book_id":"d0454720aab81f04","group_id":"afca30dc9b83682e","format":"pdf","bytes":103931001,"item_period":"待考","review_batch":"supplement","access":"download","rights_note":""}
-{"id":"3b21ff6ef0e5fb0b","book_id":"05b0dbe038df0a60","group_id":"a3958b294641d6fd","format":"pdf","bytes":25597622,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"3b21ff6ef0e5fb0b","book_id":"05b0dbe038df0a60","group_id":"a3958b294641d6fd","format":"pdf","bytes":25597622,"item_period":"19世紀","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"3b28e9a05b9944d1","book_id":"28b17a3113703847","group_id":"832d8ff2dedc8fd7","format":"pdf","bytes":90466115,"item_period":"清代","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"3b2baa80efa86fa5","book_id":"e1fdc7acf7821ad5","group_id":"85152f817380b1f7","format":"pdf","bytes":1061308723,"item_period":"明代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"3b3662f93599616e","book_id":"04bca9d55dae3c94","group_id":"7a8b31c68e4f2853","format":"pdf","bytes":1061757806,"item_period":"江戶時代 · 1779年","review_batch":"initial","access":"download","rights_note":""}
@@ -1795,7 +1795,7 @@
 {"id":"45b58c13cda0e363","book_id":"0509fe1fed771ae7","group_id":"ee2cac297a1137b3","format":"jpeg","bytes":87108357,"item_period":"北宋","review_batch":"initial","access":"download","rights_note":""}
 {"id":"45c696d47fb76968","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":9085302,"item_period":"待考","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"45c94e22809a7c2a","book_id":"17917e638a3d2510","group_id":"c890e8542aa33935","format":"pdf","bytes":1164380804,"item_period":"1906至1909年","review_batch":"catalog","access":"download","rights_note":""}
-{"id":"45cf3c4bf3ed38b2","book_id":"e9da781f0c8c4c6f","group_id":"0a24c2ed34c806f5","format":"pdf","bytes":344510088,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"45cf3c4bf3ed38b2","book_id":"e9da781f0c8c4c6f","group_id":"ee3a803d13bced82","format":"pdf","bytes":344510088,"item_period":"室町時代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"45e7157ae978847b","book_id":"f85a9e65df8fc3a3","group_id":"78b2bb6cfc849ee9","format":"pdf","bytes":689565757,"item_period":"南宋紹熙年間（約）","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"45f5bf3c5852664c","book_id":"3e1c046816c936d3","group_id":"154ceabb25a70b87","format":"pdf","bytes":721531891,"item_period":"清代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"4604d2e3fc2c3e8d","book_id":"a5510b5263a7e9e1","group_id":"f544b77d79c72888","format":"pdf","bytes":88307199,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
@@ -1874,7 +1874,7 @@
 {"id":"4952242a33fec1ff","book_id":"8e2c09ec822a6ed9","group_id":"a8137d4455662d50","format":"jpeg","bytes":10978140,"item_period":"清代","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"495569170aed0577","book_id":"215c9b433bc7a6f8","group_id":"44f828b07a91ed99","format":"pdf","bytes":121297513,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"49614650c37b548f","book_id":"d2d31ca3e9a65fe0","group_id":"505f138984246eb3","format":"pdf","bytes":164894970,"item_period":"待考","review_batch":"initial","access":"download","rights_note":""}
-{"id":"49652408647b2e19","book_id":"04e3f9fe131e4047","group_id":"df146f01d62d2bb6","format":"pdf","bytes":68866592,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"49652408647b2e19","book_id":"04e3f9fe131e4047","group_id":"df146f01d62d2bb6","format":"pdf","bytes":68866592,"item_period":"清道光年間","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"49724d39f67f7f61","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":919106952,"item_period":"清康熙十二至三十一年","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"49752a3d1dba1db3","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":45686195,"item_period":"約1949至1988年","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"4985de466d829bfc","book_id":"1cbae4577fb88ffc","group_id":"0a84e1758f3bff14","format":"pdf","bytes":1007430468,"item_period":"明正統十二年（1447）","review_batch":"catalog","access":"download","rights_note":""}
@@ -2120,7 +2120,7 @@
 {"id":"511088f21fb80076","book_id":"8fb5bf4937c4b1ba","group_id":"6054427aaab60995","format":"pdf","bytes":948559000,"item_period":"清光緒時期","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"51216e58549dd92d","book_id":"a5510b5263a7e9e1","group_id":"f544b77d79c72888","format":"jpeg","bytes":2845572,"item_period":"待考","review_batch":"versions","review_evidence":"原页另列 TIFF 分裁的 37 幅 JPEG，按 01 至 37 核对幅序、尺寸和合计容量。","access":"download","rights_note":""}
 {"id":"51262565f17cf331","book_id":"79f1b9109c9d2cce","group_id":"a013558732c56234","format":"pdf","bytes":18038096,"item_period":"明代","review_batch":"catalog","access":"download","rights_note":""}
-{"id":"512c677f5243f317","book_id":"488be00ec2e34e7a","group_id":"cd1ef5f081974d91","format":"pdf","bytes":244265652,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"512c677f5243f317","book_id":"488be00ec2e34e7a","group_id":"cd1ef5f081974d91","format":"pdf","bytes":244265652,"item_period":"光緒八年（1882）","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"512d2dda8e26ee7b","book_id":"37cfbe65f319e0d0","group_id":"55cbb1ae83fcc93c","format":"pdf","bytes":139943189,"item_period":"唐代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"512eb0bb70ebd40e","book_id":"92053dced3bcf34c","group_id":"dfec0473d4b713a5","format":"jpeg","bytes":4180499,"item_period":"民國二十五年（1936）","review_batch":"versions","review_evidence":"原页另附中国国家图书馆藏周希丁 1936 年拓本整幅图，2508×6371。","access":"download","rights_note":""}
 {"id":"5153435485efeda4","book_id":"990e1137573c58ee","group_id":"9ff005e3cfe27556","format":"jpeg","bytes":9701326,"item_period":"明萬曆三十一年","review_batch":"catalog","access":"download","rights_note":""}
@@ -2557,7 +2557,7 @@
 {"id":"5fc2a435de76db7a","book_id":"a0c43dd29137b003","group_id":"7ff58ef3a1650658","format":"pdf","bytes":54514980,"item_period":"明代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"5fc94c763cc4af5b","book_id":"d8c2ec1bf47d02e4","group_id":"d0d02d4b71ba38c0","format":"jpeg","bytes":837812,"item_period":"待考","review_batch":"attachments","review_evidence":"威爾遜相關文書，書格另列的 13 張 JPEG 依序編號，合計 7.86 MiB。圖序 04/13。","access":"download","rights_note":""}
 {"id":"5fcebac7bd2cc070","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":16079786,"item_period":"待考","review_batch":"supplement","access":"download","rights_note":""}
-{"id":"5fd85f6e6a7e236d","book_id":"05b0dbe038df0a60","group_id":"a3958b294641d6fd","format":"pdf","bytes":18991272,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"5fd85f6e6a7e236d","book_id":"05b0dbe038df0a60","group_id":"a3958b294641d6fd","format":"pdf","bytes":18991272,"item_period":"19世紀","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"5fd8b2238e92d926","book_id":"88688add47f40d2f","group_id":"471d2fbd33ba7b85","format":"pdf","bytes":336791316,"item_period":"1938年","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"5fdb4946ff32bc09","book_id":"35090af3a6824bf6","group_id":"7856e0771e4a0f1d","format":"pdf","bytes":14482965,"item_period":"清代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"5fde57c05b32c2f5","book_id":"e2b63b08eb14b1b1","group_id":"06eeea71c03c3fc2","format":"pdf","bytes":176901271,"item_period":"清代","review_batch":"catalog","access":"download","rights_note":""}
@@ -2791,7 +2791,7 @@
 {"id":"684d159b9404fcd2","book_id":"9fde4670b7772b50","group_id":"f339ee6723a352df","format":"pdf","bytes":1943476305,"item_period":"明代","review_batch":"initial","access":"download","rights_note":""}
 {"id":"68620739cad32e51","book_id":"1dcfc57efdba335b","group_id":"9ea8a9ec59c51d89","format":"jpeg","bytes":2737902,"item_period":"清代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"686dcc2a8ab556b2","book_id":"fe3e930881b40753","group_id":"39c8cd4e85db3f20","format":"pdf","bytes":39662450,"item_period":"清代","review_batch":"catalog","access":"download","rights_note":""}
-{"id":"687c098dfe56957c","book_id":"c41ff62245b5f09f","group_id":"6273102c49bbcb97","format":"pdf","bytes":13131512,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"687c098dfe56957c","book_id":"c41ff62245b5f09f","group_id":"6273102c49bbcb97","format":"pdf","bytes":13131512,"item_period":"文政九年（1826）","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"687e06cc95dd3993","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":30338217,"item_period":"約1949至1988年","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"68896daeb069c5a8","book_id":"abee1ffb72782e49","group_id":"d4c2a17d6d883a9c","format":"pdf","bytes":939462088,"item_period":"清代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"688ceab5730b2979","book_id":"c0d165fe3cf0f0dd","group_id":"ae003d9012fb306c","format":"pdf","bytes":1119484162,"item_period":"清乾隆","review_batch":"catalog","access":"download","rights_note":""}
@@ -2832,7 +2832,7 @@
 {"id":"6a1cfd14f4e28e4d","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":18401820,"item_period":"待考","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"6a1f5b4f9205b82a","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":69614250,"item_period":"約1949至1988年","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"6a2009641a8fd6f3","book_id":"08666eb82fa715a3","group_id":"6a248bd15dc08d79","format":"pdf","bytes":1041694119,"item_period":"清乾隆時期","review_batch":"initial","access":"download","rights_note":""}
-{"id":"6a23dbd79559b032","book_id":"9f29e07cc15522a9","group_id":"907336d413be2e15","format":"pdf","bytes":260011534,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"6a23dbd79559b032","book_id":"9f29e07cc15522a9","group_id":"20aa33fa44a2d6b1","format":"pdf","bytes":260011534,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"6a35fcf3ee7539ae","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"pdf","bytes":1011852920,"item_period":"民國","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"6a39638d9d655f22","book_id":"8e2c09ec822a6ed9","group_id":"a8137d4455662d50","format":"jpeg","bytes":11175269,"item_period":"清代","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"6a494b02f98e2407","book_id":"91e86b260107fe0b","group_id":"e182848b23558f1e","format":"pdf","bytes":86710365,"item_period":"清嘉慶八年（1803）","review_batch":"initial","access":"download","rights_note":""}
@@ -2999,13 +2999,13 @@
 {"id":"6feaa34d0c87ceee","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":232145089,"item_period":"約1949至1988年","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"700f77f1fe2fe026","book_id":"a0c43dd29137b003","group_id":"7ff58ef3a1650658","format":"pdf","bytes":43428248,"item_period":"明代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"7012fb6e6adb9791","book_id":"0a4f4c6a33614a8e","group_id":"afb90c24141c6cd4","format":"pdf","bytes":22580661,"item_period":"明代","review_batch":"catalog","access":"download","rights_note":""}
-{"id":"70164d9824477d06","book_id":"9e175b00de053932","group_id":"6b19a71ff7db332b","format":"pdf","bytes":37982408,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"70164d9824477d06","book_id":"9e175b00de053932","group_id":"6b19a71ff7db332b","format":"pdf","bytes":37982408,"item_period":"約明崇禎十三年（1640）","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"701ab01d4bbe58b2","book_id":"fe3e930881b40753","group_id":"39c8cd4e85db3f20","format":"pdf","bytes":40827444,"item_period":"清代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"704c7a4331dc7fd9","book_id":"5e12ad4984f4eed0","group_id":"1be242695f20d826","format":"pdf","bytes":423863364,"item_period":"明萬曆十九年","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"70527e12f344902f","book_id":"5f076de5b40f9e51","group_id":"2a4f3a3412750e21","format":"jpeg","bytes":42952438,"item_period":"清代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"705a847433e4a56e","book_id":"bb6d445b9b333b96","group_id":"3f14da329cacf162","format":"pdf","bytes":590233943,"item_period":"清代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"705bd41e264be549","book_id":"6598d3eb8d708995","group_id":"6eb98cf3ef52267d","format":"pdf","bytes":99020467,"item_period":"清康熙時期","review_batch":"initial","access":"download","rights_note":""}
-{"id":"705c65963007750d","book_id":"cff2fc30a2f4a41a","group_id":"494266239dc59f6d","format":"pdf","bytes":43619092,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"705c65963007750d","book_id":"cff2fc30a2f4a41a","group_id":"494266239dc59f6d","format":"pdf","bytes":43619092,"item_period":"嘉永七年（1854）","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"7061c2cf50e660b6","book_id":"a5510b5263a7e9e1","group_id":"f544b77d79c72888","format":"jpeg","bytes":3078778,"item_period":"待考","review_batch":"versions","review_evidence":"原页另列 TIFF 分裁的 37 幅 JPEG，按 01 至 37 核对幅序、尺寸和合计容量。","access":"download","rights_note":""}
 {"id":"7065bbec0dff7647","book_id":"3d200bbb80c7643f","group_id":"4997e427b8693847","format":"pdf","bytes":264292897,"item_period":"1933年","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"707174f09e9eab16","book_id":"c499b68e8dd71a6d","group_id":"cd1cc0e4f886bd6d","format":"pdf","bytes":544053700,"item_period":"清康熙四十八年","review_batch":"catalog","access":"download","rights_note":""}
@@ -3331,7 +3331,7 @@
 {"id":"7cc2c8f7d2bfcd6b","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":4825665,"item_period":"待考","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"7cdb87dcef95a464","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":29573969,"item_period":"民國","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"7cdbed660ca028df","book_id":"12a95c58fb8772de","group_id":"a98bc66c27214148","format":"jpeg","bytes":42748358,"item_period":"民國十五年（1926）","review_batch":"recheck","review_evidence":"書格明列上冊全形拓 JPG。001 至 086 圖序連續，逐幅像素尺寸均與上冊 PDF 的對應圖像相符。","access":"download","rights_note":""}
-{"id":"7cde1e4c72aa94ab","book_id":"38de1532c32eb03e","group_id":"342deba2edd8054c","format":"pdf","bytes":58343796,"item_period":"待考","review_batch":"supplement","access":"download","rights_note":""}
+{"id":"7cde1e4c72aa94ab","book_id":"38de1532c32eb03e","group_id":"96f5606bb8474eb3","format":"pdf","bytes":58343796,"item_period":"1844年","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"7ce1967ca1279f44","book_id":"958631ef3eb5bc9d","group_id":"5517992c662f9449","format":"pdf","bytes":92674274,"item_period":"1900年（第一卷）","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"7d0ba28db3e87f15","book_id":"6548c987802cb0a9","group_id":"db41df3425543ab4","format":"pdf","bytes":18830160,"item_period":"約1863至1923年","review_batch":"initial","access":"download","rights_note":""}
 {"id":"7d0c32009386fe71","book_id":"418fb936c1db3922","group_id":"e3824492445286e3","format":"pdf","bytes":762704732,"item_period":"明嘉靖四十一年（1562）","review_batch":"initial","access":"download","rights_note":""}
@@ -3850,7 +3850,7 @@
 {"id":"90e31d26ca726a4d","book_id":"24b4b9c3a80b9bd7","group_id":"ceebce0a2aca6c27","format":"pdf","bytes":90920867,"item_period":"清代","review_batch":"initial","access":"download","rights_note":""}
 {"id":"90ed3a3cfbade310","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":4472652,"item_period":"待考","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"90ee248a08c6ca88","book_id":"30b2edc5129a5963","group_id":"94152d04ac2ec501","format":"jpeg","bytes":13572699,"item_period":"清代","review_batch":"supplement","access":"download","rights_note":""}
-{"id":"9104da5b5314cf13","book_id":"38de1532c32eb03e","group_id":"342deba2edd8054c","format":"pdf","bytes":254896633,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"9104da5b5314cf13","book_id":"38de1532c32eb03e","group_id":"1bcb26bdbc8137ef","format":"pdf","bytes":254896633,"item_period":"1821年","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"910825b35fd08ef1","book_id":"f3e0036fb2f58b90","group_id":"77031657450d8183","format":"jpeg","bytes":31044410,"item_period":"平安時代 · 12世紀","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"910e479be3008eb0","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":7713062,"item_period":"約1949至1988年","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"911444ec01a5ee26","book_id":"990e1137573c58ee","group_id":"9ff005e3cfe27556","format":"jpeg","bytes":10974982,"item_period":"明萬曆三十一年","review_batch":"catalog","access":"download","rights_note":""}
@@ -3909,7 +3909,7 @@
 {"id":"92f5bf6059552f1b","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":246143668,"item_period":"清康熙十二至三十一年","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"92f9a4513838f816","book_id":"a5510b5263a7e9e1","group_id":"f544b77d79c72888","format":"jpeg","bytes":1964200,"item_period":"待考","review_batch":"versions","review_evidence":"原页另列 TIFF 分裁的 37 幅 JPEG，按 01 至 37 核对幅序、尺寸和合计容量。","access":"download","rights_note":""}
 {"id":"92fde9d0916fe5f0","book_id":"10f97c16cb1331b2","group_id":"01e10ea80d4b94e3","format":"pdf","bytes":42847176,"item_period":"明代","review_batch":"versions","review_evidence":"书格原页另列天启春语堂本版画，核对版本及插图分册，32 页。","access":"download","rights_note":""}
-{"id":"92fef29ab0cb790f","book_id":"3c30125db42a0e32","group_id":"5f88481fb8192b98","format":"pdf","bytes":330956798,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"92fef29ab0cb790f","book_id":"3c30125db42a0e32","group_id":"5f88481fb8192b98","format":"pdf","bytes":330956798,"item_period":"約清道光年間","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"92ff8370aa37cbd7","book_id":"a5510b5263a7e9e1","group_id":"f544b77d79c72888","format":"jpeg","bytes":1698527,"item_period":"待考","review_batch":"versions","review_evidence":"原页另列 TIFF 分裁的 37 幅 JPEG，按 01 至 37 核对幅序、尺寸和合计容量。","access":"download","rights_note":""}
 {"id":"9304143b42a7e9e2","book_id":"217cfdf2defe2a1e","group_id":"34d698aa264f4638","format":"pdf","bytes":28631547,"item_period":"清代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"9306a8f00314ab24","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":19549557,"item_period":"約1949至1988年","review_batch":"supplement","access":"download","rights_note":""}
@@ -4387,12 +4387,12 @@
 {"id":"a2fcaec2d5d17630","book_id":"e1dd701ed5b5a434","group_id":"df336c958f54df3b","format":"tiff","bytes":609873380,"item_period":"元代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"a304fc0b9f1540a2","book_id":"a2dafab6f6a902d6","group_id":"c9aad7838d376700","format":"pdf","bytes":97773764,"item_period":"約1910至1911年","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"a30b3805502f9a42","book_id":"86f743bcf7756855","group_id":"e02faf85b02947e5","format":"pdf","bytes":707698850,"item_period":"清乾隆十一年（1746）","review_batch":"catalog","access":"download","rights_note":""}
-{"id":"a31395c1351476f8","book_id":"65f251f477502080","group_id":"ce6f3bde3f643ea7","format":"pdf","bytes":8276439,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"a31395c1351476f8","book_id":"65f251f477502080","group_id":"ce6f3bde3f643ea7","format":"pdf","bytes":8276439,"item_period":"約明治十三年（1880）","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"a323588764ca2d1d","book_id":"06f5cd31b4b8133c","group_id":"6f15c8855c18fcb0","format":"jpeg","bytes":2188611,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"a325d166647002fb","book_id":"990e1137573c58ee","group_id":"9ff005e3cfe27556","format":"jpeg","bytes":10053584,"item_period":"明萬曆三十一年","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"a3273d15c5552d82","book_id":"960405a63d3c0859","group_id":"782ae5b90656e70a","format":"pdf","bytes":31489932,"item_period":"昭和十七年（1942）","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"a3298e9ba0d28406","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":1026470524,"item_period":"清康熙十二至三十一年","review_batch":"catalog","access":"download","rights_note":""}
-{"id":"a32cdf67c5b34c84","book_id":"9f29e07cc15522a9","group_id":"907336d413be2e15","format":"pdf","bytes":150378423,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"a32cdf67c5b34c84","book_id":"9f29e07cc15522a9","group_id":"20aa33fa44a2d6b1","format":"pdf","bytes":150378423,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"a332e1508fe122c1","book_id":"885520210a6f3240","group_id":"ac9bce64724e810a","format":"pdf","bytes":1132167287,"item_period":"清康熙三十七年（1698）","review_batch":"initial","access":"download","rights_note":""}
 {"id":"a33eef3a8517f9ac","book_id":"12a95c58fb8772de","group_id":"a98bc66c27214148","format":"jpeg","bytes":6181419,"item_period":"民國十五年（1926）","review_batch":"recheck","review_evidence":"書格明列上冊全形拓 JPG。001 至 086 圖序連續，逐幅像素尺寸均與上冊 PDF 的對應圖像相符。","access":"download","rights_note":""}
 {"id":"a3423027c38111a6","book_id":"d4d3953caf688879","group_id":"d613213c846fb2f9","format":"jpeg","bytes":16303775,"item_period":"12世紀","review_batch":"supplement","access":"download","rights_note":""}
@@ -4413,7 +4413,7 @@
 {"id":"a3f3bc9452f2777c","book_id":"cfc43208237fc4b5","group_id":"d8c3c158ff405f91","format":"pdf","bytes":151658861,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"a3fee122eeb81825","book_id":"516a8bd9714b5ddf","group_id":"282eaaf8a46858a6","format":"pdf","bytes":734753966,"item_period":"明代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"a415a993dbb5e996","book_id":"9ae772486c6c0067","group_id":"17be1e3a19bd3893","format":"pdf","bytes":121791076,"item_period":"1928年","review_batch":"catalog","access":"download","rights_note":""}
-{"id":"a42e2bd6ab776162","book_id":"7bf43b71e28c1c4a","group_id":"5b0accee6cc15bb2","format":"pdf","bytes":31681580,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"a42e2bd6ab776162","book_id":"7bf43b71e28c1c4a","group_id":"5b0accee6cc15bb2","format":"pdf","bytes":31681580,"item_period":"約1782至1792年","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"a4475c9ca623d6e2","book_id":"71d0bc3aaa9b20e2","group_id":"2bc15f4c9d563770","format":"pdf","bytes":82068053,"item_period":"南宋","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"a44a831f1550f650","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":11650179,"item_period":"約1949至1988年","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"a44f5975cac124af","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":2345721,"item_period":"約1949至1988年","review_batch":"supplement","access":"download","rights_note":""}
@@ -4438,7 +4438,7 @@
 {"id":"a4bd81da91337128","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":16308724,"item_period":"約1949至1988年","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"a4c9fc57cf00ca52","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":24818085,"item_period":"民國","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"a4d287308e6c32c3","book_id":"1f1b7062bd3c2668","group_id":"0ecebbca8522f813","format":"jpeg","bytes":3021179,"item_period":"宋代","review_batch":"supplement","access":"download","rights_note":""}
-{"id":"a4d32dc4082c7ac9","book_id":"cbe5cc65379c267c","group_id":"7a2d4942ac23f241","format":"pdf","bytes":14597682,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"a4d32dc4082c7ac9","book_id":"cbe5cc65379c267c","group_id":"7a2d4942ac23f241","format":"pdf","bytes":14597682,"item_period":"延寶九年（1681）","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"a4f6305a849f48fe","book_id":"be4c93a917e521a6","group_id":"9fc81365f60abb33","format":"pdf","bytes":566072634,"item_period":"清乾隆四十七年（1782）","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"a4fe3e0c43a08237","book_id":"b852e07b16f5ae27","group_id":"f3a136d0dec787e9","format":"png","bytes":588884064,"item_period":"唐代","review_batch":"initial","access":"download","rights_note":""}
 {"id":"a504176d829cada3","book_id":"6b54a62692d330e1","group_id":"f1fb25dc5025536e","format":"pdf","bytes":64447887,"item_period":"唐代","review_batch":"catalog","access":"download","rights_note":""}
@@ -4665,7 +4665,7 @@
 {"id":"acd3a7601937218d","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":27459314,"item_period":"民國","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"acd9a660a387075b","book_id":"12a95c58fb8772de","group_id":"a98bc66c27214148","format":"jpeg","bytes":788332,"item_period":"民國十五年（1926）","review_batch":"recheck","review_evidence":"書格明列上冊全形拓 JPG。001 至 086 圖序連續，逐幅像素尺寸均與上冊 PDF 的對應圖像相符。","access":"download","rights_note":""}
 {"id":"ace520f3f34773f0","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":34206896,"item_period":"約1949至1988年","review_batch":"supplement","access":"download","rights_note":""}
-{"id":"acf0daac1a2c8ab0","book_id":"e9da781f0c8c4c6f","group_id":"0a24c2ed34c806f5","format":"pdf","bytes":277233244,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"acf0daac1a2c8ab0","book_id":"e9da781f0c8c4c6f","group_id":"10efac3f0ab5f209","format":"pdf","bytes":277233244,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"acf12064f1ab295b","book_id":"6201765b5fca31b3","group_id":"404f32648d3aee67","format":"pdf","bytes":11423845,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"acf45f3a5bad2688","book_id":"7e0f091802f47f36","group_id":"f77bd147b925dec3","format":"pdf","bytes":1266714016,"item_period":"明代","review_batch":"initial","access":"download","rights_note":""}
 {"id":"acf7c1b3f2eb5749","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":13247437,"item_period":"約1949至1988年","review_batch":"supplement","access":"download","rights_note":""}
@@ -4930,7 +4930,7 @@
 {"id":"b5e02ae2ce8456bd","book_id":"8ed907ef0d8400d0","group_id":"1b6edc07ef544c31","format":"pdf","bytes":439656687,"item_period":"明萬曆37年","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"b5e3bc224af1f55e","book_id":"1f1b7062bd3c2668","group_id":"0ecebbca8522f813","format":"jpeg","bytes":2910286,"item_period":"宋代","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"b5eff8c237b6c5f2","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":6047354,"item_period":"待考","review_batch":"supplement","access":"download","rights_note":""}
-{"id":"b5f29a575d95c6eb","book_id":"9f29e07cc15522a9","group_id":"907336d413be2e15","format":"pdf","bytes":486972022,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"b5f29a575d95c6eb","book_id":"9f29e07cc15522a9","group_id":"793aff030d05ebb1","format":"pdf","bytes":486972022,"item_period":"1858年（再版）","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"b5f95c77b008c4d0","book_id":"9efc595f15514ce3","group_id":"2715ad38ebe37821","format":"jpeg","bytes":4075911,"item_period":"清光緒三十一年","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"b6018207c510e7f3","book_id":"766ee9c5251cd1b7","group_id":"f948c6fd08dcae79","format":"pdf","bytes":59200490,"item_period":"明隆慶時期","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"b60a8b0239c8e9ae","book_id":"32a3845c1311591f","group_id":"39b65cdf0a8c6d65","format":"pdf","bytes":1015958103,"item_period":"清道光九年（1829）","review_batch":"initial","access":"download","rights_note":""}
@@ -6039,7 +6039,7 @@
 {"id":"de48ec3b4c9facf0","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":79985819,"item_period":"約1949至1988年","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"de4b1a8c725f2dd4","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":17430528,"item_period":"約1949至1988年","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"de503a933d184f35","book_id":"8afb73980c2f411f","group_id":"a5e539d939a4e406","format":"pdf","bytes":67992155,"item_period":"清代","review_batch":"catalog","access":"download","rights_note":""}
-{"id":"de5819b1ad23634d","book_id":"e74df300a157f27b","group_id":"3610fa503edd0ddb","format":"pdf","bytes":714174860,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"de5819b1ad23634d","book_id":"e74df300a157f27b","group_id":"3610fa503edd0ddb","format":"pdf","bytes":714174860,"item_period":"1880年（波斯卷）","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"de59b0961ae54dbb","book_id":"e9a0455c5e7860e9","group_id":"f00411531243ca14","format":"pdf","bytes":847128605,"item_period":"明嘉靖三年（1524）","review_batch":"initial","access":"download","rights_note":""}
 {"id":"de6393b754c573f6","book_id":"96d1829dd573323c","group_id":"2b5a3a059c22ad49","format":"pdf","bytes":277626968,"item_period":"清代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"de64767b78f78330","book_id":"e9a0455c5e7860e9","group_id":"f00411531243ca14","format":"pdf","bytes":1468519474,"item_period":"明嘉靖三年（1524）","review_batch":"initial","access":"download","rights_note":""}
@@ -6227,7 +6227,7 @@
 {"id":"e5660812adafb109","book_id":"5cbf01d8e0b421e2","group_id":"b801c8a68b1f9f04","format":"jpeg","bytes":24674521,"item_period":"清代","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"e5696adcfd47b5b9","book_id":"d4d3953caf688879","group_id":"d613213c846fb2f9","format":"pdf","bytes":150553935,"item_period":"12世紀","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"e583b7141c703a91","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":38708376,"item_period":"約1949至1988年","review_batch":"supplement","access":"download","rights_note":""}
-{"id":"e59a25d04cbfbe07","book_id":"05b0dbe038df0a60","group_id":"a3958b294641d6fd","format":"pdf","bytes":33179453,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"e59a25d04cbfbe07","book_id":"05b0dbe038df0a60","group_id":"a3958b294641d6fd","format":"pdf","bytes":33179453,"item_period":"19世紀","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"e5a21dff2485e705","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":8268629,"item_period":"民國","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"e5aa268b4f178cd6","book_id":"61bbea14388316e1","group_id":"7679ef17df142ef5","format":"pdf","bytes":721317120,"item_period":"清康熙56年","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"e5b8d949a102b5f5","book_id":"5d7968421f03c9bf","group_id":"42bec75a7bf1b47c","format":"pdf","bytes":51291224,"item_period":"清代","review_batch":"catalog","access":"download","rights_note":""}
@@ -6538,7 +6538,7 @@
 {"id":"f0a0b0b69b5a632f","book_id":"990e1137573c58ee","group_id":"9ff005e3cfe27556","format":"jpeg","bytes":10387482,"item_period":"明萬曆三十一年","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"f0ac1b887aa71634","book_id":"e9a0455c5e7860e9","group_id":"f00411531243ca14","format":"pdf","bytes":1142620532,"item_period":"明嘉靖三年（1524）","review_batch":"initial","access":"download","rights_note":""}
 {"id":"f0ad168bd3265fc5","book_id":"d8c2ec1bf47d02e4","group_id":"d0d02d4b71ba38c0","format":"jpeg","bytes":786483,"item_period":"待考","review_batch":"attachments","review_evidence":"威爾遜相關文書，書格另列的 13 張 JPEG 依序編號，合計 7.86 MiB。圖序 01/13。","access":"download","rights_note":""}
-{"id":"f0b28815549f164a","book_id":"cf9134d5cc09916c","group_id":"e5ee17abe8d4b891","format":"pdf","bytes":525870966,"item_period":"待考","review_batch":"versions","review_evidence":"书格另附 William Roxburgh 英文图文完整版，三卷共 425 页，约 501 MiB。","access":"download","rights_note":""}
+{"id":"f0b28815549f164a","book_id":"cf9134d5cc09916c","group_id":"e5ee17abe8d4b891","format":"pdf","bytes":525870966,"item_period":"1795年（卷一）","review_batch":"versions","review_evidence":"书格另附 William Roxburgh 英文图文完整版，三卷共 425 页，约 501 MiB。","access":"download","rights_note":""}
 {"id":"f0b611d50bfe0598","book_id":"52c14f935ed8a387","group_id":"defd6bc5d771c783","format":"pdf","bytes":658947954,"item_period":"明代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"f0b80c88ec847cb7","book_id":"99a3d96329f84023","group_id":"24ea45973295f7fa","format":"pdf","bytes":49735803,"item_period":"清代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"f0be3358bb23ce0b","book_id":"94c149843a92dd0e","group_id":"c4aba2ef140abe47","format":"jpeg","bytes":35082266,"item_period":"元代","review_batch":"catalog","access":"download","rights_note":""}
@@ -6624,7 +6624,7 @@
 {"id":"f3ff061560c326f9","book_id":"c4b360334176497e","group_id":"d614a6fef284b97e","format":"pdf","bytes":156267721,"item_period":"明代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"f4029867976cbb2a","book_id":"878fd64ee2985aff","group_id":"42444a52512a83cf","format":"jpeg","bytes":2075623,"item_period":"約1860至1871年","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"f423a0920bc5e002","book_id":"990e1137573c58ee","group_id":"9ff005e3cfe27556","format":"jpeg","bytes":11027799,"item_period":"明萬曆三十一年","review_batch":"catalog","access":"download","rights_note":""}
-{"id":"f42a788141f10d5a","book_id":"b811b22b4a2ce46e","group_id":"cee8c427cba31ab9","format":"pdf","bytes":66370548,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"f42a788141f10d5a","book_id":"b811b22b4a2ce46e","group_id":"cee8c427cba31ab9","format":"pdf","bytes":66370548,"item_period":"1826年（自然史第一卷）","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"f42eac1158c6576c","book_id":"8afb73980c2f411f","group_id":"a5e539d939a4e406","format":"pdf","bytes":29932433,"item_period":"清代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"f42f2d1b6937a025","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":13480157,"item_period":"約1949至1988年","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"f43dac659a283fca","book_id":"a0c43dd29137b003","group_id":"7ff58ef3a1650658","format":"pdf","bytes":36775163,"item_period":"明代","review_batch":"catalog","access":"download","rights_note":""}
@@ -6800,7 +6800,7 @@
 {"id":"fa31132b2b4e027b","book_id":"d0454720aab81f04","group_id":"afca30dc9b83682e","format":"pdf","bytes":78216830,"item_period":"待考","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"fa3899dfdcad4ed1","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":12898438,"item_period":"約1949至1988年","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"fa530220b1c1c979","book_id":"f3cbd9cf0333cc26","group_id":"fa30c6258a8fa7f6","format":"pdf","bytes":2002758011,"item_period":"南宋慶元六年（1200，宋元遞修）","review_batch":"initial","access":"download","rights_note":""}
-{"id":"fa5f3aa3799b6ee1","book_id":"44998d955bb744fb","group_id":"6acb3199394adbdc","format":"pdf","bytes":16709410,"item_period":"待考","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"fa5f3aa3799b6ee1","book_id":"44998d955bb744fb","group_id":"6acb3199394adbdc","format":"pdf","bytes":16709410,"item_period":"明治時代","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"fa61a22abfda8c0e","book_id":"fe3c28ec663f2cf5","group_id":"d3c27d1d0e509f53","format":"pdf","bytes":1591033061,"item_period":"江戶時代 · 後期","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"fa66176d1ba91913","book_id":"c8fee0ce7db9f056","group_id":"890bd17ae0436f81","format":"pdf","bytes":16085121,"item_period":"元代","review_batch":"initial","access":"download","rights_note":""}
 {"id":"faa27814f4dbf40c","book_id":"9efc595f15514ce3","group_id":"2715ad38ebe37821","format":"jpeg","bytes":659525,"item_period":"清光緒三十一年","review_batch":"supplement","access":"download","rights_note":""}

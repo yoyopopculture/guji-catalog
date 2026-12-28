@@ -81,9 +81,14 @@ class TestCatalogue(unittest.TestCase):
             "SELECT count(*), count(DISTINCT book_id), count(review_evidence) "
             "FROM items WHERE review_batch='sources'"
         ).fetchone(), (96, 5, 96))
-        self.assertEqual(self.db.execute(
-            "SELECT count(topics), sum(custodians<>'待考'), sum(custody_history<>'[]') FROM books"
-        ).fetchone(), (1971, 1308, 36))
+        records = sync.load_site((c.ROOT / "data/site.json").read_bytes())["books"]
+        expected = {r["id"]: (r["topics"], r["custodians"], r["custody_history"]) for r in records}
+        self.assertEqual(len(expected), 1971)
+        self.assertTrue(all(all(fields) for fields in expected.values()))
+        actual = self.db.execute(
+            "SELECT id,topics,custodians,custody_history FROM books WHERE status='matched'"
+        )
+        self.assertEqual({key: tuple(values) for key, *values in actual}, expected)
         self.assertEqual(self.db.execute(
             "SELECT book_id,format,count(*),count(DISTINCT group_id),count(review_evidence) "
             "FROM items WHERE review_batch='attachments' GROUP BY book_id,format ORDER BY book_id"

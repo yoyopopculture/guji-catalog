@@ -21,7 +21,7 @@ Start with a catalogue record to compare when and where different editions were 
 | Listings | 2,246 | 774 across 65 new pages and 1,472 across 165 old pages, including repeated entries |
 | Distinct records | 2,015 | By canonical URL. Of 774 new and 1,464 old records, 223 occur in both |
 | Matched sets | 1,971 | At least one item was matched per set. A further 44 records have source metadata only |
-| Description groups | 2,207 | Grouped by edition and production details, with 2,212 statements of origin or publication |
+| Description groups | 2,210 | Grouped by edition and production details, with 2,215 statements of origin or publication |
 | Digital items | 6,947 | 3,940 PDFs, 2,871 JPEGs, 100 TIFFs and 36 PNGs |
 
 A shared title does not establish identity. [《史記》](https://www.shuge.org/view/song_ben_shi_ji/) dates to the Western Han, while the recorded printing dates to the Qingyuan era of the Southern Song. [《毛詩品物圖考》](https://www.shuge.org/view/mao_shi_pin_wu_tu_kao/) has separate groups for Qing China and Edo Japan. [《天龍山石窟》](https://www.shuge.org/view/tian_long_shan_shi_ku/) distinguishes the age of the caves, the photographic exposure and the album publication year.
@@ -87,7 +87,7 @@ Of 229 files checked individually, 96 join five existing records. For 133, the e
 
 [Library of Congress · 2021668851](https://www.loc.gov/item/2021668851/) · [Cleveland Museum of Art · 1977.5 · CC0](https://www.clevelandart.org/art/1977.5) · [国立公文書館 · 二次利用](https://www.digital.archives.go.jp/secondary-use)
 
-The 20 overlapping topics derive from titles and source keywords. Of 1,971 records, 1,308 identify at least one current holder and 663 are unresolved. There are 71 documented custody events for 36 records. Institutions may hold separate copies. Their order does not imply transfers. An empty array means no verified event. Creation and publication dates are distinct from acquisition dates.
+The 20 overlapping topics derive from titles and source keywords. Of 1,971 records, 1,323 identify at least one current holder and 648 are unresolved. There are 71 documented custody events for 36 records. Institutions may hold separate copies. Their order does not imply transfers. An empty array means no verified event. Creation and publication dates are distinct from acquisition dates.
 
 ### Fifth review of editions
 

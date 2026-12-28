@@ -27,7 +27,7 @@ books.category、era、subjects 为类型、分类分期和主题。新版依标
 
 work_label、work_period 描述成书、创作或所摄对象的年代。item_label、item_period 描述本版制作、拓印或拍摄年代。dating_note 记录判读依据。影像的出版年见 production.event，不以出版年替代拍摄年。不要把作者生卒、序跋、馆藏登记或上网日期直接当成作品年。
 
-1,971 套中，404 套可列作品或对象分期，1,823 套至少一件可列本件年代，两者兼有 368 套，两栏均待考 112 套。共有 6,281 件原件可列本件分期。「可列分期」涵盖约年、时段及年号，不代表精确年份。
+1,971 套中，411 套可列作品或对象分期，1,843 套至少一件可列本件年代，两者兼有 371 套，两栏均待考 88 套。共有 6,305 件原件可列本件分期。「可列分期」涵盖约年、时段及年号，不代表精确年份。
 
 ## 对照方式
 
@@ -45,9 +45,9 @@ work_label、work_period 描述成书、创作或所摄对象的年代。item_la
 | spacing | 正规化空白后题名一致 | 1 |
 | redirect | 确认重定向 | 2 |
 | same_title | 同题名但规范网址不同 | 77 |
-| work_unknown | 作品或对象年代待考 | 1,567 |
-| item_unknown | 至少一件本件年代待考 | 185 |
-| multiple_groups | 同一书目有多组版本著录 | 149 |
+| work_unknown | 作品或对象年代待考 | 1,560 |
+| item_unknown | 至少一件本件年代待考 | 166 |
+| multiple_groups | 同一书目有多组版本著录 | 152 |
 
 bibliography 按书目汇总，review 收录带标记或仅有来源的记录，item_origins 将原件与对应制作著录连接。一组多笔制作记载时，item_origins 会重复出现同一原件，容量和件数请直接查 items。
 
@@ -75,4 +75,4 @@ ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 WHEN 'sup
 
 `books.topics` · `books.custodians` · `books.custody_history` (JSON · date, text) · `books.custody_note` · `books.source_url` · `books.reference_url`
 
-内容主题取自题名和来源关键词，20 个主题可交叉统计。1,971 套中 1,308 套至少有一家可辨的现藏机构，663 套待考。36 套有 71 条递藏事件。并列机构可能各藏不同版本，不代表先后转藏。空数组表示暂无可靠事件。成书和开放日期不算入藏时间。
+内容主题取自题名和来源关键词，20 个主题可交叉统计。1,971 套中 1,323 套至少有一家可辨的现藏机构，648 套待考。36 套有 71 条递藏事件。并列机构可能各藏不同版本，不代表先后转藏。空数组表示暂无可靠事件。成书和开放日期不算入藏时间。
