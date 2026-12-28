@@ -179,3 +179,21 @@ git ls-remote https://gitee.com/YoyoPop/guji-catalog.git HEAD refs/heads/main
 | **한국어** | 6개 서목에 PDF 31건, 총 9,720쪽을 추가했습니다. 톈진도서관의 『고일총서』 25건에서 이미 별도로 등록한 『급취편』은 제외했습니다. 별책 삽화 100점은 각각 본문의 그림과 일치합니다. |
 | **English** | Six titles gain 31 PDFs totalling 9,720 pages. The 25 Tianjin Library files for Gu Yi Cong Shu exclude Ji Jiu Pian, already catalogued separately. Each of the 100 images in the separate illustration volume matches an image in the text volumes. |
 | **Français** | Six titres gagnent 31 PDF, soit 9 720 pages. Les 25 fichiers de Gu Yi Cong Shu de la bibliothèque de Tianjin excluent Ji Jiu Pian, déjà catalogué séparément. Les 100 images du recueil illustré correspondent chacune à une image du texte. |
+
+| 21 | DESIGN |
+| --- | --- |
+| **简体中文** | REQ-657　共用著录与分件权限 |
+| **繁體中文** | REQ-657　共用著錄與分件權限 |
+| **日本語** | REQ-657　書誌の共有と資料別の利用条件 |
+| **한국어** | REQ-657　서지 공유와 파일별 이용 권한 |
+| **English** | REQ-657　Shared records and item access |
+| **Français** | REQ-657　Notices communes et accès par fichier |
+
+| 22 | DESIGN |
+| --- | --- |
+| **简体中文** | 阅读站、修复平台及公开数据集使用同一版书目与分件记录。保留书格来源目录及历史核准批次，另列全站现行七类统计。按分件核对制作年代、说明和取用状态，整套权利附注不得直接套用到其他版本。离线导出只含公开书目字段和汇总。 |
+| **繁體中文** | 閱讀站、修復平台及公開資料集使用同一版書目與分件記錄。保留書格來源目錄及歷史核准批次，另列全站現行七類統計。按分件核對製作年代、說明和取用狀態，整套權利附註不得直接套用到其他版本。離線匯出只含公開書目欄位和彙總。 |
+| **日本語** | 3プロジェクトで書誌と資料情報を共有します。出典目録と照合履歴を保存し、現在の全サイト統計を別に示します。年代、説明、利用条件は個々の資料で確認し、別の版に適用しません。オフライン出力は公開項目と集計値のみです。 |
+| **한국어** | 세 프로젝트가 같은 서지와 파일 기록을 사용합니다. 출처 목록과 대조 이력을 보존하고 현재 사이트 통계는 따로 표시합니다. 각 자료의 연대, 설명 및 이용 조건을 확인하며 다른 판본에 일괄 적용하지 않습니다. 오프라인으로는 공개 필드와 집계값만 내보냅니다. |
+| **English** | All three projects use the same records. Keep the source catalogue and its review history separate from current site totals. Check dates, descriptions and access per item. Each edition may carry different restrictions. Offline exports include public fields and aggregates only. |
+| **Français** | Les trois projets utilisent les mêmes notices. Le catalogue source et son historique sont distincts des statistiques actuelles du site. Les dates, descriptions et droits sont vérifiés par fichier et peuvent varier selon les éditions. Les exports hors ligne contiennent les champs publics et les agrégats. |

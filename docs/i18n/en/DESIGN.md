@@ -46,3 +46,7 @@ The earlier cotton illustrations record has three separate groups for black rubb
 ## REQ-623　Round eight · Library copies and supplements
 
 Six titles gain 31 PDFs totalling 9,720 pages. The 25 Tianjin Library files for Gu Yi Cong Shu exclude Ji Jiu Pian, already catalogued separately. Each of the 100 images in the separate illustration volume matches an image in the text volumes.
+
+## REQ-657　Shared records and item access
+
+All three projects use the same records. Keep the source catalogue and its review history separate from current site totals. Check dates, descriptions and access per item. Each edition may carry different restrictions. Offline exports include public fields and aggregates only.

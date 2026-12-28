@@ -40,6 +40,7 @@
 {"group_id":"0564f1ecd975a960","book_id":"20c1ac239d21a46f","sequence":1,"scope":"domestic","country":"中國","period":"明嘉靖時期","evidence":"原件著錄「明嘉靖時期刊本」。"}
 {"group_id":"05650303d4e55700","book_id":"f61633f6920d39f1","sequence":1,"scope":"domestic","country":"中國","period":"清康熙時期","evidence":"書格版本著錄「清康熙時期西陵汪氏蜩寄刊本」。"}
 {"group_id":"057544dd8045d3c9","book_id":"5530827dbdfb70ff","sequence":1,"scope":"unknown"}
+{"group_id":"057823585073d35a","book_id":"136b84b34923c86b","sequence":1,"scope":"unknown","edition_date":"18至19世紀","evidence":"原件著錄及書格另列水粉摹本，未據繪者國籍推定製作地。"}
 {"group_id":"05bc21e6f485e5fb","book_id":"064a5a5b1b1243cb","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"原件著錄「明萬曆時期凌濛初刊朱墨套印本」。"}
 {"group_id":"05cbb83f5bb965f9","book_id":"54a5fd3a0b1779c8","sequence":1,"scope":"domestic","country":"中國","period":"明萬曆時期","evidence":"書格版本著錄「明萬曆時期文華軒刊本」。"}
 {"group_id":"05fdc364f9e860e0","book_id":"bdf35defe555bca0","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"原件著錄「清雍正時期繪本」。"}
@@ -112,7 +113,7 @@
 {"group_id":"0dff8cdcc0bd4f17","book_id":"4e96f0641672e6a0","sequence":1,"scope":"domestic","country":"中國","period":"明天啓四年","evidence":"書格版本著錄「明天啓四年刊本」。"}
 {"group_id":"0e52834ad030407e","book_id":"a8038e3cc07ac1e3","sequence":1,"scope":"domestic","country":"中國","period":"明萬曆時期","evidence":"書格版本著錄明萬曆時期。"}
 {"group_id":"0e5d389552abeadf","book_id":"641ad7118cd8c4ec","sequence":1,"scope":"domestic","country":"中國","period":"明崇禎時期","evidence":"原件著錄「明崇禎時期筆耕山房刊本」。"}
-{"group_id":"0e654849ca932626","book_id":"d81cb9e16d9f39b5","sequence":1,"scope":"domestic","country":"中國","period":"明弘治十八年","evidence":"原件著錄「明弘治十八年彩繪寫本」。"}
+{"group_id":"0e654849ca932626","book_id":"d81cb9e16d9f39b5","sequence":1,"scope":"domestic","country":"中國","period":"待考（明弘治或清代覆鈔）","evidence":"檔題作明弘治十八年彩繪寫本，書格詳介另指出柏林藏本可能為清代覆鈔。"}
 {"group_id":"0e8531b34598623c","book_id":"302be778fb167991","sequence":1,"scope":"domestic","country":"中國","period":"元至順元年之後","evidence":"據原件著錄及書格版本說明，製作時間為元至順元年之後。"}
 {"group_id":"0ecebbca8522f813","book_id":"1f1b7062bd3c2668","sequence":1,"scope":"domestic","country":"中國","period":"宋代","evidence":"原件著錄「宋」。"}
 {"group_id":"0ef025448b41a031","book_id":"1e3d6d14410f7be1","sequence":1,"scope":"foreign","country":"德意志國（威瑪共和國）","period":"1921年","evidence":"德文剪紙圖集由慕尼黑布魯克曼出版社刊行。"}
@@ -215,8 +216,7 @@
 {"group_id":"1bc088e61c25f9bd","book_id":"372b16ad79849d8e","sequence":1,"scope":"domestic","country":"中國","period":"元元統二年","evidence":"原件著錄「元元統二年梅溪書院刻本」。"}
 {"group_id":"1bdb75c3b012be5f","book_id":"aa777e3c1fbe8338","sequence":1,"scope":"domestic","country":"中國","period":"宋代","evidence":"書格版本著錄「宋末元初建陽刊本」。"}
 {"group_id":"1be242695f20d826","book_id":"5e12ad4984f4eed0","sequence":1,"scope":"domestic","country":"中國","period":"明萬曆十九年","evidence":"原件著錄「明萬曆十九年書林周曰校刊本」。"}
-{"group_id":"1c221974366507d9","book_id":"136b84b34923c86b","sequence":1,"scope":"domestic","country":"中國","period":"清乾隆九年","evidence":"乾隆九年宮廷繪本。"}
-{"group_id":"1c298cf8e0898ea8","book_id":"e74176245ee523de","sequence":1,"scope":"unknown"}
+{"group_id":"1c298cf8e0898ea8","book_id":"e74176245ee523de","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"本件著錄「明吳興凌濛初刻朱墨套印本」。"}
 {"group_id":"1c2b96e2450be95e","book_id":"a87d1cef25512a62","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"原件著錄「明刊本」。"}
 {"group_id":"1c52a739a7ffefd0","book_id":"3b308f0d72b45e45","sequence":1,"scope":"domestic","country":"中國","period":"明崇禎十六年（1643）","evidence":"書格版本著錄「明崇禎十六年」。"}
 {"group_id":"1d191ab4b6e034e3","book_id":"1352dcd6923b4805","sequence":1,"scope":"domestic","country":"中國","period":"明天啓元年","evidence":"原件著錄「明天啓元年」。"}
@@ -532,7 +532,7 @@
 {"group_id":"3db1831592546d76","book_id":"8492b3098d8ca717","sequence":1,"scope":"domestic","country":"中國","period":"清道光十年","evidence":"原件著錄「清道光十年刊本」。"}
 {"group_id":"3dd74ba0efc73b82","book_id":"110faaa7af570318","sequence":1,"scope":"domestic","country":"中國","period":"元末","evidence":"據原件著錄所記元末版本。"}
 {"group_id":"3dfddc7810e9733a","book_id":"1c8aa15ed2a33663","sequence":1,"scope":"domestic","country":"中國","period":"清末民國","evidence":"國文教科書系列，學部編譯圖書局等編印。"}
-{"group_id":"3e1935557d5dad9a","book_id":"2982d1f328086fd0","sequence":1,"scope":"unknown"}
+{"group_id":"3e1935557d5dad9a","book_id":"2982d1f328086fd0","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"本件著錄「明淩氏自刊朱墨套印本」。"}
 {"group_id":"3e30a265c91c9c2e","book_id":"cf9134d5cc09916c","sequence":1,"scope":"unknown"}
 {"group_id":"3e6cff6fc576ca17","book_id":"e2b1cadeafea93a6","sequence":1,"scope":"domestic","country":"中國","period":"清嘉慶九年","evidence":"原件著錄「清嘉慶九年刊本」。"}
 {"group_id":"3ed726b39ffd91a6","book_id":"fd93ae61c970aa9a","sequence":1,"scope":"domestic","country":"中國","period":"明天啓時期","evidence":"書格版本著錄「明天啓時期」。"}
@@ -590,7 +590,7 @@
 {"group_id":"449cf040689f1877","book_id":"758cffe9b9a429dd","sequence":1,"scope":"unknown"}
 {"group_id":"44ce954732d42a9e","book_id":"db847a4b533bb2e7","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"原件著錄「清乾隆時期木刻折裝本」。"}
 {"group_id":"44edd155a2d67d60","book_id":"e66e7bc259b7ac7d","sequence":1,"scope":"unknown"}
-{"group_id":"44f2a0a433672b59","book_id":"efcdd8197c01ef1b","sequence":1,"scope":"unknown"}
+{"group_id":"44f2a0a433672b59","book_id":"efcdd8197c01ef1b","sequence":1,"scope":"unknown","edition_date":"1898年","evidence":"原件著錄，原件標示出版年。"}
 {"group_id":"44f828b07a91ed99","book_id":"215c9b433bc7a6f8","sequence":1,"scope":"unknown"}
 {"group_id":"4506595fefe4cfea","book_id":"9afbc91395cc2b7c","sequence":1,"scope":"domestic","country":"中國","period":"明嘉靖","evidence":"據原件著錄所記明嘉靖版本。"}
 {"group_id":"450bbb90fa8a988d","book_id":"112085e247965768","sequence":1,"scope":"foreign","country":"大不列顛及愛爾蘭聯合王國","period":"1827至1838年","evidence":"四冊鳥類圖譜在英國分批初版。"}
@@ -634,7 +634,7 @@
 {"group_id":"494266239dc59f6d","book_id":"cff2fc30a2f4a41a","sequence":1,"scope":"unknown"}
 {"group_id":"4949a4c9ab8bba9b","book_id":"632e74f4190b4d5d","sequence":1,"scope":"domestic","country":"中國","period":"清同治八年（1869）","evidence":"書格版本著錄「清同治八年（己巳1869）楚北崇文書局刊本」。"}
 {"group_id":"4983f4ee602c7619","book_id":"9a20164b30682702","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"原件著錄「清初刊本」。"}
-{"group_id":"499432dd4aa0f99b","book_id":"6ef12bfa7062d174","sequence":1,"scope":"unknown"}
+{"group_id":"499432dd4aa0f99b","book_id":"6ef12bfa7062d174","sequence":1,"scope":"domestic","country":"中國","period":"清光緒十七年（1891）","evidence":"本件著錄「光緒17年石印」。"}
 {"group_id":"4997e427b8693847","book_id":"3d200bbb80c7643f","sequence":1,"scope":"unknown","edition_date":"1933年","evidence":"書格詳介及原件著錄所載本版年份為1933年，製作地另考。"}
 {"group_id":"49cf159ab8c7d951","book_id":"cc698b30fb55ac47","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"書格版本著錄「明代中期繪本」。"}
 {"group_id":"49d691c708cbd098","book_id":"37e8959e4295d0b1","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"原件著錄「明天啓年間刊本」。"}
@@ -674,7 +674,7 @@
 {"group_id":"4eb92d6782c2731f","book_id":"c08b86b7a1c62280","sequence":1,"scope":"domestic","country":"中國","period":"南宋","evidence":"原件著錄「南宋刻本」。"}
 {"group_id":"4ed7e0055a787809","book_id":"98df04d6372fdd62","sequence":1,"scope":"domestic","country":"中國","period":"明天啓元年（1621）","evidence":"書格版本著錄「明天啓元年」。"}
 {"group_id":"4ef05aa9ed43f1ec","book_id":"fdfc940a203f09f5","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"原件著錄「明刻本」。"}
-{"group_id":"4f092aa21ce06023","book_id":"76b3ab4e723507be","sequence":1,"scope":"unknown"}
+{"group_id":"4f092aa21ce06023","book_id":"76b3ab4e723507be","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"本件著錄「清內府寫繪」。"}
 {"group_id":"4f147395f333b250","book_id":"0d553a3b7c0c22a9","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"金谷園刊本。"}
 {"group_id":"4f337557d3ccef8d","book_id":"b43ad1877798bd75","sequence":1,"scope":"domestic","country":"中國","period":"南宋","evidence":"原件著錄「南宋時期麻沙本」。"}
 {"group_id":"4f35cb91f09d03e9","book_id":"0483d6959b4b048f","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"原件著錄「清康熙47年武英殿刊本」。"}
@@ -690,7 +690,7 @@
 {"group_id":"50a32a41aa344ee6","book_id":"f346c4167df5412d","sequence":1,"scope":"foreign","country":"日本","period":"江戶時代 · 1676年","evidence":"狩野永納摹寫的和刻本。"}
 {"group_id":"50aa447574f805f1","book_id":"5e2045bd54970206","sequence":1,"scope":"domestic","country":"中國","period":"清嘉慶十三年（1808）","evidence":"書格版本著錄「清嘉慶十三年」。"}
 {"group_id":"50bb5303a6ae7ce5","book_id":"d3a8ba23876727e4","sequence":1,"scope":"domestic","country":"中國","period":"清乾隆五十九年","evidence":"原件著錄「清乾隆五十九年刊本」。"}
-{"group_id":"510c94243feefc03","book_id":"10958db437661a12","sequence":1,"scope":"unknown"}
+{"group_id":"510c94243feefc03","book_id":"10958db437661a12","sequence":1,"scope":"domestic","country":"中國","period":"南宋","evidence":"本件著錄「南宋臨安府陳宅經籍鋪刊本」。"}
 {"group_id":"512aa4378478a4b0","book_id":"26926e0e885b73b0","sequence":1,"scope":"domestic","country":"中國","period":"五代","evidence":"書格版本著錄「傳爲五代南唐時期繪本」。"}
 {"group_id":"51317366e3b898a1","book_id":"ecaa6ebdd732ada4","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"原件著錄「明嘉靖時期刊本」。"}
 {"group_id":"51342b3b4e28a3c6","book_id":"64fa2e4f47a9c6fb","sequence":1,"scope":"domestic","country":"中國","period":"南宋","evidence":"原件著錄「南宋時期刊本」。"}
@@ -750,6 +750,7 @@
 {"group_id":"593f511420a45bf0","book_id":"ae41e12c72ec0fc9","sequence":1,"scope":"domestic","country":"中國","period":"明萬曆30年","evidence":"原件著錄「明萬曆30年餘氏怡慶堂刊」。"}
 {"group_id":"594e8eb768b9a3ce","book_id":"cfca6d60db716779","sequence":1,"scope":"domestic","country":"中國","period":"明成化元年（1465）","evidence":"書格版本著錄「明成化元年」。"}
 {"group_id":"5963647db8a9293b","book_id":"17f4a37bc6fb9323","sequence":1,"scope":"foreign","country":"大日本帝國","period":"昭和九年（1934）","event":"出版","evidence":"東京座右寶刊行會影印暨鉛印本。"}
+{"group_id":"59781c60321edebb","book_id":"990e1137573c58ee","sequence":1,"scope":"domestic","country":"中國","period":"1941年","evidence":"書格及原件同記玄覽堂叢書景印，萬曆為底本年代。"}
 {"group_id":"598236efbb85a010","book_id":"4bf7b0f48f1703b7","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"書格版本著錄「明萬曆至天啓時期清繪齋」。"}
 {"group_id":"598bd370f717d185","book_id":"8fd3a986e7b9dd24","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"原件著錄「明萬曆時期黃正位刊本」。"}
 {"group_id":"59a03709cec7eef6","book_id":"f3aa543d21f47240","sequence":1,"scope":"unknown"}
@@ -869,19 +870,21 @@
 {"group_id":"687cb16186c6caec","book_id":"89fb943c12e564bc","sequence":1,"scope":"unknown"}
 {"group_id":"688ab95893ecf73a","book_id":"e5c1312dbe8c5bb0","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"萬曆時期如韋館重刊本。"}
 {"group_id":"68ac409a3d35b090","book_id":"5e60436ca0ba4ebb","sequence":1,"scope":"foreign","country":"德意志帝國","period":"1902年","event":"出版","evidence":"北京、天津等地攝影的德文圖冊在柏林出版。"}
+{"group_id":"68b2b16dcd3f98a2","book_id":"136b84b34923c86b","sequence":1,"scope":"domestic","country":"中國","period":"清光緒十三年（1887）","evidence":"書格載卷首七月天津石印書屋摹勒款。"}
 {"group_id":"68c218d939f22b3d","book_id":"818703466ea39094","sequence":1,"scope":"domestic","country":"中國","period":"清乾隆四年（1739）","evidence":"書格版本著錄「清乾隆四年」。"}
 {"group_id":"68de169bfa7d183b","book_id":"3967af200e79637c","sequence":1,"scope":"unknown"}
 {"group_id":"68f2346f0ff5c922","book_id":"43d3328a5e58d67a","sequence":1,"scope":"foreign","country":"日本","period":"江戶時代 · 1728年","evidence":"補卷一至二，享保十三年林九兵衞刊本。"}
 {"group_id":"6906a8c40a2f5524","book_id":"7ef38b04921df345","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"原件著錄「清代繪本」。"}
 {"group_id":"69343bd1b0e53d5a","book_id":"4419909318c5c520","sequence":1,"scope":"domestic","country":"中國","period":"清嘉慶六年（1801）","evidence":"書格版本著錄「清嘉慶六年」。"}
 {"group_id":"695d4819fa8eeac6","book_id":"82404b438560e551","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"原件著錄「清康熙年間刻本」。"}
-{"group_id":"6978c19894623e0d","book_id":"e50dea42e0dbb72e","sequence":1,"scope":"unknown"}
+{"group_id":"6978c19894623e0d","book_id":"e50dea42e0dbb72e","sequence":1,"scope":"domestic","country":"中國","period":"民國七年（1918）","evidence":"書格與原件同記上海交通圖書館出版。"}
 {"group_id":"697c8b51fee12809","book_id":"bad3358d3833d5e2","sequence":1,"scope":"unknown"}
 {"group_id":"6984dd214350c2be","book_id":"4c3ed43886ed86c0","sequence":1,"scope":"domestic","country":"中國","period":"南宋淳熙八年（1181）","evidence":"書格版本著錄「南宋淳熙八年」。"}
 {"group_id":"698ed228da55d5fd","book_id":"958631ef3eb5bc9d","sequence":1,"scope":"unknown"}
 {"group_id":"69bab9b4f3dee4e4","book_id":"d5e63fdad904a399","sequence":1,"scope":"domestic","country":"中國","period":"清康熙5年","evidence":"原件著錄「清康熙5年刊本」。"}
 {"group_id":"69c34dc920179f4d","book_id":"1704549ad17cacf3","sequence":1,"scope":"domestic","country":"中國","period":"明萬曆時期","evidence":"原件著錄「明萬曆時期閩城鄭能琅嬛齋刻本」。"}
 {"group_id":"69e1953c8789b40e","book_id":"832df87ac0d555e8","sequence":1,"scope":"domestic","country":"中國","period":"南宋","evidence":"原件著錄「南宋紹興年間刊本」。"}
+{"group_id":"69e4b60f7b4a8df3","book_id":"136b84b34923c86b","sequence":1,"scope":"domestic","country":"中國","period":"清乾隆九年","evidence":"乾隆九年宮廷繪本。"}
 {"group_id":"69ef36f4d4b0fbbf","book_id":"f169f4f1ebfaf86a","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"王氏三槐堂刻本。"}
 {"group_id":"69f43ff263a70d05","book_id":"8f09fe5c064244f2","sequence":1,"scope":"domestic","country":"中國","period":"清康熙四十七年","evidence":"原件著錄「清康熙四十七年安溪李光地翻刻宋本」。"}
 {"group_id":"6a248bd15dc08d79","book_id":"08666eb82fa715a3","sequence":1,"scope":"domestic","country":"中國","period":"清乾隆時期","evidence":"書格版本著錄「清乾隆時期武英殿刊本」。"}
@@ -947,7 +950,7 @@
 {"group_id":"7080c0a29d60af43","book_id":"5d9cb6a5bebf247f","sequence":1,"scope":"foreign","country":"法蘭西王國","period":"約1776至1788年","evidence":"巴黎刊行的園林銅版畫集，含同系列中國園林圖版。"}
 {"group_id":"70d6f2e13d3759d0","book_id":"006887be5ca89bfc","sequence":1,"scope":"domestic","country":"中國","period":"清康熙時期","evidence":"書格版本著錄「清康熙時期鈐印本」。"}
 {"group_id":"70dff16f202179dd","book_id":"ddd7613aa1906a9e","sequence":1,"scope":"foreign","country":"法蘭西第三共和國","period":"1910年","evidence":"法文鐵路工程圖冊兩卷在巴黎出版。"}
-{"group_id":"70e52c880d6c8091","book_id":"554d8585158d055b","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"書格版本著錄「明末毛氏汲古閣影宋抄本」。"}
+{"group_id":"70e52c880d6c8091","book_id":"554d8585158d055b","sequence":1,"scope":"domestic","country":"中國","period":"明末","evidence":"毛氏汲古閣影宋鈔本，影鈔不取宋本年。"}
 {"group_id":"70e82802bab17178","book_id":"d19223330574b86f","sequence":1,"scope":"domestic","country":"中國","period":"清光緒十八年","evidence":"書格版本著錄「清光緒十八年刊本書名頁記」。"}
 {"group_id":"70eadf790899d127","book_id":"0d8edb711066c877","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"原件著錄「明代書林餘季嶽刊本」。"}
 {"group_id":"71051d86398241cb","book_id":"cb968543d4bfeac6","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"書格版本著錄「清光緒時期粵東臧修堂刊本封面題」。"}
@@ -1145,7 +1148,6 @@
 {"group_id":"86cff641defac8e0","book_id":"a712aaac0895146c","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"書格版本著錄「清光緒時期鈔本」。"}
 {"group_id":"86deaa8089d9614d","book_id":"28b390c717ef0d77","sequence":1,"scope":"domestic","country":"中國","period":"清同治十年（1871）","evidence":"書格版本著錄「清同治十年」。"}
 {"group_id":"87014e8868ca1adb","book_id":"0ba12dd5c6118d6f","sequence":1,"scope":"foreign","country":"日本","period":"江戶時代 · 1835年","evidence":"天保六年躋壽館覆元刊本。"}
-{"group_id":"870bae8ff333a5c7","book_id":"990e1137573c58ee","sequence":1,"scope":"domestic","country":"中國","period":"明萬曆三十一年","evidence":"書格版本著錄「明萬曆三十一年」。"}
 {"group_id":"8724f13e9ec7b0bf","book_id":"57b1b255450a437d","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"依本件著錄區分原作與臨摹、增繪或刻拓時期。"}
 {"group_id":"872c4cb5d3d10b9d","book_id":"2f3e7fa02871a5ff","sequence":1,"scope":"foreign","country":"日本","period":"江戶時代 · 1836年","evidence":"天保七年刊本。"}
 {"group_id":"8742bc34c5b37727","book_id":"5ba479cf842c57f5","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"書格版本著錄「明代」。"}
@@ -1313,7 +1315,7 @@
 {"group_id":"9b0dff4acccd54f9","book_id":"8886178599dc1adc","sequence":1,"scope":"domestic","country":"中國","period":"民國二十六年（1937）","evidence":"書格刊印欄所記民國二十六年（1937）影印本。"}
 {"group_id":"9b17aa5e998724b3","book_id":"77d4ff535348cfe2","sequence":1,"scope":"domestic","country":"中國","period":"清乾隆八年","evidence":"原件著錄「清乾隆八年刊本」。"}
 {"group_id":"9b2966f7cb7bb562","book_id":"67ec8d0b6f6d5276","sequence":1,"scope":"domestic","country":"中國","period":"清嘉慶","evidence":"據原件著錄所記清嘉慶版本。"}
-{"group_id":"9b5107e055d3ed57","book_id":"390073a4d878834e","sequence":1,"scope":"unknown"}
+{"group_id":"9b5107e055d3ed57","book_id":"390073a4d878834e","sequence":1,"scope":"unknown","edition_date":"約1894年","evidence":"書格記此喃字手稿約於一八九四年完成，非原著成書時間。"}
 {"group_id":"9b6ddae275fb6e1a","book_id":"6f23e013a7b3df9d","sequence":1,"scope":"unknown"}
 {"group_id":"9b87981230a1e59a","book_id":"dd5d62eabeaa4b92","sequence":1,"scope":"unknown"}
 {"group_id":"9bb776de3ab9e406","book_id":"36e5421d23b3cfc4","sequence":1,"scope":"domestic","country":"中國","period":"南宋","evidence":"書格版本著錄「南宋時期杭州淨戒院刊本」。"}
@@ -1350,6 +1352,7 @@
 {"group_id":"9f8ae3c6d45234b8","book_id":"ccb786aa67fd6670","sequence":1,"scope":"domestic","country":"中國","period":"宋代","evidence":"書格版本著錄「宋高宗時期浙江刊本」。"}
 {"group_id":"9fc81365f60abb33","book_id":"be4c93a917e521a6","sequence":1,"scope":"domestic","country":"中國","period":"清乾隆四十七年（1782）","evidence":"書格版本著錄「清乾隆四十七年」。"}
 {"group_id":"9fca0cdaec9473d8","book_id":"6a1e75a7f290cfde","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"原件著錄「清乾隆」。"}
+{"group_id":"9ff005e3cfe27556","book_id":"990e1137573c58ee","sequence":1,"scope":"domestic","country":"中國","period":"明萬曆三十一年","evidence":"書格版本著錄「明萬曆三十一年」。"}
 {"group_id":"9ff8a5092df2cdc4","book_id":"42aa9ffcf9eb24e2","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"原件著錄「明刊本」。"}
 {"group_id":"a013558732c56234","book_id":"79f1b9109c9d2cce","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"書格版本著錄「傳明代仇英繪卷末款署」。"}
 {"group_id":"a0b24bf2f3cd39f4","book_id":"11f536679f8c863d","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"原件著錄「明萬曆海寧陳瓛重刊」。"}
@@ -1403,7 +1406,7 @@
 {"group_id":"a67997f5d77576a8","book_id":"44b6323301976960","sequence":1,"scope":"domestic","country":"中國","period":"明嘉靖時期","evidence":"書格版本著錄「明嘉靖時期刊本」。"}
 {"group_id":"a68bdeff0a5f1ffa","book_id":"a129ee381fa37d17","sequence":1,"scope":"domestic","country":"中國","period":"明萬曆二十四年","evidence":"原件著錄「明萬曆二十四年遂州鄭樸校刊本」。"}
 {"group_id":"a69cfcc019447543","book_id":"cd3b432000684efa","sequence":1,"scope":"domestic","country":"中國","period":"明萬曆三十年（1602）","evidence":"書格版本著錄「明萬曆三十年」。"}
-{"group_id":"a6a154a21a51ba91","book_id":"7bf26c96c4dc4bf9","sequence":1,"scope":"unknown"}
+{"group_id":"a6a154a21a51ba91","book_id":"7bf26c96c4dc4bf9","sequence":1,"scope":"domestic","country":"中國","period":"清嘉慶十年（1805）","evidence":"本件著錄「嘉慶10年黃氏士禮居刊本」。"}
 {"group_id":"a6d211328e951b9f","book_id":"7860dbfe9c289814","sequence":1,"scope":"foreign","country":"德意志帝國","period":"1911年、1913年","evidence":"《吐魯番地區的諺語和歌曲》在萊比錫、柏林出版，《高昌》在柏林出版。"}
 {"group_id":"a6d772afaa300352","book_id":"e44b042c9709ca42","sequence":1,"scope":"domestic","country":"中國","period":"明萬曆三十八年","evidence":"原件著錄「明萬曆三十八年書林楊閩齋刊本」。"}
 {"group_id":"a6fe852d604fb210","book_id":"11a4362159cdd050","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"原件著錄「明末刊本」。"}
@@ -1545,7 +1548,7 @@
 {"group_id":"b704b56a89f20293","book_id":"cc35764fa6b2cf31","sequence":1,"scope":"foreign","country":"美利堅合眾國","period":"1948年","evidence":"地圖由美國友誼出版社發行。"}
 {"group_id":"b74ab96974f92a6d","book_id":"141617037bdde650","sequence":1,"scope":"foreign","country":"日本","period":"江戶時代 · 1804年","evidence":"江戶時期《大雅堂畫法》刊本。"}
 {"group_id":"b75297160b2bb7e2","book_id":"286eb5147d497688","sequence":1,"scope":"domestic","country":"中國","period":"明嘉靖三十二年（1553）","evidence":"書格版本著錄「明嘉靖三十二年」。"}
-{"group_id":"b753ee5f372ba97d","book_id":"1f6d13967def0f72","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"原件著錄「清乾隆時期拓本」。"}
+{"group_id":"b753ee5f372ba97d","book_id":"1f6d13967def0f72","sequence":1,"scope":"domestic","country":"中國","period":"清乾隆四十六年（1781）","evidence":"書格明記此拓製於一七八一年。"}
 {"group_id":"b75d874e2c964f8e","book_id":"00c27076b40a9050","sequence":1,"scope":"unknown"}
 {"group_id":"b7618a0b464c85b3","book_id":"280907704e7c5c62","sequence":1,"scope":"unknown"}
 {"group_id":"b793c24aff5c33df","book_id":"9cf618e11b655d7b","sequence":1,"scope":"foreign","country":"日本","period":"明治十七年（1884）","evidence":"《園籬圖譜》明治刊本。"}
@@ -1581,7 +1584,7 @@
 {"group_id":"bb324b384a3be4be","book_id":"30ce95995601fe34","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"原件著錄「清拓本」。"}
 {"group_id":"bb560207fd43a981","book_id":"e4c2d3e75ce84cca","sequence":1,"scope":"unknown"}
 {"group_id":"bb6977b7a1ea4761","book_id":"783f05acb5994bcc","sequence":1,"scope":"domestic","country":"中國","period":"明萬曆10年","evidence":"原件著錄「明萬曆10年刊本」。"}
-{"group_id":"bba8422024173e23","book_id":"01fd3535068a16d9","sequence":1,"scope":"unknown"}
+{"group_id":"bba8422024173e23","book_id":"01fd3535068a16d9","sequence":1,"scope":"domestic","country":"中國","period":"清光緒三十二年（1906）","evidence":"本件著錄「光緒32年石印」。"}
 {"group_id":"bbf4f0a0c8d97904","book_id":"9926c51727d575a0","sequence":1,"scope":"domestic","country":"中國","period":"南宋乾道五年","evidence":"原件著錄「南宋乾道五年建寧府黃三八郎刻本」。"}
 {"group_id":"bbf869725802bf56","book_id":"48056433e4791598","sequence":1,"scope":"domestic","country":"中國","period":"北宋","evidence":"書格版本著錄「北宋元豐五年」。"}
 {"group_id":"bc1c86a8097a6fd2","book_id":"ab36acedcb0173ae","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"明代精鈔彩繪本。"}
@@ -1648,7 +1651,7 @@
 {"group_id":"c2f92ffcb6ab83bf","book_id":"22c6f1c6629a9f98","sequence":1,"scope":"domestic","country":"中國","period":"清嘉慶二十四年（1819）","evidence":"書格版本著錄「清嘉慶二十四年」。"}
 {"group_id":"c31f64495287be4c","book_id":"30508b26c43eedb4","sequence":1,"scope":"unknown"}
 {"group_id":"c33233a56d006f70","book_id":"5871508eaa191390","sequence":1,"scope":"domestic","country":"中國","period":"約清乾隆五十一年","evidence":"據書格詳介所引造辦處檔案分冊著錄。"}
-{"group_id":"c3494a7467703018","book_id":"2e96caf4ed2682a7","sequence":1,"scope":"unknown"}
+{"group_id":"c3494a7467703018","book_id":"2e96caf4ed2682a7","sequence":1,"scope":"unknown","edition_date":"1908年","evidence":"原件著錄，本件精刻本年款。"}
 {"group_id":"c3bb1bf7e14122da","book_id":"ae31c940beee15fb","sequence":1,"scope":"unknown"}
 {"group_id":"c3c4d3119376bb0c","book_id":"360fe8a8cfba9aeb","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"原件著錄「明天啓刻鈐印本」。"}
 {"group_id":"c3cedb71d438988a","book_id":"fca35935b85ce61c","sequence":1,"scope":"domestic","country":"中國","period":"清光緒十一年（1885）","evidence":"書格版本著錄「清光緒十一年（乙酉1885）石印刊本」。"}
@@ -1765,7 +1768,7 @@
 {"group_id":"cef442ad54e9ec54","book_id":"6fb1ce32ebae61fa","sequence":1,"scope":"domestic","country":"中國","period":"明萬曆十四年","evidence":"原件著錄「明萬曆十四年張袠星聚堂刊本」。"}
 {"group_id":"cf06f7a24f9440fe","book_id":"da952af17e3f848b","sequence":1,"scope":"domestic","country":"中國","period":"清乾隆十六年","evidence":"原件著錄「清乾隆十六年無不宜齋刊本」。"}
 {"group_id":"cf11c9ca371d424d","book_id":"bfe0dce8df3ce614","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"原件著錄「明崇禎二年序刊本」。"}
-{"group_id":"cf43a8c2a0157263","book_id":"17e36ec351d4383c","sequence":1,"scope":"unknown"}
+{"group_id":"cf43a8c2a0157263","book_id":"17e36ec351d4383c","sequence":1,"scope":"domestic","country":"中國","period":"民國二十年（1931）","evidence":"本件著錄「1931年哈爾濱北方商業石印」。"}
 {"group_id":"cf4ce20071c86e96","book_id":"453763a77c9fb28c","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"書格版本著錄「明萬曆四十七年」。"}
 {"group_id":"cf508aa2734b10c5","book_id":"d6e5d093f59cb70b","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"原件著錄「清初刻本」。"}
 {"group_id":"cf76db5d24ae7020","book_id":"4581a06dee381559","sequence":1,"scope":"domestic","country":"中國","period":"北宋","evidence":"書格版本著錄「北宋崇寧年間」。"}
@@ -1794,7 +1797,7 @@
 {"group_id":"d261355ab3cf5eb0","book_id":"dfdbe253fc4c75f7","sequence":1,"scope":"unknown"}
 {"group_id":"d268438081ec921f","book_id":"afe43f5151841b89","sequence":1,"scope":"unknown"}
 {"group_id":"d2c73e683c8d1697","book_id":"5eb3ae5e5e66de08","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"書格版本著錄「清康熙十四年」。"}
-{"group_id":"d2cac031e1103d7d","book_id":"249672983f3a93d0","sequence":1,"scope":"unknown"}
+{"group_id":"d2cac031e1103d7d","book_id":"249672983f3a93d0","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"本件著錄「明代繪本」。"}
 {"group_id":"d2cb294bb98b75b6","book_id":"4c37ac2d6f742df2","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"原件著錄「清乾隆年間」。"}
 {"group_id":"d2d9a36933b8ea59","book_id":"efd4a00502fd1e79","sequence":1,"scope":"foreign","country":"日本","period":"江戶時代 · 約1646年","evidence":"狩野山雪作，江戶初期繪卷。"}
 {"group_id":"d2f656b61a5da060","book_id":"71773b7a86c095d7","sequence":1,"scope":"unknown"}
@@ -1877,7 +1880,7 @@
 {"group_id":"db41df3425543ab4","book_id":"6548c987802cb0a9","sequence":1,"scope":"unknown"}
 {"group_id":"db42d508c011436a","book_id":"cc9bbd0c419f5720","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"書格版本著錄「清繪本」。"}
 {"group_id":"db59f2bf9a08e186","book_id":"03db64588984e108","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"書格版本著錄「清嘉慶三年」。"}
-{"group_id":"db8c01bdc36b0b44","book_id":"b83bfeed2315afb4","sequence":1,"scope":"domestic","country":"中國","period":"明宣德三年","evidence":"據原件著錄及書格版本說明，製作時間為明宣德三年。"}
+{"group_id":"db8c01bdc36b0b44","book_id":"b83bfeed2315afb4","sequence":1,"scope":"domestic","country":"中國","period":"明宣德三年（1428）","evidence":"書格據經末款記寫繪告成。"}
 {"group_id":"db8ec0c1f3c5a30c","book_id":"511a1cfbb4c532c6","sequence":1,"scope":"domestic","country":"中國","period":"明萬曆時期","evidence":"書格版本著錄「明萬曆時期」。"}
 {"group_id":"dba65a6958ec88ba","book_id":"415ea9312c5b2fd1","sequence":1,"scope":"foreign","country":"大不列顛及愛爾蘭聯合王國","period":"1921年","evidence":"英文解說及圖版三冊在倫敦出版。"}
 {"group_id":"dbdc29456ddf85a3","book_id":"86ced4143438ac47","sequence":1,"scope":"domestic","country":"中國","period":"明萬曆十二年","evidence":"原件著錄「明萬曆十二年刊本」。"}
@@ -2013,7 +2016,7 @@
 {"group_id":"ed529a280406bcff","book_id":"728bd9253ff593b7","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"原件著錄「明刻本」。"}
 {"group_id":"ed6c2b76b1223986","book_id":"2787b4b5b223d359","sequence":1,"scope":"domestic","country":"中國","period":"清光緒四年（1878）","evidence":"書格版本著錄「清光緒四年」。"}
 {"group_id":"ed78ced31e4a5be1","book_id":"8492b3098d8ca717","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"原件著錄「清乾隆時期拓刊本」。"}
-{"group_id":"ed7934ab195936a5","book_id":"c1ae69301313ec8a","sequence":1,"scope":"unknown"}
+{"group_id":"ed7934ab195936a5","book_id":"c1ae69301313ec8a","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"本件著錄「明刻本」。"}
 {"group_id":"ed9f68c5e1f431af","book_id":"85a9329675c8b982","sequence":1,"scope":"domestic","country":"中國","period":"清乾隆時期","evidence":"書格版本著錄「清乾隆時期揚州藝古堂刻本」。"}
 {"group_id":"edb081916937cbab","book_id":"d25cf12cd9f8bcf8","sequence":1,"scope":"domestic","country":"中國","period":"清光緒二十六年（1900）","evidence":"書格版本著錄「清光緒二十六年」。"}
 {"group_id":"edcd8ddc7fcadd4c","book_id":"ac6acd3c56accb20","sequence":1,"scope":"domestic","country":"中國","period":"清乾隆六十年","evidence":"原件著錄「清乾隆六十年和珅影覆刻南宋劉叔剛本」。"}
@@ -2023,7 +2026,7 @@
 {"group_id":"ee063c9d9a7e2898","book_id":"eae822b77d3f9830","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"書格版本著錄「清嘉慶時期繪本」。"}
 {"group_id":"ee2cac297a1137b3","book_id":"0509fe1fed771ae7","sequence":1,"scope":"domestic","country":"中國","period":"北宋","evidence":"書格版本著錄「北宋時期繪本」。"}
 {"group_id":"ee3e85b387d50de9","book_id":"1274b3e24e791b11","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"書格版本著錄「清嘉慶十一年」。"}
-{"group_id":"ee58d301f8feb22b","book_id":"be555af811482897","sequence":1,"scope":"unknown"}
+{"group_id":"ee58d301f8feb22b","book_id":"be555af811482897","sequence":1,"scope":"domestic","country":"中國","period":"宋代","evidence":"本件著錄「宋刻本」。"}
 {"group_id":"ee6fa6170f0d68aa","book_id":"d6c123727c591223","sequence":1,"scope":"unknown"}
 {"group_id":"eee37faa7cf8ea61","book_id":"8898b35b8eda85de","sequence":1,"scope":"domestic","country":"中國","period":"清康熙36年","evidence":"原件著錄「清康熙36年任懋謙翕和堂重刊本」。"}
 {"group_id":"eefabeb8e3d0ec2a","book_id":"58f64b30d715611a","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"原件著錄「清初錢曾家影宋抄本」。"}
@@ -2094,7 +2097,7 @@
 {"group_id":"f4e0724828b2d617","book_id":"f37a8229873c9e54","sequence":1,"scope":"foreign","country":"大日本帝國","period":"1912年","evidence":"《萬年青盆圖譜》明治四十五年和刊本。"}
 {"group_id":"f4e0724828b2d617","book_id":"f37a8229873c9e54","sequence":2,"scope":"foreign","country":"日本","period":"江戶時代 · 1833年","evidence":"《萬年青譜》天保四年和刊本。"}
 {"group_id":"f505eab95cd69fd1","book_id":"ff06eb5a89c25510","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"書格版本著錄「明崇禎二年」。"}
-{"group_id":"f544b77d79c72888","book_id":"a5510b5263a7e9e1","sequence":1,"scope":"domestic","country":"中國","period":"清乾隆二十二年","evidence":"原件著錄「清乾隆二十二年刻石」。"}
+{"group_id":"f544b77d79c72888","book_id":"a5510b5263a7e9e1","sequence":1,"scope":"domestic","country":"中國","period":"待考（初拓）","evidence":"萬壽山原石初拓，乾隆二十二年是刻石時間，拓年未詳。"}
 {"group_id":"f56299e2377861b9","book_id":"16fb88853d203215","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"依本件著錄區分原作與臨摹、增繪或刻拓時期。"}
 {"group_id":"f5ab4eb88b4ccafe","book_id":"783f05acb5994bcc","sequence":1,"scope":"domestic","country":"中國","period":"清康熙24年","evidence":"原件著錄「清康熙24年刊本」。"}
 {"group_id":"f5ae8f5923b2b7ee","book_id":"1662943b4decd127","sequence":1,"scope":"domestic","country":"中國","period":"明萬曆二十八年","evidence":"原件著錄「明萬曆二十八年新都汪氏環翠堂刊本」。"}

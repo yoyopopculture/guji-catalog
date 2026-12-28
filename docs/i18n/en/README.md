@@ -14,19 +14,29 @@ Start with a catalogue record to compare when and where different editions were 
 
 [GitHub](https://github.com/yoyopopculture/guji-catalog) and [Gitee](https://gitee.com/YoyoPop/guji-catalog) publish identical records, edition comparisons and search tools. Compare the latest commit IDs on `main`. See [snapshot.json](../../../snapshot.json) for the data date and checksums.
 
-## Snapshot of 28 December 2026
+## Snapshot of 28 December 2026 · Shuge source catalogue
 
 | Level | Count | Counting rule |
 | --- | ---: | --- |
 | Listings | 2,246 | 774 across 65 new pages and 1,472 across 165 old pages, including repeated entries |
 | Distinct records | 2,015 | By canonical URL. Of 774 new and 1,464 old records, 223 occur in both |
-| Matched sets | 1,971 | At least one approved item per set. The other 44 records have public metadata only |
-| Description groups | 2,181 | Grouped by edition and production details, with 2,186 statements of origin or publication |
+| Matched sets | 1,971 | At least one item was matched per set. A further 44 records have source metadata only |
+| Description groups | 2,184 | Grouped by edition and production details, with 2,189 statements of origin or publication |
 | Digital items | 6,947 | 3,940 PDFs, 2,871 JPEGs, 100 TIFFs and 36 PNGs |
 
 A shared title does not establish identity. [《史記》](https://www.shuge.org/view/song_ben_shi_ji/) dates to the Western Han, while the recorded printing dates to the Qingyuan era of the Southern Song. [《毛詩品物圖考》](https://www.shuge.org/view/mao_shi_pin_wu_tu_kao/) has separate groups for Qing China and Edo Japan. [《天龍山石窟》](https://www.shuge.org/view/tian_long_shan_shi_ku/) distinguishes the age of the caves, the photographic exposure and the album publication year.
 
-## Coverage and review rounds
+## Site and catalogue coverage
+
+The reading site, conservation platform and dataset share a [public snapshot](../../../data/site.json). Seven categories include locally catalogued sets. Overall counts remove overlaps. Expand 全站七類統計 in the offline browser for catalogued and readable sets, readable files and [unavailable files](https://culture.yoyopop.net/guji/shuge/?info=restricted). Filed copies and system files are counted separately.
+
+```sql
+SELECT category, catalogued, readable, files, remaining FROM site_stats;
+```
+
+## Review history
+
+The following eight rounds document past reviews. Check `items.access` for current availability. Some previously matched files may be suspended.
 
 ### First three rounds
 
@@ -77,7 +87,7 @@ Of 229 files checked individually, 96 join five existing records. For 133, the e
 
 [Library of Congress · 2021668851](https://www.loc.gov/item/2021668851/) · [Cleveland Museum of Art · 1977.5 · CC0](https://www.clevelandart.org/art/1977.5) · [国立公文書館 · 二次利用](https://www.digital.archives.go.jp/secondary-use)
 
-The 20 overlapping topics derive from titles and source keywords. Of 1,971 records, 1,183 identify at least one current holder and 788 are unresolved. There are 71 documented custody events for 36 records. Institutions may hold separate copies. Their order does not imply transfers. An empty array means no verified event. Creation and publication dates are distinct from acquisition dates.
+The 20 overlapping topics derive from titles and source keywords. Of 1,971 records, 1,271 identify at least one current holder and 700 are unresolved. There are 71 documented custody events for 36 records. Institutions may hold separate copies. Their order does not imply transfers. An empty array means no verified event. Creation and publication dates are distinct from acquisition dates.
 
 ### Fifth review of editions
 
@@ -159,20 +169,6 @@ In Beijing time, items.review_batch values initial, catalog and supplement corre
 | [新镌全像孙庞斗志演义](https://old.shuge.org/ebook/sun-pang-dou-zhi-yan-yi/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9f2c49adc90c742f) |
 | [西湖志纂](https://www.shuge.org/view/xi_hu_zhi_zuan/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/03720c21f0661c73) |
 | [龙门二十品](https://old.shuge.org/ebook/longmen-er-shi-pin/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/960405a63d3c0859) |
-
-[Files outside the public collection](https://culture.yoyopop.net/guji/shuge/?info=restricted) · Each file has one primary reason. Of these, 361 are withheld or restricted, 1,567 unclassified and 4,615 fall into the seven groups below.
-
-| Reason | Files | Next check |
-| --- | ---: | --- |
-| Related record, file or edition pending | 706 | Prioritize edition, volume, image order, dimensions and size (154 PDFs and 552 images) |
-| Archives and video | 30 | Inspect 28 ZIP contents and check provenance and rights for 2 MP4s |
-| Same title as an unpublished entry | 1,349 | Verify edition, holding institution and publication status |
-| Berkeley rubbings | 1,415 | Check each accession number, publication evidence and terms |
-| Monochrome and mobile derivatives | 1,046 | Identify separately only when provenance and permissions are clear |
-| Identical copies | 33 | Link to existing records without double counting |
-| System, index and documentation files | 36 | Retain for administration |
-
-Candidates still need approval. Only aggregate figures are provided for these files. Individual records and downloads are excluded.
 
 ## Getting started
 

@@ -1,4 +1,5 @@
 import csv
+import hashlib
 import json
 import sqlite3
 import sys
@@ -9,6 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import catalog as c
 import explorer
+import sync_site as sync
 
 
 class TestCatalogue(unittest.TestCase):
@@ -63,12 +65,11 @@ class TestCatalogue(unittest.TestCase):
         self.assertEqual(row[3], "未曾")
         self.assertIn("問經堂印譜", {r[1] for r in c.search(self.db, "九百三十五方印")})
         data = json.loads((c.ROOT / "snapshot.json").read_text(encoding="utf-8"))["coverage"]
-        self.assertEqual(sum(data["restricted"]["other"].values()), 4615)
+        self.assertEqual(sum(data["batches"].values()), 6947)
         self.assertEqual(self.db.execute(
             "SELECT count(*), count(DISTINCT book_id), count(review_evidence) "
             "FROM items WHERE review_batch='recheck'"
         ).fetchone(), (129, 10, 129))
-        self.assertEqual(data["restricted"]["other"]["version_pending"], 706)
         self.assertEqual(self.db.execute(
             "SELECT count(*), count(DISTINCT book_id), count(review_evidence) "
             "FROM items WHERE review_batch='versions'"
@@ -82,7 +83,7 @@ class TestCatalogue(unittest.TestCase):
         ).fetchone(), (96, 5, 96))
         self.assertEqual(self.db.execute(
             "SELECT count(topics), sum(custodians<>'待考'), sum(custody_history<>'[]') FROM books"
-        ).fetchone(), (1971, 1183, 36))
+        ).fetchone(), (1971, 1271, 36))
         self.assertEqual(self.db.execute(
             "SELECT book_id,format,count(*),count(DISTINCT group_id),count(review_evidence) "
             "FROM items WHERE review_batch='attachments' GROUP BY book_id,format ORDER BY book_id"
@@ -91,9 +92,58 @@ class TestCatalogue(unittest.TestCase):
             "SELECT count(*),count(DISTINCT book_id),count(DISTINCT group_id),count(review_evidence) "
             "FROM items WHERE review_batch='holdings' AND format='pdf'"
         ).fetchone(), (31, 6, 6, 31))
-        data["restricted"]["other"]["duplicate"] += 1
+        data["totals"]["filed"] += 1
         with self.assertRaisesRegex(ValueError, "inventory balance"):
             c.check_coverage(self.db, data)
+
+    def test_projection(self):
+        site = sync.load_site((c.ROOT / "data/site.json").read_bytes())
+        stats = self.db.execute("SELECT * FROM site_stats").fetchall()
+        self.assertEqual(len(stats), 8)
+        for kind, sets, readable, files, remaining, version in stats:
+            row = site["totals"] if kind == "全站去重" else site["kinds"][kind]
+            self.assertEqual((sets, readable, files, remaining), tuple(row[k] for k in sync.METRICS))
+            self.assertEqual(version, site["version"])
+        self.assertEqual(len(site["books"]), 1971)
+        self.assertEqual(sum(len(b["files"]) for b in site["books"]), 6947)
+        rows = self.db.execute("SELECT id,item_period,access,rights_note FROM items").fetchall()
+        self.assertEqual(set(rows), {(f["id"], f["item_period"], f["access"], f["rights_note"])
+                                    for b in site["books"] for f in b["files"]})
+        self.assertEqual(self.db.execute(
+            "SELECT count(*) FROM books WHERE access='catalog_only' AND status='source_only'"
+        ).fetchone()[0], 44)
+        self.assertEqual(self.db.execute(
+            "SELECT count(*) FROM books WHERE description LIKE '%主本製作年代為%書格所附%'"
+        ).fetchone()[0], 6)
+        def rehash():
+            site.pop("version")
+            content = json.dumps(site, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+            site["version"] = hashlib.sha256(content.encode()).hexdigest()
+            return sync.encode(site)
+
+        site["books"][0]["files"][0]["access"] = "invalid"
+        with self.assertRaisesRegex(ValueError, "site version"):
+            sync.load_site(sync.encode(site))
+        with self.assertRaisesRegex(ValueError, "item access"):
+            sync.load_site(rehash())
+        site["books"][0]["files"][0]["path"] = "not public"
+        with self.assertRaisesRegex(ValueError, "item fields"):
+            sync.load_site(rehash())
+        with self.assertRaisesRegex(ValueError, "duplicate field"):
+            sync.load_site('{"files":[],"files":[]}')
+        site["kinds"]["古籍"]["remaining"] += 1
+        with self.assertRaisesRegex(ValueError, "remaining total"):
+            sync.check_stats(site["totals"], site["kinds"])
+
+    def test_source_boundary(self):
+        first = json.loads((c.ROOT / "data/site.json").read_bytes())["books"][0]
+        with self.assertRaisesRegex(ValueError, "unexpected or duplicate book"):
+            sync.project([], [], {"books": [first]})
+        book = {"id": first["id"], "status": "matched"}
+        with self.assertRaisesRegex(ValueError, "unexpected or duplicate item"):
+            sync.project([book], [], {"books": [first]})
+        with self.assertRaisesRegex(ValueError, "incomplete source cohort"):
+            sync.project([book], [], {"books": []})
 
     def test_search(self):
         self.assertIn(
@@ -154,3 +204,5 @@ class TestCatalogue(unittest.TestCase):
         self.assertEqual(len(records), c.totals(self.db)["books"])
         self.assertEqual(sum(b["item_count"] for b in records), c.totals(self.db)["items"])
         self.assertNotIn("%%SNAPSHOT%%", content)
+        self.assertNotIn("%%STATS%%", content)
+        self.assertEqual(sum(len(g["items"]) for b in records for g in b["groups"].values()), 6947)

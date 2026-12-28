@@ -10,10 +10,16 @@ The snapshot uses UTF-8 JSON Lines. Blank source fields may be omitted and expor
 
 ## Four datasets
 
-- **books** — One row per canonical source URL. id is the first 16 hexadecimal characters of the SHA-256 of its UTF-8 bytes, for identification only. source_url and source_title retain the link and title. title uses the local display title or falls back to the source. matched means approved items are available, source_only gives only the source. Only matched records have reader_url. item_count counts matched items.
+- **books** — One row per canonical source URL. id is the first 16 hexadecimal characters of the SHA-256 of its UTF-8 bytes, for identification only. source_url and source_title retain the link and title. title uses the local display title or falls back to the source. matched records a historical item match, source_only gives only the source. Only matched records have reader_url. item_count counts matched items.
 - **listings** — book_id references books.id. series uses new and old for the respective catalogues. page is the page number at capture and may shift. listing_title and entry_url retain the listed title and link, including duplicates or redirects. Cite books.source_url.
 - **items** — id identifies an item in this dataset. book_id and group_id identify the record and description group. format, bytes and item_period give format, byte count and production or exposure period. File locations are withheld. IDs are not content checksums.
 - **production** — group_id and sequence form the composite primary key. Each group belongs to one record and may have several statements. scope is domestic (within China), foreign or unknown. country identifies the country or polity at production. period retains the source wording, edition_date the independently assessed date, event the action such as publication, and evidence the basis and qualifications. Never infer origin from the author's birthplace, current collection or language.
+
+## Shared records and item access
+
+The `version` in `data/site.json` equals `site_version` in `snapshot.json`. Site counts appear in `totals` and `kinds` and export as `site_stats`. Item details cover the original Shuge matches. Run `python3 scripts/sync_site.py data/site.json` to regenerate the tables, then `make build`.
+
+`books.site_description` and `books.site_rights_note` give the site description and rights note. Book `access` summarizes readable versions on the site. `mixed` means permissions vary. Check `items.access` and `items.rights_note` for each item. `download` allows downloads, `read_only` allows viewing and `catalog_only` lists metadata only. Check reuse terms separately.
 
 ## Titles, dates and documentation
 
@@ -21,7 +27,7 @@ books.category, era and subjects record type, classification period and topics. 
 
 work_label and work_period describe composition, creation or the photographed subject. item_label and item_period date the edition, rubbing or exposure. dating_note records the evidence. See production.event for photographic publication, which may differ from exposure. An author's lifetime, preface, colophon, accession or upload date alone cannot date the work.
 
-Of 1,971 sets, 359 have a period for the work or subject, 1,766 have at least one dated item, 323 have both and 168 have neither. Periods are available for 6,241 items and may be approximate dates, intervals or reign eras.
+Of 1,971 sets, 379 have a period for the work or subject, 1,779 have at least one dated item, 343 have both and 156 have neither. Periods are available for 6,216 items and may be approximate dates, intervals or reign eras.
 
 ## Matching procedure
 
@@ -39,9 +45,9 @@ Of 1,971 sets, 359 have a period for the work or subject, 1,766 have at least on
 | spacing | Titles agree after normalising whitespace | 1 |
 | redirect | Verified redirect | 2 |
 | same_title | Same title at different canonical URLs | 77 |
-| work_unknown | Work or subject date unresolved | 1,612 |
-| item_unknown | At least one item lacks a date | 240 |
-| multiple_groups | Multiple edition groups for a single record | 140 |
+| work_unknown | Work or subject date unresolved | 1,592 |
+| item_unknown | At least one item lacks a date | 226 |
+| multiple_groups | Multiple edition groups for a single record | 142 |
 
 bibliography summarises records. review contains flagged and source-only records. item_origins joins each item to production statements and repeats items when a group has multiple statements. Count files and bytes directly from items.
 
@@ -69,4 +75,4 @@ ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 WHEN 'sup
 
 `books.topics` · `books.custodians` · `books.custody_history` (JSON · date, text) · `books.custody_note` · `books.source_url` · `books.reference_url`
 
-The 20 overlapping topics derive from titles and source keywords. Of 1,971 records, 1,183 identify at least one current holder and 788 are unresolved. There are 71 documented custody events for 36 records. Institutions may hold separate copies. Their order does not imply transfers. An empty array means no verified event. Creation and publication dates are distinct from acquisition dates.
+The 20 overlapping topics derive from titles and source keywords. Of 1,971 records, 1,271 identify at least one current holder and 700 are unresolved. There are 71 documented custody events for 36 records. Institutions may hold separate copies. Their order does not imply transfers. An empty array means no verified event. Creation and publication dates are distinct from acquisition dates.

@@ -1,18 +1,20 @@
 {
-  "version": "2026.12.28.5",
+  "version": "2026.12.28.6",
   "as_of": "2026-12-28",
   "counts": {
     "books": 2015,
     "listings": 2246,
-    "production": 2186,
+    "production": 2189,
     "items": 6947,
     "matched": 1971,
     "source_only": 44,
-    "groups": 2181,
+    "readable_books": 1971,
+    "readable_items": 6941,
+    "groups": 2184,
     "bytes": 2150096946647,
-    "work_dated": 359,
-    "items_dated": 6241,
-    "books_with_dated_items": 1766,
+    "work_dated": 379,
+    "items_dated": 6216,
+    "books_with_dated_items": 1779,
     "new_records": 774,
     "old_records": 1464
   },
@@ -23,10 +25,11 @@
   ],
   "data_license": "CC-BY-4.0",
   "sha256": {
-    "books": "b82f51c655f51bc2110fac5661d56b1a21c2594b0006d334609cf497921f5fc1",
+    "books": "5626302e42c69f5491cadf54e39defb6c9d4c92018066eac9cd6eca2fc0b007f",
     "listings": "630a3785804098eda3483ae4fdbb9af58de8a1067da236b8b59dc6616a7b9c9f",
-    "production": "eae252ce888fbf999cdb459766a196ebdf2cb6623b9b8b044645eea82d3a5f49",
-    "items": "4f255832d8a4c79f3f3662bbb382ebdff6e24f78fe746d3fc0b0e2d45122fa7e"
+    "production": "3788b572696d2afb83b33ebaaeb1b5ee5cbad58148d492544afed713b1e13b5b",
+    "items": "bd8e863ffec0926ed7a8c26d6975716bc07ad150816757b3ea37f1aff48af049",
+    "site": "52882130013403668976154d68104fa5a35b7818d0b345013ec9b318bc1c5e6d"
   },
   "revised": "2026-12-28",
   "coverage": {
@@ -41,17 +44,57 @@
       "attachments": 16,
       "holdings": 31
     },
-    "restricted": {
-      "withheld": 361,
-      "unclassified": 1567,
-      "other": {
-        "derivative": 1046,
-        "support": 36,
-        "archive_video": 30,
-        "duplicate": 33,
-        "title_conflict": 1349,
-        "version_pending": 706,
-        "berkeley": 1415
+    "totals": {
+      "catalogued": 4518,
+      "filed": 1087,
+      "files": 11813,
+      "readable": 4245,
+      "remaining": 572,
+      "scanned": 13490,
+      "system": 18
+    },
+    "kinds": {
+      "古籍": {
+        "catalogued": 2310,
+        "files": 3981,
+        "readable": 2170,
+        "remaining": 193
+      },
+      "影像": {
+        "catalogued": 117,
+        "files": 722,
+        "readable": 107,
+        "remaining": 35
+      },
+      "書法": {
+        "catalogued": 231,
+        "files": 329,
+        "readable": 220,
+        "remaining": 12
+      },
+      "碑拓": {
+        "catalogued": 210,
+        "files": 2262,
+        "readable": 202,
+        "remaining": 9
+      },
+      "稿鈔本": {
+        "catalogued": 204,
+        "files": 486,
+        "readable": 183,
+        "remaining": 64
+      },
+      "繪畫": {
+        "catalogued": 1336,
+        "files": 3636,
+        "readable": 1258,
+        "remaining": 172
+      },
+      "輿圖": {
+        "catalogued": 122,
+        "files": 431,
+        "readable": 117,
+        "remaining": 87
       }
     }
   },
@@ -61,5 +104,6 @@
     "verified": 6947,
     "changed": [],
     "missing": []
-  }
+  },
+  "site_version": "fbc0c3fb8cd358156841ce99fee8936d744c1a1767d9825b929ce7caf2a2f238"
 }

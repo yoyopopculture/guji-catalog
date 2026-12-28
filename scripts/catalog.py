@@ -134,35 +134,41 @@ def validate(db):
 def check_coverage(db, coverage):
     batches = dict(db.execute("SELECT review_batch,count(*) FROM items GROUP BY review_batch"))
     require(batches == coverage["batches"], "review batches")
-    rest = coverage["restricted"]
-    other = rest["other"]
-    require(set(other) == {"derivative", "support", "archive_video", "duplicate",
-                           "title_conflict", "version_pending", "berkeley"}, "review reasons")
-    counts = [rest["withheld"], rest["unclassified"], *other.values()]
-    require(all(type(n) is int and n >= 0 for n in counts), "restricted counts")
-    require(sum(batches.values()) + sum(counts) == coverage["inventory_files"], "inventory balance")
+    from sync_site import check_stats
+    check_stats(coverage["totals"], coverage["kinds"])
+    require(coverage["inventory_files"] == coverage["totals"]["scanned"], "scanned count")
 
 
-def build(verify=True):
+def build(verify=True, root=ROOT):
+    from sync_site import KINDS, METRICS, load_site, project
     db = sqlite3.connect(":memory:")
     db.executescript((ROOT / "schema.sql").read_text(encoding="utf-8"))
+    raw = (root / "data/site.json").read_bytes()
+    site = load_site(raw)
+    for key, entry in [("全站去重", site["totals"]), *((k, site["kinds"][k]) for k in KINDS)]:
+        db.execute("INSERT INTO site_stats VALUES(?,?,?,?,?,?)",
+                   (key, *(entry[k] for k in METRICS), site["version"]))
+    rows = {}
     for table in TABLES:
-        for line in (
-            (ROOT / "data" / f"{table}.jsonl").read_text(encoding="utf-8").splitlines()
-        ):
-            insert(db, table, json.loads(line))
+        content = (root / "data" / f"{table}.jsonl").read_bytes()
+        rows[table] = [json.loads(line) for line in content.splitlines()]
+        for row in rows[table]:
+            insert(db, table, row)
     db.commit()
     validate(db)
     if verify:
-        manifest = json.loads((ROOT / "snapshot.json").read_text(encoding="utf-8"))
+        manifest = json.loads((root / "snapshot.json").read_bytes())
         require(totals(db) == manifest["counts"], "snapshot counts")
         check_coverage(db, manifest["coverage"])
+        require(manifest["site_version"] == site["version"] and
+                all(manifest["coverage"][k] == site[k] for k in ("kinds", "totals")), "site coverage")
+        require(hashlib.sha256(raw).hexdigest() == manifest["sha256"]["site"], "site digest")
+        expected = project([dict(b) for b in rows["books"]], [dict(f) for f in rows["items"]], site)
         for name in TABLES:
-            data = (ROOT / "data" / f"{name}.jsonl").read_bytes()
-            require(
-                hashlib.sha256(data).hexdigest() == manifest["sha256"][name],
-                "digest " + name,
-            )
+            if name in expected:
+                require(rows[name] == expected[name], "site mismatch " + name)
+            data = (root / "data" / f"{name}.jsonl").read_bytes()
+            require(hashlib.sha256(data).hexdigest() == manifest["sha256"][name], "digest " + name)
     return db
 
 
@@ -174,6 +180,8 @@ def totals(db):
     for key, sql in {
         "matched": "SELECT count(*) FROM books WHERE status='matched'",
         "source_only": "SELECT count(*) FROM books WHERE status='source_only'",
+        "readable_books": "SELECT count(DISTINCT book_id) FROM items WHERE access<>'catalog_only'",
+        "readable_items": "SELECT count(*) FROM items WHERE access<>'catalog_only'",
         "groups": "SELECT count(DISTINCT group_id) FROM items",
         "bytes": "SELECT sum(bytes) FROM items",
         "work_dated": "SELECT count(*) FROM books WHERE work_period<>'待考'",
@@ -194,7 +202,7 @@ def export(db, directory):
         db.backup(out)
         validate(out)
         out.close()
-        for table in (*TABLES, "bibliography", "review"):
+        for table in (*TABLES, "bibliography", "review", "site_stats"):
             cur = db.execute("SELECT * FROM " + table)
             with (d / (table + ".csv")).open(
                 "w", encoding="utf-8-sig", newline=""
@@ -213,6 +221,12 @@ def compare(db, folder):
         cur = db.execute("SELECT * FROM books WHERE id=?", (k,))
         row = dict(zip((c[0] for c in cur.description), cur.fetchone()))
         extracted = notes(page, row)
+        if row["status"] == "matched":
+            # Current counts and supplemental evidence are curated separately.
+            for data in (row, extracted):
+                data["description"] = re.split(
+                    "本庫記錄的|本庫已對照|主本製作年代為", data["description"], 1
+                )[0]
         for field in ("source_byline", "source_features", "source_keywords", "description"):
             require(row[field] == extracted.get(field), "source drift " + k + " " + field)
         r = db.execute(
@@ -244,8 +258,12 @@ def search(db, term):
            WHERE instr(b.title,?) OR instr(b.source_title,?) OR instr(l.listing_title,?)
               OR instr(b.responsibility,?) OR instr(b.legacy_statement,?) OR instr(p.country,?)
               OR instr(b.source_keywords,?) OR instr(b.description,?) OR instr(b.source_features,?)
+              OR instr(b.site_description,?) OR instr(b.site_rights_note,?) OR instr(b.custodians,?)
+              OR instr(b.dating_note,?) OR instr(b.item_period,?) OR instr(b.work_period,?)
+              OR EXISTS (SELECT 1 FROM items i WHERE i.book_id=b.id
+                         AND (instr(i.rights_note,?) OR instr(i.item_period,?) OR i.id=?))
            ORDER BY b.title,b.id"""
-    return db.execute(sql, [term] * 9).fetchall()
+    return db.execute(sql, [term] * 18).fetchall()
 
 
 if __name__ == "__main__":

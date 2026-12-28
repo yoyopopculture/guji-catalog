@@ -19,17 +19,23 @@ def render(db):
         "SELECT book_id,group_id,format,count(*) AS n FROM items GROUP BY book_id,group_id,format"
     ):
         g = records[r["book_id"]]["groups"].setdefault(
-            r["group_id"], dict(formats=[], places=[])
+            r["group_id"], dict(formats=[], places=[], items=[])
         )
         g["formats"].append([r["format"], r["n"]])
     for r in db.execute("SELECT * FROM production ORDER BY group_id,sequence"):
         records[r["book_id"]]["groups"][r["group_id"]]["places"].append(dict(r))
+    for r in db.execute("SELECT id,book_id,group_id,item_period,access,rights_note FROM items ORDER BY id"):
+        records[r["book_id"]]["groups"][r["group_id"]]["items"].append(
+            [r["id"], r["item_period"], r["access"], r["rights_note"]]
+        )
+    stats = [dict(r) for r in db.execute("SELECT * FROM site_stats ORDER BY rowid")]
     raw = json.dumps(
         list(records.values()), ensure_ascii=False, separators=(",", ":")
     ).replace("<", r"\u003c")
     return (
         (ROOT / "scripts/explorer.html")
         .read_text(encoding="utf-8")
+        .replace("%%STATS%%", json.dumps(stats))
         .replace("%%SNAPSHOT%%", raw)
     )
 

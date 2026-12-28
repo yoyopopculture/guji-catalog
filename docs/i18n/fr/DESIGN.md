@@ -46,3 +46,7 @@ Les trois versions des illustrations du coton sont distinctes de la version pein
 ## REQ-623　Huitième examen · Exemplaires et annexes
 
 Six titres gagnent 31 PDF, soit 9 720 pages. Les 25 fichiers de Gu Yi Cong Shu de la bibliothèque de Tianjin excluent Ji Jiu Pian, déjà catalogué séparément. Les 100 images du recueil illustré correspondent chacune à une image du texte.
+
+## REQ-657　Notices communes et accès par fichier
+
+Les trois projets utilisent les mêmes notices. Le catalogue source et son historique sont distincts des statistiques actuelles du site. Les dates, descriptions et droits sont vérifiés par fichier et peuvent varier selon les éditions. Les exports hors ligne contiennent les champs publics et les agrégats.

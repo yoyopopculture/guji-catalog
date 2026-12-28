@@ -9,7 +9,9 @@ CREATE TABLE books(
  source_byline TEXT NOT NULL CHECK(length(trim(source_byline))>0),
  source_keywords TEXT NOT NULL CHECK(length(trim(source_keywords))>0),
  source_features TEXT, description TEXT NOT NULL CHECK(length(trim(description))>0),
- CHECK((status='source_only' AND item_count=0 AND reader_url IS NULL)
+ access TEXT NOT NULL CHECK(access IN ('download','read_only','mixed','catalog_only')),
+ site_description TEXT, site_rights_note TEXT,
+ CHECK((status='source_only' AND access='catalog_only' AND item_count=0 AND reader_url IS NULL)
     OR (status='matched' AND topics IS NOT NULL AND custodians IS NOT NULL AND custody_history IS NOT NULL AND item_count>0 AND reader_url IS NOT NULL AND work_period IS NOT NULL
         AND item_period IS NOT NULL AND category IS NOT NULL))
 );
@@ -29,8 +31,13 @@ CREATE TABLE items(
  bytes INTEGER NOT NULL CHECK(bytes>0), item_period TEXT NOT NULL,
  review_batch TEXT NOT NULL CHECK(review_batch IN ('initial','catalog','supplement','recheck','versions','sources','attachments','holdings')),
  review_evidence TEXT,
+ access TEXT NOT NULL CHECK(access IN ('download','read_only','catalog_only')), rights_note TEXT NOT NULL,
  CHECK((review_batch IN ('recheck','versions','sources','attachments','holdings') AND review_evidence IS NOT NULL AND length(trim(review_evidence))>0)
     OR (review_batch NOT IN ('recheck','versions','sources','attachments','holdings') AND review_evidence IS NULL))
+);
+CREATE TABLE site_stats(
+ category TEXT PRIMARY KEY NOT NULL, catalogued INTEGER NOT NULL, readable INTEGER NOT NULL,
+ files INTEGER NOT NULL, remaining INTEGER NOT NULL, site_version TEXT NOT NULL
 );
 CREATE INDEX by_title ON books(title);
 CREATE INDEX by_original_title ON books(source_title);
@@ -41,10 +48,11 @@ CREATE VIEW bibliography AS
  SELECT b.*, (SELECT count(DISTINCT i.group_id) FROM items i WHERE i.book_id=b.id) AS group_count,
  (SELECT sum(i.bytes) FROM items i WHERE i.book_id=b.id) AS total_bytes,
  (SELECT group_concat(DISTINCT p.country) FROM production p WHERE p.book_id=b.id) AS countries,
- (SELECT group_concat(DISTINCT l.listing_title) FROM listings l WHERE l.book_id=b.id) AS listing_titles
+ (SELECT group_concat(DISTINCT l.listing_title) FROM listings l WHERE l.book_id=b.id) AS listing_titles,
+ (SELECT count(*) FROM items i WHERE i.book_id=b.id AND i.access<>'catalog_only') AS readable_count
  FROM books b;
 CREATE VIEW review AS SELECT * FROM bibliography WHERE flags<>'' OR status='source_only';
 CREATE VIEW item_origins AS
  SELECT i.id AS item_id,i.book_id,i.group_id,i.format,i.bytes,i.item_period,p.sequence,p.scope,p.country,
- p.period,p.edition_date,p.event,p.evidence,i.review_batch,i.review_evidence
+ p.period,p.edition_date,p.event,p.evidence,i.review_batch,i.review_evidence,i.access,i.rights_note
  FROM items i JOIN production p ON (p.book_id=i.book_id AND p.group_id=i.group_id);

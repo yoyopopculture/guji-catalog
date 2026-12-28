@@ -14,19 +14,29 @@
 
 [GitHub](https://github.com/yoyopopculture/guji-catalog) et [Gitee](https://gitee.com/YoyoPop/guji-catalog) diffusent les mêmes notices, correspondances entre éditions et outils de recherche. Comparez les identifiants des derniers commits de `main`. La date et les sommes de contrôle des données figurent dans [snapshot.json](../../../snapshot.json).
 
-## État au 28 décembre 2026
+## État au 28 décembre 2026 · Catalogue source de Shuge
 
 | Niveau | Nombre | Mode de calcul |
 | --- | ---: | --- |
 | Entrées du catalogue | 2,246 | 774 sur 65 pages du nouveau site et 1 472 sur 165 pages de l’ancien, doublons compris |
 | Notices distinctes | 2,015 | Dédoublonnage par URL canonique. Les 774 nouvelles et 1 464 anciennes notices en ont 223 en commun |
-| Ensembles rapprochés | 1,971 | Au moins un fichier autorisé par ensemble. Les 44 autres notices ne contiennent que des métadonnées publiques |
-| Groupes de description | 2,181 | Par édition et caractéristiques de production, avec 2 186 mentions de provenance ou de publication |
+| Ensembles rapprochés | 1,971 | Au moins un fichier rapproché par ensemble. Les 44 autres notices ne contiennent que des métadonnées |
+| Groupes de description | 2,184 | Par édition et caractéristiques de production, avec 2 189 mentions de provenance ou de publication |
 | Fichiers numériques | 6,947 | 3 940 PDF, 2 871 JPEG, 100 TIFF et 36 PNG |
 
 Un même titre peut désigner plusieurs notices. [《史記》](https://www.shuge.org/view/song_ben_shi_ji/) remonte aux Han occidentaux, mais l’édition décrite fut imprimée sous les Song du Sud, durant l’ère Qingyuan. [《毛詩品物圖考》](https://www.shuge.org/view/mao_shi_pin_wu_tu_kao/) distingue la Chine des Qing du Japon d’Edo. [《天龍山石窟》](https://www.shuge.org/view/tian_long_shan_shi_ku/) sépare la datation des grottes, celle des prises de vue et l’année de publication de l’album.
 
-## Couverture et étapes de vérification
+## Périmètre du site et du catalogue
+
+Le site de lecture, la plateforme de conservation et le jeu de données partagent un [instantané public](../../../data/site.json). Les sept catégories incluent les notices créées sur place. Le total élimine les doublons. Ouvrez 全站七類統計 hors ligne pour consulter les ensembles décrits ou consultables, les fichiers consultables et les [fichiers indisponibles](https://culture.yoyopop.net/guji/shuge/?info=restricted). Les copies classées et les fichiers système sont comptés séparément.
+
+```sql
+SELECT category, catalogued, readable, files, remaining FROM site_stats;
+```
+
+## Historique des vérifications
+
+Les huit étapes suivantes retracent les vérifications passées. Consultez `items.access` pour connaître les conditions actuelles. La lecture de certains fichiers a pu être suspendue.
 
 ### Trois premières étapes
 
@@ -77,7 +87,7 @@ Sur 229 fichiers vérifiés, 96 rejoignent cinq notices. Pour 133 autres, l’é
 
 [Library of Congress · 2021668851](https://www.loc.gov/item/2021668851/) · [Cleveland Museum of Art · 1977.5 · CC0](https://www.clevelandart.org/art/1977.5) · [国立公文書館 · 二次利用](https://www.digital.archives.go.jp/secondary-use)
 
-Les 20 thèmes issus des titres et des mots-clés peuvent se recouper. Sur 1 971 notices, 1 183 identifient au moins une institution de conservation actuelle et 788 restent à préciser. Nous avons relevé 71 événements de provenance pour 36 notices. Les institutions peuvent détenir des exemplaires distincts. Leur ordre ne suppose aucun transfert. Un tableau vide indique une provenance sans événement vérifié. Les dates de création et de diffusion sont distinctes des dates d’acquisition.
+Les 20 thèmes issus des titres et des mots-clés peuvent se recouper. Sur 1 971 notices, 1 271 identifient au moins une institution de conservation actuelle et 700 restent à préciser. Nous avons relevé 71 événements de provenance pour 36 notices. Les institutions peuvent détenir des exemplaires distincts. Leur ordre ne suppose aucun transfert. Un tableau vide indique une provenance sans événement vérifié. Les dates de création et de diffusion sont distinctes des dates d’acquisition.
 
 ### Cinquième vérification des éditions
 
@@ -159,20 +169,6 @@ Les lots initial, catalog et supplement du champ items.review_batch ont été pu
 | [新镌全像孙庞斗志演义](https://old.shuge.org/ebook/sun-pang-dou-zhi-yan-yi/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9f2c49adc90c742f) |
 | [西湖志纂](https://www.shuge.org/view/xi_hu_zhi_zuan/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/03720c21f0661c73) |
 | [龙门二十品](https://old.shuge.org/ebook/longmen-er-shi-pin/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/960405a63d3c0859) |
-
-[Ressources non ouvertes](https://culture.yoyopop.net/guji/shuge/?info=restricted) · Un motif principal est attribué à chaque fichier. On compte 361 fichiers non publiés ou restreints, 1 567 non classés et 4 615 autres répartis comme suit.
-
-| Motif | Fichiers | Vérification proposée |
-| --- | ---: | --- |
-| Notice associée, fichier ou édition en attente | 706 | Comparer en priorité édition, volume, ordre, dimensions et taille (154 PDF et 552 images) |
-| Archives et vidéos | 30 | Examiner le contenu des 28 ZIP et vérifier la provenance et les droits des 2 MP4 |
-| Titre identique à une notice inédite | 1 349 | Comparer éditions et collections puis vérifier la publication |
-| Estampages de Berkeley | 1 415 | Vérifier cote, preuve de publication et conditions pour chaque image |
-| Dérivés monochromes ou mobiles | 1 046 | Les distinguer si la provenance et les droits sont établis |
-| Copies identiques | 33 | Relier aux notices existantes sans double compte |
-| Fichiers système, index et documentation | 36 | Conserver à des fins administratives |
-
-Ces candidats restent à valider. Seuls des totaux sont publiés, sans liste individuelle ni lien de téléchargement.
 
 ## Utilisation
 
