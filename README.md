@@ -21,8 +21,8 @@
 | 目錄條目 | 2,246 | 新版 65 頁 774 條，舊版 165 頁 1,472 條，含重複索引 |
 | 獨立著錄 | 2,015 | 規範網址去重。新版 774 條，舊版 1,464 條，其中 223 條重疊 |
 | 已對照原件 | 1,970 | 每套至少有一件核准原件。其餘 45 條僅有公開書目 |
-| 著錄分組 | 2,166 | 依照原件的版本與製作資訊分組，含 2,171 筆製作地或出版記載 |
-| 數位原件 | 6,804 | PDF 3,903 件、JPEG 2,765 件、TIFF 100 件、PNG 36 件 |
+| 著錄分組 | 2,171 | 依照原件的版本與製作資訊分組，含 2,176 筆製作地或出版記載 |
+| 數位原件 | 6,900 | PDF 3,906 件、JPEG 2,858 件、TIFF 100 件、PNG 36 件 |
 
 同名不代表同一著錄。例見[《史記》](https://www.shuge.org/view/song_ben_shi_ji/)，原著屬西漢，所錄版本為南宋慶元年間刊本。[《毛詩品物圖考》](https://www.shuge.org/view/mao_shi_pin_wu_tu_kao/)包含中國清代與日本江戶時代兩組，[《天龍山石窟》](https://www.shuge.org/view/tian_long_shan_shi_ku/)分列石窟年代、拍攝時間和影集出版年。
 
@@ -33,6 +33,35 @@
 按書格詳情頁去重，2,015 條公開著錄全部收錄，1,970 條能對應至少一件核准原件（97.77%），45 條僅有書目。以盤點的 13,490 個普通檔案為分母，三輪累計核准 1,034 件（7.66%）、4,620 件（34.25%）、6,589 件（48.84%）。分母包含衍生版和系統檔案，不能用這個比例衡量藏書完整度。
 
 第二輪新增 3,586 件。原待核 310 套中核准 309 套、1,692 件，舊版新增 1,197 套、1,875 件，首輪書目補齊 19 件。第三輪在既有 62 套下新增 1,969 件（1,909 JPEG、54 PDF、6 TIFF），套數未變。原待核 8,870 件扣除該批後餘 6,901 件。資料集僅提供這些核准原件的詮釋資料。
+
+### 第六輪來源複核
+
+[2026-12-28 09:30:06 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A30%3A06) · 3 PDF · 93 JPEG · `items.review_batch = 'sources'` · `items.review_evidence`
+
+逐件複核 229 件，向既有 5 套增補 96 件，133 件仍缺版本或獨立發佈依據。累計開放 6,900 / 13,490 件（51.15%），未開放 6,590 件。京張路上卷的 92 幅按順序、尺寸和灰階縮圖比對。克利夫蘭藏卷使用館方 CC0 記錄，另 3 件 PDF 依書格分列藏本或分冊核准。
+
+| 分類 | 套數 | 補充前件數 | 新增件數 | 涉及套數 | 目前件數 | 最近新增日期 |
+|---|---:|---:|---:|---:|---:|---|
+| 古籍 | 1200 | 2594 | 3 | 3 | 2597 | 2026-12-28 |
+| 稿鈔本 | 50 | 345 | 0 | 0 | 345 | 2026-12-27 |
+| 繪畫 | 437 | 2338 | 1 | 1 | 2339 | 2026-12-28 |
+| 書法 | 143 | 230 | 0 | 0 | 230 | 2026-12-28 |
+| 碑拓 | 50 | 754 | 0 | 0 | 754 | 2026-12-28 |
+| 輿圖 | 14 | 296 | 0 | 0 | 296 | 2026-12-28 |
+| 影像 | 88 | 280 | 92 | 1 | 372 | 2026-12-28 |
+| 全站 | 1970 | 6804 | 96 | 5 | 6900 | 2026-12-28 |
+
+| 書格原頁及撰稿人 | 新增件數 | 站內書目 |
+|---|---:|---|
+| [京张路工撮影](https://old.shuge.org/ebook/jing-zhang-lu-gong-cuo-ying/) · 未曾 | 92 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/8f9e3fb5931a0afe) |
+| [御选唐宋诗醇](https://www.shuge.org/view/yu_xuan_tang_song_shi_chun/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/6a53892d38f06af4) |
+| [耕织图系列](https://old.shuge.org/ebook/geng-zhi-tu/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/f346c4167df5412d) |
+| [古今小说](https://www.shuge.org/view/gu_jin_xiao_shuo/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/c83049416c310386) |
+| [新刻江湖历览杜骗新书](https://www.shuge.org/view/du_pian_xin_shu/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/77368286faa49171) |
+
+[Library of Congress · 2021668851](https://www.loc.gov/item/2021668851/) · [Cleveland Museum of Art · 1977.5 · CC0](https://www.clevelandart.org/art/1977.5) · [国立公文書館 · 二次利用](https://www.digital.archives.go.jp/secondary-use)
+
+內容主題依題名和來源關鍵詞整理，20 個主題可交叉統計。1,970 套中 1,182 套至少有一家可辨的現藏機構，788 套待考。36 套有 71 條遞藏事件。並列機構可能各藏不同版本，不代表先後轉藏。空陣列表示暫無可靠事件。成書和開放日期不算入藏時間。
 
 ### 第五輪版本複核
 
@@ -115,11 +144,11 @@
 | [西湖志纂](https://www.shuge.org/view/xi_hu_zhi_zuan/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/03720c21f0661c73) |
 | [龙门二十品](https://old.shuge.org/ebook/longmen-er-shi-pin/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/960405a63d3c0859) |
 
-[未開放資源](https://culture.yoyopop.net/guji/shuge/?info=restricted) · 每件只計一個主因。未公布或受限 361 件，未分類 1,581 件，其他未開放 4,744 件。後者細分如下。
+[未開放資源](https://culture.yoyopop.net/guji/shuge/?info=restricted) · 每件只計一個主因。未公布或受限 361 件，未分類 1,581 件，其他未開放 4,648 件。後者細分如下。
 
 | 原因 | 件數 | 核對建議 |
 | --- | ---: | --- |
-| 已有相關公開書目，檔案或版本未核准 | 809 | 優先對照版本、卷次、圖序、尺寸和大小（164 PDF、645 張影像） |
+| 已有相關公開書目，檔案或版本未核准 | 713 | 優先對照版本、卷次、圖序、尺寸和大小（161 PDF、552 張影像） |
 | 壓縮檔或影片 | 30 | 逐一核查 28 個 ZIP 的內容與 2 個 MP4 的來源和權利 |
 | 與未發布目錄同名 | 1,375 | 比對版次和館藏，確認是否同一版本及是否已公布 |
 | 伯克利拓片 | 1,415 | 逐幅核對館藏號、公布證據和使用條件 |

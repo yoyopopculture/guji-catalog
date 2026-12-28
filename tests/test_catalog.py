@@ -63,12 +63,12 @@ class TestCatalogue(unittest.TestCase):
         self.assertEqual(row[3], "未曾")
         self.assertIn("問經堂印譜", {r[1] for r in c.search(self.db, "九百三十五方印")})
         data = json.loads((c.ROOT / "snapshot.json").read_text(encoding="utf-8"))["coverage"]
-        self.assertEqual(sum(data["restricted"]["other"].values()), 4744)
+        self.assertEqual(sum(data["restricted"]["other"].values()), 4648)
         self.assertEqual(self.db.execute(
             "SELECT count(*), count(DISTINCT book_id), count(review_evidence) "
             "FROM items WHERE review_batch='recheck'"
         ).fetchone(), (129, 10, 129))
-        self.assertEqual(data["restricted"]["other"]["version_pending"], 809)
+        self.assertEqual(data["restricted"]["other"]["version_pending"], 713)
         self.assertEqual(self.db.execute(
             "SELECT count(*), count(DISTINCT book_id), count(review_evidence) "
             "FROM items WHERE review_batch='versions'"
@@ -76,6 +76,13 @@ class TestCatalogue(unittest.TestCase):
         self.assertEqual(self.db.execute(
             "SELECT count(DISTINCT book_id) FROM items WHERE review_batch='supplement'"
         ).fetchone()[0], 62)
+        self.assertEqual(self.db.execute(
+            "SELECT count(*), count(DISTINCT book_id), count(review_evidence) "
+            "FROM items WHERE review_batch='sources'"
+        ).fetchone(), (96, 5, 96))
+        self.assertEqual(self.db.execute(
+            "SELECT count(topics), sum(custodians<>'待考'), sum(custody_history<>'[]') FROM books"
+        ).fetchone(), (1970, 1182, 36))
         data["restricted"]["other"]["duplicate"] += 1
         with self.assertRaisesRegex(ValueError, "inventory balance"):
             c.check_coverage(self.db, data)

@@ -21,8 +21,8 @@
 | Entrées du catalogue | 2,246 | 774 sur 65 pages du nouveau site et 1 472 sur 165 pages de l’ancien, doublons compris |
 | Notices distinctes | 2,015 | Dédoublonnage par URL canonique. Les 774 nouvelles et 1 464 anciennes notices en ont 223 en commun |
 | Ensembles rapprochés | 1,970 | Au moins un fichier autorisé par ensemble. Les 45 autres notices ne contiennent que des métadonnées publiques |
-| Groupes de description | 2,166 | Par édition et caractéristiques de production, avec 2 171 mentions de provenance ou de publication |
-| Fichiers numériques | 6,804 | 3 903 PDF, 2 765 JPEG, 100 TIFF et 36 PNG |
+| Groupes de description | 2,171 | Par édition et caractéristiques de production, avec 2 176 mentions de provenance ou de publication |
+| Fichiers numériques | 6,900 | 3 906 PDF, 2 858 JPEG, 100 TIFF et 36 PNG |
 
 Un même titre peut désigner plusieurs notices. [《史記》](https://www.shuge.org/view/song_ben_shi_ji/) remonte aux Han occidentaux, mais l’édition décrite fut imprimée sous les Song du Sud, durant l’ère Qingyuan. [《毛詩品物圖考》](https://www.shuge.org/view/mao_shi_pin_wu_tu_kao/) distingue la Chine des Qing du Japon d’Edo. [《天龍山石窟》](https://www.shuge.org/view/tian_long_shan_shi_ku/) sépare la datation des grottes, celle des prises de vue et l’année de publication de l’album.
 
@@ -33,6 +33,35 @@ Un même titre peut désigner plusieurs notices. [《史記》](https://www.shug
 Les 2 015 notices publiques distinctes de Shuge sont incluses. Parmi elles, 1 970 (97,77 %) ont au moins un fichier approuvé et 45 se limitent à la notice. Sur 13 490 fichiers recensés, le cumul est passé de 1 034 (7,66 %) à 4 620 (34,25 %), puis à 6 589 (48,84 %). Le dénominateur comprend les dérivés et les fichiers système. Il ne mesure pas si les œuvres sont complètes.
 
 La deuxième étape a ajouté 3 586 fichiers. Sur 310 notices en attente, 309 ont été retenues (1 692 fichiers), auxquelles s’ajoutent 1 197 notices de l’ancien catalogue (1 875 fichiers) et 19 compléments aux notices initiales. La troisième a ajouté 1 969 fichiers (1 909 JPEG, 54 PDF, 6 TIFF) à 62 notices existantes, sans augmenter leur nombre. Sur 8 870 fichiers en attente, il en reste 6 901. Seules les métadonnées des fichiers approuvés sont diffusées.
+
+### Sixième vérification des sources
+
+[2026-12-28 09:30:06 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A30%3A06) · 3 PDF · 93 JPEG · `items.review_batch = 'sources'` · `items.review_evidence`
+
+Sur 229 fichiers vérifiés, 96 rejoignent cinq notices. Pour 133 autres, l’édition ou la diffusion séparée reste à justifier. Au total, 6 900 fichiers sur 13 490 (51,15 %) sont ouverts et 6 590 restent fermés. Nous avons comparé l’ordre, les dimensions et les vignettes en gris des 92 photographies ferroviaires du premier volume. Le musée de Cleveland documente le rouleau sous CC0. Shuge distingue les exemplaires ou fascicules des trois PDF.
+
+| Catégorie | Notices | Fichiers avant ajout | Ajouts | Notices concernées | Fichiers actuels | Dernier ajout |
+|---|---:|---:|---:|---:|---:|---|
+| Livres anciens | 1200 | 2594 | 3 | 3 | 2597 | 2026-12-28 |
+| Manuscrits | 50 | 345 | 0 | 0 | 345 | 2026-12-27 |
+| Peintures | 437 | 2338 | 1 | 1 | 2339 | 2026-12-28 |
+| Calligraphies | 143 | 230 | 0 | 0 | 230 | 2026-12-28 |
+| Estampages | 50 | 754 | 0 | 0 | 754 | 2026-12-28 |
+| Cartes | 14 | 296 | 0 | 0 | 296 | 2026-12-28 |
+| Photographies | 88 | 280 | 92 | 1 | 372 | 2026-12-28 |
+| Total | 1970 | 6804 | 96 | 5 | 6900 | 2026-12-28 |
+
+| Notice de Shuge et auteur | Fichiers ajoutés | Catalogue |
+|---|---:|---|
+| [京张路工撮影](https://old.shuge.org/ebook/jing-zhang-lu-gong-cuo-ying/) · 未曾 | 92 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/8f9e3fb5931a0afe) |
+| [御选唐宋诗醇](https://www.shuge.org/view/yu_xuan_tang_song_shi_chun/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/6a53892d38f06af4) |
+| [耕织图系列](https://old.shuge.org/ebook/geng-zhi-tu/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/f346c4167df5412d) |
+| [古今小说](https://www.shuge.org/view/gu_jin_xiao_shuo/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/c83049416c310386) |
+| [新刻江湖历览杜骗新书](https://www.shuge.org/view/du_pian_xin_shu/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/77368286faa49171) |
+
+[Library of Congress · 2021668851](https://www.loc.gov/item/2021668851/) · [Cleveland Museum of Art · 1977.5 · CC0](https://www.clevelandart.org/art/1977.5) · [国立公文書館 · 二次利用](https://www.digital.archives.go.jp/secondary-use)
+
+Les 20 thèmes issus des titres et des mots-clés peuvent se recouper. Sur 1 970 notices, 1 182 identifient au moins une institution de conservation actuelle et 788 restent à préciser. Nous avons relevé 71 événements de provenance pour 36 notices. Les institutions peuvent détenir des exemplaires distincts. Leur ordre ne suppose aucun transfert. Un tableau vide indique une provenance sans événement vérifié. Les dates de création et de diffusion sont distinctes des dates d’acquisition.
 
 ### Cinquième vérification des éditions
 
@@ -115,11 +144,11 @@ Les lots initial, catalog et supplement du champ items.review_batch ont été pu
 | [西湖志纂](https://www.shuge.org/view/xi_hu_zhi_zuan/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/03720c21f0661c73) |
 | [龙门二十品](https://old.shuge.org/ebook/longmen-er-shi-pin/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/960405a63d3c0859) |
 
-[Ressources non ouvertes](https://culture.yoyopop.net/guji/shuge/?info=restricted) · Un motif principal est attribué à chaque fichier. On compte 361 fichiers non publiés ou restreints, 1 581 non classés et 4 744 autres répartis comme suit.
+[Ressources non ouvertes](https://culture.yoyopop.net/guji/shuge/?info=restricted) · Un motif principal est attribué à chaque fichier. On compte 361 fichiers non publiés ou restreints, 1 581 non classés et 4 648 autres répartis comme suit.
 
 | Motif | Fichiers | Vérification proposée |
 | --- | ---: | --- |
-| Notice associée, fichier ou édition en attente | 809 | Comparer en priorité édition, volume, ordre, dimensions et taille (164 PDF et 645 images) |
+| Notice associée, fichier ou édition en attente | 713 | Comparer en priorité édition, volume, ordre, dimensions et taille (161 PDF et 552 images) |
 | Archives et vidéos | 30 | Examiner le contenu des 28 ZIP et vérifier la provenance et les droits des 2 MP4 |
 | Titre identique à une notice inédite | 1 375 | Comparer éditions et collections puis vérifier la publication |
 | Estampages de Berkeley | 1 415 | Vérifier cote, preuve de publication et conditions pour chaque image |

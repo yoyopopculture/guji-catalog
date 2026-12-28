@@ -25,6 +25,7 @@
 {"id":"01120281900933c5","book_id":"bf40acd7ac161354","group_id":"13ee1b8a078cf1bf","format":"pdf","bytes":672880290,"item_period":"明代","review_batch":"initial"}
 {"id":"011faa797a77faf3","book_id":"88688add47f40d2f","group_id":"8d6289ff5b2d16d0","format":"pdf","bytes":317588937,"item_period":"待考","review_batch":"catalog"}
 {"id":"01282a1f341ba623","book_id":"abee1ffb72782e49","group_id":"d4c2a17d6d883a9c","format":"pdf","bytes":876258920,"item_period":"清代","review_batch":"catalog"}
+{"id":"012a888664728ba0","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":3240469,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"01334b6d24b86ee2","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":355619734,"item_period":"清康熙十二至三十一年","review_batch":"catalog"}
 {"id":"01339513e7d4f542","book_id":"1636357addc51323","group_id":"8c3c5453dfd1bbcd","format":"pdf","bytes":893282599,"item_period":"明崇禎五年","review_batch":"catalog"}
 {"id":"0134e6738a2d4904","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10376397,"item_period":"明萬曆三十一年","review_batch":"catalog"}
@@ -85,6 +86,7 @@
 {"id":"02fe66a492264738","book_id":"bd1a0756294a4426","group_id":"25aa4e7138cb2f9e","format":"pdf","bytes":130957286,"item_period":"約清乾隆十五年（1750）","review_batch":"initial"}
 {"id":"0306e7b92f1e2960","book_id":"9d892995a518844f","group_id":"f31e9e263a9c179f","format":"pdf","bytes":61523155,"item_period":"清代","review_batch":"catalog"}
 {"id":"030971f4bc7d8410","book_id":"67238eff8dc0cb69","group_id":"c83e62655a3e002b","format":"pdf","bytes":467472760,"item_period":"待考","review_batch":"catalog"}
+{"id":"0309cf3252129dc9","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1204891,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"031e9bfaf9df7a1a","book_id":"8ba1257577fb2a58","group_id":"b9f288c0a277524d","format":"pdf","bytes":40510109,"item_period":"明代","review_batch":"catalog"}
 {"id":"031eaa43123eca23","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10088352,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"0324f40b534a12a7","book_id":"77e687dbfb5b20f0","group_id":"d550fd9dd38f685d","format":"jpeg","bytes":1975484,"item_period":"待考","review_batch":"catalog"}
@@ -135,6 +137,7 @@
 {"id":"0500d45158acea5c","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":4925128,"item_period":"待考","review_batch":"supplement"}
 {"id":"050c655137cb84fb","book_id":"f85a9e65df8fc3a3","group_id":"78b2bb6cfc849ee9","format":"pdf","bytes":1199950174,"item_period":"南宋紹熙年間（約）","review_batch":"catalog"}
 {"id":"050d495dff4c422e","book_id":"f02316bfe860010b","group_id":"bc2b92c700f638fd","format":"pdf","bytes":868918296,"item_period":"清康熙四十九年","review_batch":"catalog"}
+{"id":"053599ca068596ad","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1478710,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"0550f86f0f60f05b","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10029706,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"055e269c855b6ced","book_id":"91ecf301a1cdf7da","group_id":"78aceeec4ad13b2e","format":"pdf","bytes":968114873,"item_period":"清代","review_batch":"catalog"}
 {"id":"057a7c4016971ee9","book_id":"751bf73d29535760","group_id":"5918de913df22955","format":"pdf","bytes":116179698,"item_period":"南宋嘉泰四年（1204）","review_batch":"initial"}
@@ -197,6 +200,7 @@
 {"id":"079bd0496ac90845","book_id":"d3d248094df5a4ea","group_id":"936dc5132cadbd17","format":"pdf","bytes":1154815278,"item_period":"明萬曆時期","review_batch":"catalog"}
 {"id":"079eab5f81876cd6","book_id":"b06694e46f8e5149","group_id":"1f77024da88d5a2c","format":"jpeg","bytes":60344182,"item_period":"南宋","review_batch":"catalog"}
 {"id":"07a39a4c5ca6091e","book_id":"f909d617c71be6fd","group_id":"ae2bfca7523c4f50","format":"pdf","bytes":419625535,"item_period":"1906至1909年","review_batch":"initial"}
+{"id":"07a9ba24061e1231","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1970986,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"07b30f5917e559e4","book_id":"878fd64ee2985aff","group_id":"42444a52512a83cf","format":"jpeg","bytes":1959092,"item_period":"約1860至1871年","review_batch":"supplement"}
 {"id":"07b5759e5eafcaf1","book_id":"9f1e0ade7e3559ec","group_id":"5c8778c1e7c69165","format":"pdf","bytes":118188456,"item_period":"待考","review_batch":"catalog"}
 {"id":"07dfb3a46c1df9db","book_id":"3a6c480777a125c4","group_id":"27a4e8f4a4ed0f39","format":"pdf","bytes":92678191,"item_period":"清代","review_batch":"initial"}
@@ -251,6 +255,7 @@
 {"id":"09f0be7151d23731","book_id":"50103383c5808ac2","group_id":"4783ac1ad5a5229c","format":"pdf","bytes":178605889,"item_period":"清嘉慶22年","review_batch":"supplement"}
 {"id":"09f47a8985530efc","book_id":"12a95c58fb8772de","group_id":"a98bc66c27214148","format":"jpeg","bytes":636398,"item_period":"民國十五年（1926）","review_batch":"recheck","review_evidence":"書格明列上冊全形拓 JPG。001 至 086 圖序連續，逐幅像素尺寸均與上冊 PDF 的對應圖像相符。"}
 {"id":"09fade9c86bd83be","book_id":"a5b67a0291653c48","group_id":"d4b73141aa6927a4","format":"pdf","bytes":55135028,"item_period":"20世紀初","review_batch":"catalog"}
+{"id":"0a081dc025a99d45","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2522009,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"0a089199db405371","book_id":"d68f017bbf9f72ed","group_id":"266d749db109d128","format":"jpeg","bytes":8206310,"item_period":"民國","review_batch":"versions","review_evidence":"书格明列哈佛大学图书馆藏民国拓片七幅，格式与幅序齐全，另有故宫藏本。"}
 {"id":"0a09a94d600f755f","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":24316612,"item_period":"民國","review_batch":"supplement"}
 {"id":"0a0f40ff4ca3b768","book_id":"6ab79554107903b0","group_id":"78a20a31ed751985","format":"jpeg","bytes":14322847,"item_period":"清代","review_batch":"recheck","review_evidence":"書格另附 23 幀高清圖。逐幀題名與次序相符，寬 8,031 至 8,248 像素，合計約 309 MiB。"}
@@ -273,6 +278,7 @@
 {"id":"0aacd7fb8cfae17a","book_id":"a712aaac0895146c","group_id":"86cff641defac8e0","format":"pdf","bytes":661707995,"item_period":"清代","review_batch":"initial"}
 {"id":"0ac5a2a9aed4e117","book_id":"b8146ea22f311a6d","group_id":"723f0377379894a1","format":"pdf","bytes":41904640,"item_period":"清代","review_batch":"catalog"}
 {"id":"0ac975e6f74f8a59","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":13318745,"item_period":"約1949至1988年","review_batch":"supplement"}
+{"id":"0ad4ffcaf07d4274","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1239833,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"0b08b39b6e7b9b19","book_id":"e2da88db81945d63","group_id":"e19b36a119260f97","format":"pdf","bytes":1233050459,"item_period":"清康熙四十五年","review_batch":"catalog"}
 {"id":"0b099829264a6f8c","book_id":"70fa035914671ef2","group_id":"022f1bbbdd9cbb59","format":"pdf","bytes":113330183,"item_period":"1798年","review_batch":"catalog"}
 {"id":"0b0b31384ddf5e50","book_id":"5dde79a3f3b19d69","group_id":"0290f26d78fbce33","format":"pdf","bytes":677865496,"item_period":"江戶時代 · 1799至1810年","review_batch":"initial"}
@@ -332,6 +338,7 @@
 {"id":"0cf281e7b6ddc32e","book_id":"d573f82e0604bc60","group_id":"f940ac264e6c1448","format":"pdf","bytes":70924927,"item_period":"明崇禎時期","review_batch":"catalog"}
 {"id":"0cf9bb5cc547fb80","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":12359765,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"0d0760e44b28ada7","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10050409,"item_period":"明萬曆三十一年","review_batch":"catalog"}
+{"id":"0d105a4bad03a10d","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2039311,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"0d1693f24d099f3c","book_id":"2874c3c4c8335065","group_id":"85d3d92ea1b2b463","format":"jpeg","bytes":3257433,"item_period":"清代","review_batch":"supplement"}
 {"id":"0d1da24ef75cc72d","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":25648181,"item_period":"民國","review_batch":"supplement"}
 {"id":"0d2acc3cd1d6d7cb","book_id":"85f24b98a5e3599f","group_id":"f47b69e33f8f3838","format":"jpeg","bytes":1978691,"item_period":"北宋","review_batch":"supplement"}
@@ -340,6 +347,7 @@
 {"id":"0d4724026f3a027b","book_id":"7bf26c96c4dc4bf9","group_id":"a6a154a21a51ba91","format":"pdf","bytes":46540896,"item_period":"待考","review_batch":"catalog"}
 {"id":"0d4d08fa60ae2e67","book_id":"18648640618fbd6a","group_id":"d78c2b6a1c0aaa83","format":"pdf","bytes":13187338,"item_period":"待考","review_batch":"catalog"}
 {"id":"0d540e28654659e4","book_id":"a0c43dd29137b003","group_id":"7ff58ef3a1650658","format":"pdf","bytes":24133730,"item_period":"明代","review_batch":"catalog"}
+{"id":"0d5b1ba4a907086a","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2003892,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"0d6791842feab9a5","book_id":"4e96f0641672e6a0","group_id":"0dff8cdcc0bd4f17","format":"pdf","bytes":1118810845,"item_period":"明天啓四年","review_batch":"catalog"}
 {"id":"0d70a0be7c4c1b36","book_id":"15be77c41a45b6d1","group_id":"ce4c4a35c7025c67","format":"pdf","bytes":1365102827,"item_period":"明代","review_batch":"initial"}
 {"id":"0d7d74fd95a1c7ab","book_id":"d3d248094df5a4ea","group_id":"936dc5132cadbd17","format":"pdf","bytes":1058263553,"item_period":"明萬曆時期","review_batch":"catalog"}
@@ -453,6 +461,7 @@
 {"id":"12636b233bb87dd7","book_id":"8c7bc1cf5f4001ea","group_id":"c1831e3f68a59131","format":"pdf","bytes":1049543597,"item_period":"清康熙四十七年","review_batch":"catalog"}
 {"id":"126df00d02ea2245","book_id":"878fd64ee2985aff","group_id":"42444a52512a83cf","format":"jpeg","bytes":2054553,"item_period":"約1860至1871年","review_batch":"supplement"}
 {"id":"12702bb9fc50b34c","book_id":"753b24f3e0fe54c6","group_id":"34a5e6c35683a101","format":"pdf","bytes":100072199,"item_period":"唐儀鳳元年（676）","review_batch":"catalog"}
+{"id":"127b76657f65ffc5","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1801338,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"127b98ef7a974fe0","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":11903933,"item_period":"待考","review_batch":"supplement"}
 {"id":"127c2a957c160cb7","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10476411,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"128ef041774f5498","book_id":"55a3e3ddc2d8fa2c","group_id":"d98a74fef78f4a55","format":"pdf","bytes":257207004,"item_period":"明嘉靖","review_batch":"catalog"}
@@ -471,6 +480,7 @@
 {"id":"131213ad91623dec","book_id":"9efc595f15514ce3","group_id":"2715ad38ebe37821","format":"jpeg","bytes":3898688,"item_period":"清光緒三十一年","review_batch":"supplement"}
 {"id":"131aa3291905b40e","book_id":"c1d356f4b00b5b6c","group_id":"2c03f2ac5117e580","format":"pdf","bytes":715471381,"item_period":"明代","review_batch":"catalog"}
 {"id":"131b63ef593f9ce3","book_id":"b59cb7b71c61232f","group_id":"99de3699bb5bb392","format":"pdf","bytes":136908968,"item_period":"宋代","review_batch":"catalog"}
+{"id":"131ef51c4fdd9ea4","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1962074,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"131f4d8b1868c374","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10031382,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"13494c73b04bf76b","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":17374292,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"1358ef8ed5cd24b8","book_id":"88688add47f40d2f","group_id":"8d6289ff5b2d16d0","format":"pdf","bytes":158259525,"item_period":"待考","review_batch":"catalog"}
@@ -506,6 +516,7 @@
 {"id":"14769a41ee169bde","book_id":"07a2f171b4a3cd9a","group_id":"d616e82ad4be8b82","format":"pdf","bytes":91169712,"item_period":"江戶時代","review_batch":"catalog"}
 {"id":"147ba2e92d48b735","book_id":"d4ac827ace80b032","group_id":"0dd193df702527cd","format":"pdf","bytes":69346001,"item_period":"清代","review_batch":"initial"}
 {"id":"147ee82cbde9e3e1","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":13711709,"item_period":"約1949至1988年","review_batch":"supplement"}
+{"id":"1493738dfcb5fd92","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2481579,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"14a9fab3356264d6","book_id":"8e2c09ec822a6ed9","group_id":"a8137d4455662d50","format":"jpeg","bytes":10417885,"item_period":"清代","review_batch":"supplement"}
 {"id":"14abbbe0e28061d3","book_id":"18c24e1ea13a1056","group_id":"cd31619f7aca7807","format":"pdf","bytes":79724571,"item_period":"清代","review_batch":"catalog"}
 {"id":"14b655c30bfcafb3","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":1047390248,"item_period":"清康熙十二至三十一年","review_batch":"catalog"}
@@ -528,6 +539,7 @@
 {"id":"1578ce64badb8293","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":13415163,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"157a6710c47e47d4","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":1406956708,"item_period":"清康熙十二至三十一年","review_batch":"catalog"}
 {"id":"157fc04cbc6cc2d5","book_id":"08dab387dd090afc","group_id":"20a4e543c7d19dc9","format":"pdf","bytes":868343385,"item_period":"南宋","review_batch":"initial"}
+{"id":"157fd4df87cf33e4","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2437299,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"15824f5b6bdd73d0","book_id":"6dda72cc91ecf04b","group_id":"ac90837b6b68c6a2","format":"tiff","bytes":588225204,"item_period":"宋代","review_batch":"catalog"}
 {"id":"159e6e647cce9917","book_id":"d4d3953caf688879","group_id":"d613213c846fb2f9","format":"pdf","bytes":221767045,"item_period":"12世紀","review_batch":"catalog"}
 {"id":"15b14d880486f9cc","book_id":"11278f452046fa78","group_id":"39c95b708ab49974","format":"pdf","bytes":1090046819,"item_period":"明代","review_batch":"catalog"}
@@ -602,6 +614,7 @@
 {"id":"181514c9c4b949cb","book_id":"8501068a0c12aba6","group_id":"66fd37208f63e852","format":"pdf","bytes":23607723,"item_period":"江戶時代 · 1836年","review_batch":"catalog"}
 {"id":"1816e44f16fb354a","book_id":"415b507caf798358","group_id":"5fb121c0103e9bf9","format":"pdf","bytes":113393923,"item_period":"宋代","review_batch":"initial"}
 {"id":"181c8d76762ac7e6","book_id":"08ac0970b53001cc","group_id":"0b98225fe3e5d5fb","format":"pdf","bytes":534394369,"item_period":"1845年","review_batch":"catalog"}
+{"id":"181ce80d1c91ecfe","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1485625,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"1835de0ddc5c2245","book_id":"6cc5461858445633","group_id":"8f74f15d156102bb","format":"pdf","bytes":248029228,"item_period":"明嘉靖三十年（1551）","review_batch":"catalog"}
 {"id":"184452f07ba45a9d","book_id":"01711236ffff4ae1","group_id":"f36a8d6171955832","format":"pdf","bytes":274688009,"item_period":"明萬曆時期","review_batch":"catalog"}
 {"id":"18452324ce5cd1f1","book_id":"1f1b7062bd3c2668","group_id":"0ecebbca8522f813","format":"jpeg","bytes":2822292,"item_period":"宋代","review_batch":"supplement"}
@@ -642,6 +655,7 @@
 {"id":"19883b8ff33e4625","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":11803286,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"198d1626ae65c7f3","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":11390286,"item_period":"待考","review_batch":"supplement"}
 {"id":"199475b60bbb9e0c","book_id":"f3e0036fb2f58b90","group_id":"77031657450d8183","format":"jpeg","bytes":22576934,"item_period":"平安時代 · 12世紀","review_batch":"catalog"}
+{"id":"199599ac5456bbe1","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1402754,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"19a2b0b769d0e337","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":16282651,"item_period":"民國","review_batch":"supplement"}
 {"id":"19b78cf4e165b9ed","book_id":"e9e6360f87597bfd","group_id":"886a7834eac04016","format":"pdf","bytes":188187107,"item_period":"明萬曆六年（1578）","review_batch":"initial"}
 {"id":"19bd230da555bd61","book_id":"9f2c49adc90c742f","group_id":"d911993b482fcf6b","format":"pdf","bytes":44192055,"item_period":"明代","review_batch":"recheck","review_evidence":"明崇禎刊本另附書前版畫，約 42.14 MiB。24 個影像中 23 個與全本圖像尺寸相符。"}
@@ -700,6 +714,7 @@
 {"id":"1c1e3fe3bc13563f","book_id":"8e2c09ec822a6ed9","group_id":"a8137d4455662d50","format":"pdf","bytes":681267377,"item_period":"清代","review_batch":"catalog"}
 {"id":"1c20a912293c874e","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":271329120,"item_period":"清康熙十二至三十一年","review_batch":"catalog"}
 {"id":"1c2161743b64e683","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":14055330,"item_period":"約1949至1988年","review_batch":"supplement"}
+{"id":"1c23a65303b5f5a9","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1468346,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"1c2579c70382f20b","book_id":"72a67505b614b696","group_id":"2effe01fec28ee5f","format":"pdf","bytes":1139427917,"item_period":"北宋","review_batch":"initial"}
 {"id":"1c2613656f897f4b","book_id":"4ff3ee8d5714484a","group_id":"ac2ccc0f9b81371e","format":"pdf","bytes":1111697222,"item_period":"清順治十年（1653）","review_batch":"catalog"}
 {"id":"1c305b209ebc3c23","book_id":"28aee4294d14bfba","group_id":"071d68c10f783ebb","format":"pdf","bytes":1360523767,"item_period":"南宋慶元年間","review_batch":"initial"}
@@ -711,6 +726,7 @@
 {"id":"1c7f53baa8d7514e","book_id":"4137cd7987621d8d","group_id":"dc08562e52e75db3","format":"jpeg","bytes":2323595,"item_period":"約1955年","review_batch":"supplement"}
 {"id":"1ca4841ea640e538","book_id":"d4d3953caf688879","group_id":"d613213c846fb2f9","format":"tiff","bytes":1934405196,"item_period":"12世紀","review_batch":"catalog"}
 {"id":"1ca9e1a80519d95e","book_id":"2391358f080bbabc","group_id":"36eeb6dbca71ab07","format":"jpeg","bytes":18043496,"item_period":"清代","review_batch":"catalog"}
+{"id":"1cb487bed91dc7e3","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":3379796,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"1cccdf305bb9d906","book_id":"31d9c75f9562ec90","group_id":"51730734def6e91f","format":"pdf","bytes":165555976,"item_period":"清康熙六年（1667）","review_batch":"initial"}
 {"id":"1cce960f51d3181e","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":11058697,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"1cd27813899c33a0","book_id":"f346c4167df5412d","group_id":"764b1d7bc2946afe","format":"pdf","bytes":144674165,"item_period":"清康熙年間","review_batch":"recheck","review_evidence":"美國國會圖書館藏康熙內府刊本。逐版對照書格列舉的館藏、版本與 PDF 組合。"}
@@ -807,6 +823,7 @@
 {"id":"20642bb259a14a0a","book_id":"c5f47460154ab9b4","group_id":"ce0d67ae3c8e8449","format":"pdf","bytes":321654109,"item_period":"明天啓年間","review_batch":"catalog"}
 {"id":"2066b8262b93bf26","book_id":"b46633d09bfa5519","group_id":"73db354c7016f36e","format":"pdf","bytes":34142784,"item_period":"明代","review_batch":"catalog"}
 {"id":"2081947199cd2f4e","book_id":"d73010d716858099","group_id":"069879e64aca8f95","format":"pdf","bytes":702777763,"item_period":"明代","review_batch":"initial"}
+{"id":"2083412f8eb8e12a","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1703069,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"20965acfb44442b4","book_id":"30b2edc5129a5963","group_id":"94152d04ac2ec501","format":"jpeg","bytes":13737917,"item_period":"清代","review_batch":"supplement"}
 {"id":"209ab2f0808fd7f4","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":10763799,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"209b0649a1a099af","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":3370306,"item_period":"約1949至1988年","review_batch":"supplement"}
@@ -900,6 +917,7 @@
 {"id":"241f7c5d7163590c","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10312878,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"243210f0d0c0cb97","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10669089,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"243a9cdc27b04f1e","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":36065494,"item_period":"民國","review_batch":"supplement"}
+{"id":"243d95e7e2313235","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":3385199,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"244707b56326b9d7","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":722169321,"item_period":"清康熙十二至三十一年","review_batch":"catalog"}
 {"id":"24530d9d40f4dd5a","book_id":"8e2c09ec822a6ed9","group_id":"a8137d4455662d50","format":"jpeg","bytes":10654617,"item_period":"清代","review_batch":"supplement"}
 {"id":"245618d276a72ef7","book_id":"d928686e5358e796","group_id":"4c7eb171e015ad03","format":"jpeg","bytes":34706886,"item_period":"宋代","review_batch":"supplement"}
@@ -1016,10 +1034,12 @@
 {"id":"28ba26ce786d8585","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":11127480,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"28e5e995aed872d2","book_id":"25c6d04a57a1c315","group_id":"faa333ad60d567b4","format":"pdf","bytes":382307888,"item_period":"待考","review_batch":"catalog"}
 {"id":"28ed2eb521f48194","book_id":"f987a660655d67f0","group_id":"79554ebae6336241","format":"pdf","bytes":21790315,"item_period":"待考","review_batch":"catalog"}
+{"id":"28f3bab0861b962f","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2639695,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"2901d88f4f9aa333","book_id":"8aaaa04687ffd81f","group_id":"dab6d2a1da09bc1b","format":"pdf","bytes":422428911,"item_period":"清光緒時期","review_batch":"catalog"}
 {"id":"290caf28935e84f4","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":12059592,"item_period":"待考","review_batch":"supplement"}
 {"id":"291043b0624bce48","book_id":"a0c43dd29137b003","group_id":"7ff58ef3a1650658","format":"pdf","bytes":754296826,"item_period":"明代","review_batch":"catalog"}
 {"id":"2915169746d815a6","book_id":"12a95c58fb8772de","group_id":"a98bc66c27214148","format":"jpeg","bytes":43829619,"item_period":"民國十五年（1926）","review_batch":"recheck","review_evidence":"書格明列上冊全形拓 JPG。001 至 086 圖序連續，逐幅像素尺寸均與上冊 PDF 的對應圖像相符。"}
+{"id":"291642c598431ce2","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1718319,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"2931e120221ad165","book_id":"e9a0455c5e7860e9","group_id":"f00411531243ca14","format":"pdf","bytes":1294226263,"item_period":"明嘉靖三年（1524）","review_batch":"initial"}
 {"id":"29350530ace8eb11","book_id":"0a92965de186e3ab","group_id":"c9f6c61dbea167ca","format":"pdf","bytes":21507191,"item_period":"1898年","review_batch":"catalog"}
 {"id":"29481ca2dbdc47e9","book_id":"d2ae633cc8af73bf","group_id":"cacf601fb9468e2a","format":"jpeg","bytes":2609386,"item_period":"清代","review_batch":"supplement"}
@@ -1034,6 +1054,7 @@
 {"id":"298c2cd7facb515f","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":1111517533,"item_period":"清康熙十二至三十一年","review_batch":"catalog"}
 {"id":"2991063c921e9f93","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":28898010,"item_period":"民國","review_batch":"supplement"}
 {"id":"299a5cf792a40d1f","book_id":"0b07e53b0a3d607b","group_id":"f87252cbe7ccd3b3","format":"pdf","bytes":49270910,"item_period":"北宋元祐八年（1093）","review_batch":"catalog"}
+{"id":"299d0342224fa5d9","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1446945,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"299dbaf2b07e4bb1","book_id":"5cbf01d8e0b421e2","group_id":"b801c8a68b1f9f04","format":"jpeg","bytes":23521165,"item_period":"清代","review_batch":"supplement"}
 {"id":"299fe62f60f15b21","book_id":"422ed997a3c94663","group_id":"d06e00520b4091d0","format":"pdf","bytes":911895699,"item_period":"明萬曆四十五年（1617）","review_batch":"catalog"}
 {"id":"29a3f3dd62f30464","book_id":"12a95c58fb8772de","group_id":"a98bc66c27214148","format":"jpeg","bytes":608278,"item_period":"民國十五年（1926）","review_batch":"recheck","review_evidence":"書格明列上冊全形拓 JPG。001 至 086 圖序連續，逐幅像素尺寸均與上冊 PDF 的對應圖像相符。"}
@@ -1188,6 +1209,7 @@
 {"id":"2f22a492781addd5","book_id":"82dc7eb50d328661","group_id":"f30389350ea59836","format":"pdf","bytes":10348421,"item_period":"江戶時代 · 1854年","review_batch":"catalog"}
 {"id":"2f3102ddb8a33895","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":9180562,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"2f32e479857779b3","book_id":"181fb847585ef0d6","group_id":"bfb0a80fb70a4a3c","format":"pdf","bytes":128811508,"item_period":"明代","review_batch":"catalog"}
+{"id":"2f42c9464624f22f","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2250125,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"2f447c98925f226a","book_id":"ea1259eefc0ee5cc","group_id":"f089e927429edb7e","format":"pdf","bytes":54769336,"item_period":"明代","review_batch":"versions","review_evidence":"书格原页另列万历金陵唐晟本书内版画，核对版本及插图分册，27 页。"}
 {"id":"2f44d6a0a6c988cf","book_id":"ae91508c10433f26","group_id":"8da0d57f4c494836","format":"pdf","bytes":724514675,"item_period":"清代","review_batch":"catalog"}
 {"id":"2f6de984d4fa01b8","book_id":"e4315c9d5876ad82","group_id":"0298f5f100db71e8","format":"pdf","bytes":278310408,"item_period":"清代","review_batch":"catalog"}
@@ -1228,6 +1250,7 @@
 {"id":"310433531eae5ccb","book_id":"12c2566233145fb7","group_id":"29dc95f7b39d0696","format":"pdf","bytes":44311496,"item_period":"明代","review_batch":"catalog"}
 {"id":"311b91aa85fc6037","book_id":"1704549ad17cacf3","group_id":"69c34dc920179f4d","format":"pdf","bytes":635840936,"item_period":"明萬曆時期","review_batch":"catalog"}
 {"id":"311bf6c04f663d2a","book_id":"7af4175d76145db3","group_id":"ae550791719a1f96","format":"pdf","bytes":66969262,"item_period":"清代","review_batch":"catalog"}
+{"id":"31390abee64b0e32","book_id":"6a53892d38f06af4","group_id":"a9c33f9ed852eef0","format":"pdf","bytes":867241851,"item_period":"清乾隆年間","review_batch":"sources","review_evidence":"书格原页另附天津图书馆普清本。四十七卷、目录二卷，1822 页，核对藏本和书格整理标记。与吉林馆藏版本分列。"}
 {"id":"313e4ffda3ebab4c","book_id":"6548c987802cb0a9","group_id":"db41df3425543ab4","format":"pdf","bytes":45983909,"item_period":"約1863至1923年","review_batch":"initial"}
 {"id":"314b1a696de91317","book_id":"6ecd857cb13bb629","group_id":"ace2f1b06b85b8ed","format":"pdf","bytes":72600575,"item_period":"民國十三年（1924）","review_batch":"initial"}
 {"id":"314b517afdcfa560","book_id":"1cfee780da7b7813","group_id":"5eec5605f0b3d55f","format":"pdf","bytes":128954769,"item_period":"大正五年（1916）","review_batch":"initial"}
@@ -1249,6 +1272,7 @@
 {"id":"320b26125d92f45c","book_id":"9c0716b369cd5691","group_id":"1fe90598d7a18e08","format":"pdf","bytes":538772411,"item_period":"清康熙二十年","review_batch":"catalog"}
 {"id":"3218d6b4339ac7d1","book_id":"8e2c09ec822a6ed9","group_id":"a8137d4455662d50","format":"jpeg","bytes":11543533,"item_period":"清代","review_batch":"supplement"}
 {"id":"322cd29e6ba6df46","book_id":"4137cd7987621d8d","group_id":"dc08562e52e75db3","format":"jpeg","bytes":2183479,"item_period":"約1955年","review_batch":"supplement"}
+{"id":"323d3d124eefa49b","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2220427,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"324470a1d79e1c0b","book_id":"8e2c09ec822a6ed9","group_id":"a8137d4455662d50","format":"jpeg","bytes":11110668,"item_period":"清代","review_batch":"supplement"}
 {"id":"325b39c26e08d309","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":22316729,"item_period":"民國","review_batch":"supplement"}
 {"id":"325d7343060ac5b2","book_id":"cfb2a3464b8fb35b","group_id":"a20896299b83cf0c","format":"pdf","bytes":38424116,"item_period":"清代","review_batch":"initial"}
@@ -1286,6 +1310,7 @@
 {"id":"33b3e7a36a0dc991","book_id":"da3d6f5516c6a274","group_id":"ba604100f57f4ed5","format":"jpeg","bytes":16417478,"item_period":"元代","review_batch":"catalog"}
 {"id":"33bdea9199bd78df","book_id":"4bf7b0f48f1703b7","group_id":"598236efbb85a010","format":"pdf","bytes":323293356,"item_period":"明代","review_batch":"catalog"}
 {"id":"33beaac6f258d4d7","book_id":"928ba681a39710a0","group_id":"9ed734084675ce92","format":"pdf","bytes":9274022,"item_period":"待考","review_batch":"catalog"}
+{"id":"33bf612025efb638","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1936319,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"33c6b184115e1c11","book_id":"99b8119836ca1a8f","group_id":"6c67aa879bcecfa9","format":"pdf","bytes":375122230,"item_period":"清嘉慶十三年","review_batch":"catalog"}
 {"id":"33cdb7590dd268ed","book_id":"8e2c09ec822a6ed9","group_id":"a8137d4455662d50","format":"jpeg","bytes":9103000,"item_period":"清代","review_batch":"supplement"}
 {"id":"33e51f6f3205fc27","book_id":"d928686e5358e796","group_id":"4c7eb171e015ad03","format":"jpeg","bytes":8945584,"item_period":"宋代","review_batch":"supplement"}
@@ -1295,6 +1320,7 @@
 {"id":"34144c375b7d23b9","book_id":"c1ae69301313ec8a","group_id":"ed7934ab195936a5","format":"pdf","bytes":90463366,"item_period":"待考","review_batch":"catalog"}
 {"id":"341619e9e1a7f1c4","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":30141249,"item_period":"民國","review_batch":"supplement"}
 {"id":"3423257a54c44c1d","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":4395949,"item_period":"約1949至1988年","review_batch":"catalog"}
+{"id":"3427f87956b47375","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2072876,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"342b5eec39793d9d","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":45208096,"item_period":"民國","review_batch":"supplement"}
 {"id":"3432c2568c442dc7","book_id":"10f97c16cb1331b2","group_id":"01e10ea80d4b94e3","format":"pdf","bytes":580874147,"item_period":"明代","review_batch":"catalog"}
 {"id":"34351f86a0352daa","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":1422021,"item_period":"約1949至1988年","review_batch":"supplement"}
@@ -1349,6 +1375,7 @@
 {"id":"3604bf2b3e88a8a7","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10297674,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"361a73ca1d3300d1","book_id":"b789fbf5f8f64544","group_id":"d0db235d362c76a1","format":"pdf","bytes":1106087071,"item_period":"清乾隆時期","review_batch":"initial"}
 {"id":"3621d0ec6a0effb2","book_id":"b3e39e7698f70ac6","group_id":"73295fec1f93391f","format":"pdf","bytes":122713198,"item_period":"待考","review_batch":"supplement"}
+{"id":"36253f6e94e733aa","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2312278,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"36349ad9f1ffb1f8","book_id":"bd1a0756294a4426","group_id":"25aa4e7138cb2f9e","format":"png","bytes":822941361,"item_period":"約清乾隆十五年（1750）","review_batch":"initial"}
 {"id":"364ae290a6735923","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":19812983,"item_period":"民國","review_batch":"supplement"}
 {"id":"3656ee886bac13b8","book_id":"f6c2fcbc06a1eff4","group_id":"b05afb044e82deef","format":"jpeg","bytes":41451483,"item_period":"約清乾隆三十四年（1769）","review_batch":"initial"}
@@ -1423,6 +1450,7 @@
 {"id":"39875a35f550dc15","book_id":"b9aa7f7ee690e87f","group_id":"af502f1646506327","format":"pdf","bytes":1065225463,"item_period":"明嘉靖二十五年（1546）","review_batch":"catalog"}
 {"id":"39ab2f3e28296dbf","book_id":"cfb2a3464b8fb35b","group_id":"a20896299b83cf0c","format":"pdf","bytes":33463469,"item_period":"清代","review_batch":"initial"}
 {"id":"39bbc1d37f023d40","book_id":"bdac962bad7e47c4","group_id":"f47e91b07c97311a","format":"pdf","bytes":693649330,"item_period":"清乾隆三年（1738）","review_batch":"initial"}
+{"id":"39c4f8952cdd409d","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1018495,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"39c888c01d2a9661","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":5925154,"item_period":"待考","review_batch":"supplement"}
 {"id":"39dae9b706486682","book_id":"a0514e1a97d4aeaf","group_id":"ff84ab1fa58077a9","format":"pdf","bytes":825774772,"item_period":"明治十七年（1884）","review_batch":"initial"}
 {"id":"39ddf4cc673954bf","book_id":"878fd64ee2985aff","group_id":"42444a52512a83cf","format":"jpeg","bytes":1264974,"item_period":"約1860至1871年","review_batch":"supplement"}
@@ -1633,6 +1661,7 @@
 {"id":"413c86ab69b30d41","book_id":"30ce95995601fe34","group_id":"bb324b384a3be4be","format":"pdf","bytes":13823362,"item_period":"清代","review_batch":"catalog"}
 {"id":"4148010ad9d8db0a","book_id":"03686bd3f4fd04ae","group_id":"d5ef54611390eafd","format":"pdf","bytes":1071851923,"item_period":"待考","review_batch":"initial"}
 {"id":"4148715ca728a955","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10597050,"item_period":"明萬曆三十一年","review_batch":"catalog"}
+{"id":"414e26efcdde1d7b","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1618581,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"415f9ea4654c68d5","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":1908708,"item_period":"約1949至1988年","review_batch":"catalog"}
 {"id":"41606a47788480dc","book_id":"c695885e22ab40ce","group_id":"ef26ef52134e4dba","format":"jpeg","bytes":11144021,"item_period":"清代","review_batch":"supplement"}
 {"id":"416bb75412a83ca9","book_id":"654c56190bdd9a9e","group_id":"ca544ae0fcd1e2db","format":"pdf","bytes":530725513,"item_period":"清乾隆八年（重刊）","review_batch":"catalog"}
@@ -1686,6 +1715,7 @@
 {"id":"432a6f53e0c47913","book_id":"fb95a0380f4a1741","group_id":"e10f1fa607aa6e0c","format":"jpeg","bytes":3975554,"item_period":"清代","review_batch":"catalog"}
 {"id":"432e8023a45f5493","book_id":"a8f55ed21017a2f5","group_id":"6b3f17ad3df985f6","format":"pdf","bytes":6909866,"item_period":"待考","review_batch":"catalog"}
 {"id":"4333f9c379a26e41","book_id":"1f1b7062bd3c2668","group_id":"0ecebbca8522f813","format":"jpeg","bytes":4034592,"item_period":"宋代","review_batch":"supplement"}
+{"id":"4344badc6fc9afd2","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1833353,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"436021039bb2f068","book_id":"2391358f080bbabc","group_id":"931f7c9441cf74de","format":"jpeg","bytes":39598373,"item_period":"待考","review_batch":"catalog"}
 {"id":"43718a7ca3255b5f","book_id":"30b2edc5129a5963","group_id":"94152d04ac2ec501","format":"jpeg","bytes":13613211,"item_period":"清代","review_batch":"supplement"}
 {"id":"4375698730c91f34","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":27266475,"item_period":"民國","review_batch":"supplement"}
@@ -1844,6 +1874,7 @@
 {"id":"49e39c8926721c14","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":10118517,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"49f1155ad8a0bbf2","book_id":"3661761deaa4fb81","group_id":"040ea4354c034634","format":"pdf","bytes":840716068,"item_period":"南宋","review_batch":"catalog"}
 {"id":"4a12e5277b6e2be7","book_id":"878fd64ee2985aff","group_id":"42444a52512a83cf","format":"jpeg","bytes":2455321,"item_period":"約1860至1871年","review_batch":"supplement"}
+{"id":"4a17cb65d376155e","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1996306,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"4a1afda1040e18fb","book_id":"45d3028cfaadd228","group_id":"f63e9a05f47fad83","format":"pdf","bytes":54449694,"item_period":"清代","review_batch":"initial"}
 {"id":"4a2c3ee0cec1cfa8","book_id":"fb95a0380f4a1741","group_id":"e10f1fa607aa6e0c","format":"jpeg","bytes":10277280,"item_period":"清代","review_batch":"catalog"}
 {"id":"4a3966feb85ba5bf","book_id":"32fb4e6e4af65b46","group_id":"2986ee1c5a729366","format":"pdf","bytes":92817127,"item_period":"約1867年","review_batch":"catalog"}
@@ -2035,6 +2066,7 @@
 {"id":"4fe9da07020b23dc","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10605834,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"4febc822dc5dac20","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":1142346273,"item_period":"清康熙十二至三十一年","review_batch":"catalog"}
 {"id":"5001bba77448a47b","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":12550939,"item_period":"約1949至1988年","review_batch":"supplement"}
+{"id":"5002048a93b1f845","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2980056,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"50066e9476fc2bb9","book_id":"8134129743e0b879","group_id":"2d0728898f3e7344","format":"pdf","bytes":786396635,"item_period":"清代","review_batch":"catalog"}
 {"id":"50085011a058b852","book_id":"2391358f080bbabc","group_id":"931f7c9441cf74de","format":"jpeg","bytes":17464147,"item_period":"待考","review_batch":"catalog"}
 {"id":"501f609e017a09f2","book_id":"0a9980d249400a17","group_id":"390130dd5767d1bf","format":"pdf","bytes":140142273,"item_period":"元代","review_batch":"catalog"}
@@ -2106,6 +2138,7 @@
 {"id":"523d0aa54e04edc2","book_id":"00c6dd24ee09a4e2","group_id":"d9202d64355807c2","format":"pdf","bytes":327225111,"item_period":"江戶時代 · 1782年起","review_batch":"catalog"}
 {"id":"524eec147ec38eda","book_id":"2391358f080bbabc","group_id":"931f7c9441cf74de","format":"jpeg","bytes":16973877,"item_period":"待考","review_batch":"catalog"}
 {"id":"52547a28d2b39f66","book_id":"4d925c4254de595f","group_id":"4c71331a30465082","format":"pdf","bytes":1469649545,"item_period":"清乾隆三十五年（1770）","review_batch":"initial"}
+{"id":"525e9937ef79281b","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1543653,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"5260d42cbe48a116","book_id":"28b17a3113703847","group_id":"832d8ff2dedc8fd7","format":"pdf","bytes":255403966,"item_period":"清代","review_batch":"supplement"}
 {"id":"5265a27c50fa9574","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":1080621118,"item_period":"清康熙十二至三十一年","review_batch":"catalog"}
 {"id":"5267946e5b1b8e01","book_id":"ae557d642ed92f58","group_id":"78ac6d14906250cd","format":"pdf","bytes":225814575,"item_period":"清雍正時期","review_batch":"catalog"}
@@ -2179,6 +2212,7 @@
 {"id":"54eec8e99e2ddc09","book_id":"960b950d7372ba75","group_id":"e2719b9926f0befc","format":"pdf","bytes":33749284,"item_period":"清道光十九年","review_batch":"catalog"}
 {"id":"54f016d7bfafe492","book_id":"fb4bb1a86a1e30b8","group_id":"ae5025c8dc96a418","format":"pdf","bytes":137285341,"item_period":"清代","review_batch":"initial"}
 {"id":"54f7c30e7fb75e0d","book_id":"d093107ed0183e7c","group_id":"37b8b51210bfffc4","format":"pdf","bytes":78563462,"item_period":"明代","review_batch":"catalog"}
+{"id":"5506dac8c9397ae2","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2025377,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"550f5cd9b4137d55","book_id":"20edb0ee0cab1f6d","group_id":"40911178ae7e9dd2","format":"pdf","bytes":89067150,"item_period":"明崇禎七年","review_batch":"catalog"}
 {"id":"5511f2607bae9274","book_id":"f3e0036fb2f58b90","group_id":"77031657450d8183","format":"jpeg","bytes":32470110,"item_period":"平安時代 · 12世紀","review_batch":"catalog"}
 {"id":"551ee8a99957e134","book_id":"6548c987802cb0a9","group_id":"db41df3425543ab4","format":"pdf","bytes":13471381,"item_period":"約1863至1923年","review_batch":"initial"}
@@ -2281,6 +2315,7 @@
 {"id":"588ef778e90caffe","book_id":"7abd5f93e440a331","group_id":"560e8253a2fcaa2c","format":"pdf","bytes":17658585,"item_period":"1902年","review_batch":"catalog"}
 {"id":"58a5f1fac86430c3","book_id":"8e2c09ec822a6ed9","group_id":"a8137d4455662d50","format":"jpeg","bytes":9264052,"item_period":"清代","review_batch":"supplement"}
 {"id":"58bcdcb305659d61","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":66096966,"item_period":"民國","review_batch":"supplement"}
+{"id":"58c84cc1cc6e6cf8","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1402098,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"58ce1487b31ad81f","book_id":"b8d10ad0bb98972d","group_id":"b46e39bb15418d9e","format":"jpeg","bytes":67181601,"item_period":"清乾隆四十七年","review_batch":"initial"}
 {"id":"58d06c6570e13243","book_id":"0919c5d93bf145cf","group_id":"ac85e14a81bd11c3","format":"pdf","bytes":131055109,"item_period":"江戶時代 · 1678年","review_batch":"catalog"}
 {"id":"58d50f60c17ff800","book_id":"bb046104f42ffc15","group_id":"6235682503ce4878","format":"pdf","bytes":454521752,"item_period":"明萬曆二十三年（1595）","review_batch":"catalog"}
@@ -2588,6 +2623,7 @@
 {"id":"62edd00172657d1f","book_id":"1c8aa15ed2a33663","group_id":"3dfddc7810e9733a","format":"pdf","bytes":53794098,"item_period":"清末民國","review_batch":"catalog"}
 {"id":"62ee215028d66394","book_id":"4f3d4ea13b16b58e","group_id":"19dccc6a314daec9","format":"pdf","bytes":908491843,"item_period":"明萬曆十六年","review_batch":"catalog"}
 {"id":"63082499a745da5e","book_id":"d4d3953caf688879","group_id":"d613213c846fb2f9","format":"tiff","bytes":724130786,"item_period":"12世紀","review_batch":"catalog"}
+{"id":"631245cbc93ffbda","book_id":"f346c4167df5412d","group_id":"2cb8dbd5b75ed279","format":"jpeg","bytes":7088048,"item_period":"南宋","review_batch":"sources","review_evidence":"独立补充克利夫兰艺术博物馆 1977.5 号传梁楷《耕织图》残卷。馆方 CC0，题名、馆藏及整卷 25776×2266 尺寸吻合，本件为 JPEG。"}
 {"id":"6319cb2ef67f2c9e","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":9711284,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"631bf8d732fb71d3","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":33419649,"item_period":"民國","review_batch":"supplement"}
 {"id":"632cbda58ee1fdee","book_id":"cfb2a3464b8fb35b","group_id":"a20896299b83cf0c","format":"pdf","bytes":39399462,"item_period":"清代","review_batch":"initial"}
@@ -2721,6 +2757,7 @@
 {"id":"67fb200ebc80696a","book_id":"343ce68848200b26","group_id":"d201bfa221169458","format":"pdf","bytes":337558163,"item_period":"1872年","review_batch":"catalog"}
 {"id":"67fb904362806b7b","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":33182215,"item_period":"民國","review_batch":"supplement"}
 {"id":"680df74176244e47","book_id":"81b5651e2416046f","group_id":"c94cb27854ace73d","format":"pdf","bytes":261742041,"item_period":"明嘉靖時期","review_batch":"catalog"}
+{"id":"6818b41254de6dbd","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2210892,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"682b3e6896a9c9b6","book_id":"eb48b7c13cd72801","group_id":"0823679475d8528f","format":"pdf","bytes":935503350,"item_period":"待考","review_batch":"catalog"}
 {"id":"682c2f54155a9108","book_id":"b859a53fa6b55802","group_id":"a40eda8efae7bb41","format":"pdf","bytes":83985183,"item_period":"清乾隆27年","review_batch":"catalog"}
 {"id":"682cb0529d1df601","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":470744840,"item_period":"約1949至1988年","review_batch":"supplement"}
@@ -2810,6 +2847,7 @@
 {"id":"6b5074569bb83275","book_id":"9526251b584c24ea","group_id":"7a525984e97e54c8","format":"pdf","bytes":47802869,"item_period":"1928年","review_batch":"catalog"}
 {"id":"6b5280f503bcb00f","book_id":"c695885e22ab40ce","group_id":"ef26ef52134e4dba","format":"jpeg","bytes":10410318,"item_period":"清代","review_batch":"supplement"}
 {"id":"6b6518509cdbed6b","book_id":"1636357addc51323","group_id":"456c7e17a06f3665","format":"pdf","bytes":29455780,"item_period":"明代","review_batch":"versions","review_evidence":"书格原页另列法国国家图书馆藏明末清初坊刊本书前版画，核对版本及插图分册，20 页。"}
+{"id":"6b717ba2b40f5e5c","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2157376,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"6b7440b6d69f658b","book_id":"e2b63b08eb14b1b1","group_id":"06eeea71c03c3fc2","format":"pdf","bytes":110817117,"item_period":"清代","review_batch":"catalog"}
 {"id":"6b793692af2df7a9","book_id":"23ea869dc7b3cf6f","group_id":"5b4ba85df8aaf9a7","format":"pdf","bytes":852803982,"item_period":"明代","review_batch":"initial"}
 {"id":"6b852fcbc954a098","book_id":"8afb73980c2f411f","group_id":"a5e539d939a4e406","format":"pdf","bytes":24418694,"item_period":"清代","review_batch":"catalog"}
@@ -2896,6 +2934,7 @@
 {"id":"6e67da887574389f","book_id":"a4183e3191793e98","group_id":"d9f1ac5f40440966","format":"pdf","bytes":533712231,"item_period":"明治三十九年（1906）","review_batch":"catalog"}
 {"id":"6e749735072049f5","book_id":"e7d2498460530304","group_id":"8c57a1b39054aef1","format":"pdf","bytes":765131664,"item_period":"明天啓四年","review_batch":"catalog"}
 {"id":"6e7aff2fa6ad4e53","book_id":"23ea8a7c70d29abe","group_id":"46c3da9b444284a6","format":"pdf","bytes":10321946,"item_period":"待考","review_batch":"catalog"}
+{"id":"6e7b2f79e849f8f0","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1491504,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"6e7b6ae6b3b44b82","book_id":"fd6733c733a4d273","group_id":"61fb6c7ef08dd2e4","format":"pdf","bytes":72667334,"item_period":"1928年","review_batch":"catalog"}
 {"id":"6e837cfa6fbd6a5b","book_id":"a0c43dd29137b003","group_id":"7ff58ef3a1650658","format":"pdf","bytes":49903322,"item_period":"明代","review_batch":"catalog"}
 {"id":"6e8f351af2e5eb86","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":9751954,"item_period":"明萬曆三十一年","review_batch":"catalog"}
@@ -2925,6 +2964,7 @@
 {"id":"6f94fe1993dbad6e","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":672459787,"item_period":"清康熙十二至三十一年","review_batch":"catalog"}
 {"id":"6f986fd171a5c8f9","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":21145487,"item_period":"民國","review_batch":"supplement"}
 {"id":"6fb87a68030085eb","book_id":"112085e247965768","group_id":"450bbb90fa8a988d","format":"pdf","bytes":2112137424,"item_period":"1827至1838年","review_batch":"initial"}
+{"id":"6fbe280cca8e4c6d","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":6342133,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"6fbfbe7316fd7482","book_id":"d928686e5358e796","group_id":"4c7eb171e015ad03","format":"jpeg","bytes":70420644,"item_period":"宋代","review_batch":"supplement"}
 {"id":"6fc5870dbfd327ce","book_id":"df45f1ca933d2d99","group_id":"8c16646fd3cf949d","format":"pdf","bytes":595238313,"item_period":"清代","review_batch":"catalog"}
 {"id":"6fce72f832d49b6d","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":822880122,"item_period":"清康熙十二至三十一年","review_batch":"catalog"}
@@ -2988,6 +3028,7 @@
 {"id":"71f0e15e37702eab","book_id":"4581a06dee381559","group_id":"cf76db5d24ae7020","format":"pdf","bytes":269455498,"item_period":"北宋","review_batch":"initial"}
 {"id":"71f5fed6ece787cc","book_id":"ea299312bf594930","group_id":"7d4071911ee3ceb7","format":"pdf","bytes":347940923,"item_period":"清代","review_batch":"catalog"}
 {"id":"71f9dbdb7f6f7f0e","book_id":"3b57662074d3b188","group_id":"72f624fd8100ed25","format":"pdf","bytes":562685648,"item_period":"待考","review_batch":"catalog"}
+{"id":"71fe95725ccdc702","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2348433,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"72089d6daf091020","book_id":"00f1d7e7c15cc2e7","group_id":"6f652c1d619083af","format":"pdf","bytes":172271172,"item_period":"南宋紹定二年（1229）","review_batch":"initial"}
 {"id":"720cc7712209aabb","book_id":"20eb7237e07d76dc","group_id":"051c55b75f80bce4","format":"pdf","bytes":1288718474,"item_period":"清康熙三十五年（1696）","review_batch":"initial"}
 {"id":"7211740013edaabf","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":8195739,"item_period":"待考","review_batch":"supplement"}
@@ -3123,6 +3164,7 @@
 {"id":"76dc007b2a50c66a","book_id":"1352dcd6923b4805","group_id":"1d191ab4b6e034e3","format":"pdf","bytes":17650560,"item_period":"明天啓元年","review_batch":"catalog"}
 {"id":"76e10e7d2003188a","book_id":"9f438456fe1e06de","group_id":"506577c56f02b3c8","format":"jpeg","bytes":85164012,"item_period":"清康熙十年（1671）","review_batch":"catalog"}
 {"id":"76ec1c0044586786","book_id":"878fd64ee2985aff","group_id":"42444a52512a83cf","format":"jpeg","bytes":3029238,"item_period":"約1860至1871年","review_batch":"supplement"}
+{"id":"76f12a276bcdc44a","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2317654,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"76fb0ddbb28a86a1","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":62452936,"item_period":"民國","review_batch":"supplement"}
 {"id":"76fdaf0c804d9f95","book_id":"d9589dd5f0793601","group_id":"4099b79372bcb219","format":"jpeg","bytes":79230604,"item_period":"南宋","review_batch":"catalog"}
 {"id":"770bbd85756cf599","book_id":"28aee4294d14bfba","group_id":"071d68c10f783ebb","format":"pdf","bytes":1120505501,"item_period":"南宋慶元年間","review_batch":"initial"}
@@ -3140,6 +3182,7 @@
 {"id":"7768f33d5df069b6","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":660136388,"item_period":"清康熙十二至三十一年","review_batch":"catalog"}
 {"id":"7774fd3b6f1a2a7e","book_id":"12a95c58fb8772de","group_id":"a98bc66c27214148","format":"jpeg","bytes":867206,"item_period":"民國十五年（1926）","review_batch":"recheck","review_evidence":"書格明列上冊全形拓 JPG。001 至 086 圖序連續，逐幅像素尺寸均與上冊 PDF 的對應圖像相符。"}
 {"id":"778757d22359083a","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":5922270,"item_period":"待考","review_batch":"supplement"}
+{"id":"7787889fa60efaf0","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2206309,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"778a4c613a482c3c","book_id":"76d2ce6a5863f2ba","group_id":"65883e3f573fc0e8","format":"pdf","bytes":19399199,"item_period":"清代","review_batch":"catalog"}
 {"id":"77a5e61b4a746495","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":32655721,"item_period":"民國","review_batch":"supplement"}
 {"id":"77a8beffd220bd84","book_id":"06f5cd31b4b8133c","group_id":"6f15c8855c18fcb0","format":"jpeg","bytes":2042451,"item_period":"待考","review_batch":"catalog"}
@@ -3162,6 +3205,7 @@
 {"id":"78565e3dec8d7d73","book_id":"f346c4167df5412d","group_id":"d7e64bbd08af2cf8","format":"pdf","bytes":89990280,"item_period":"江戶時代 · 1808年","review_batch":"recheck","review_evidence":"東京國立博物館藏和刻本。逐版對照書格列舉的館藏、版本與 PDF 組合。"}
 {"id":"7856c7ee113823b5","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":1331695967,"item_period":"清康熙十二至三十一年","review_batch":"catalog"}
 {"id":"78574fa8a8664a63","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":70839673,"item_period":"約1949至1988年","review_batch":"supplement"}
+{"id":"78591536111a351a","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1611285,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"78641d7e6600e1e3","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":4557929,"item_period":"待考","review_batch":"supplement"}
 {"id":"78694297de374073","book_id":"06f5cd31b4b8133c","group_id":"6f15c8855c18fcb0","format":"pdf","bytes":65020688,"item_period":"待考","review_batch":"catalog"}
 {"id":"789e2137cbd34230","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":12807993,"item_period":"待考","review_batch":"supplement"}
@@ -3170,11 +3214,13 @@
 {"id":"78d3f0586bdee0c5","book_id":"5b117f5d46b19c38","group_id":"431ea235d229a527","format":"pdf","bytes":846283734,"item_period":"清光緒四年","review_batch":"catalog"}
 {"id":"78e243c675bf6ff1","book_id":"0bb99e8ca03f9183","group_id":"097c3285a994ac6b","format":"pdf","bytes":1161106770,"item_period":"清乾隆35年","review_batch":"catalog"}
 {"id":"78e67911960edd5d","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10614417,"item_period":"明萬曆三十一年","review_batch":"catalog"}
+{"id":"78e90297e242944a","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2040332,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"78f570bfe4acdf66","book_id":"349ac2e99c1e34e1","group_id":"23d4e37ea92e4db1","format":"pdf","bytes":738777880,"item_period":"元代","review_batch":"initial"}
 {"id":"78f5887ff9b03354","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10325208,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"78ff3b10a4c6330a","book_id":"fafb8dc25a6a80f3","group_id":"dd610ba1b8a433fd","format":"pdf","bytes":9890397,"item_period":"明代","review_batch":"catalog"}
 {"id":"7901250b0fd036c3","book_id":"8f76625746d39535","group_id":"291c9bf3a56aaee2","format":"pdf","bytes":160659282,"item_period":"宋代","review_batch":"initial"}
 {"id":"79140887760abe43","book_id":"12a95c58fb8772de","group_id":"a98bc66c27214148","format":"jpeg","bytes":40752709,"item_period":"民國十五年（1926）","review_batch":"recheck","review_evidence":"書格明列上冊全形拓 JPG。001 至 086 圖序連續，逐幅像素尺寸均與上冊 PDF 的對應圖像相符。"}
+{"id":"7920060720863f2e","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2060979,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"79207ac084a3b918","book_id":"fe3e930881b40753","group_id":"39c8cd4e85db3f20","format":"pdf","bytes":35896421,"item_period":"清代","review_batch":"catalog"}
 {"id":"792acbde1abee084","book_id":"2571332e95315aca","group_id":"1ac0c0ad2e838517","format":"pdf","bytes":399937743,"item_period":"江戶時代 · 1848年","review_batch":"initial"}
 {"id":"792f6c654ecaaa1d","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":9638852,"item_period":"明萬曆三十一年","review_batch":"catalog"}
@@ -3190,6 +3236,7 @@
 {"id":"79a06f48033ee349","book_id":"25fc750c3cc92e4d","group_id":"127c5711a2588749","format":"pdf","bytes":222410686,"item_period":"元代","review_batch":"versions","review_evidence":"书格同页另附克利夫兰艺术博物馆藏任仁发《三骏图卷》，7 页 PDF，原页标注 CC0 1.0。"}
 {"id":"79aacda9efc70dd5","book_id":"516a8bd9714b5ddf","group_id":"282eaaf8a46858a6","format":"pdf","bytes":480520134,"item_period":"明代","review_batch":"catalog"}
 {"id":"79b83efd8457cb80","book_id":"e5026747c6afd9bf","group_id":"f4150fc07014e45a","format":"pdf","bytes":1015105718,"item_period":"清代","review_batch":"catalog"}
+{"id":"79c144e5c7cca935","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1788172,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"79c6849c94c5c243","book_id":"e6dd96a754a36127","group_id":"812c27895f38dfbc","format":"pdf","bytes":697624833,"item_period":"明代","review_batch":"catalog"}
 {"id":"79fd010cf8f06c09","book_id":"977da14e7c8ce27f","group_id":"5bc4298c5d5227e0","format":"pdf","bytes":91731599,"item_period":"清乾隆四十六年","review_batch":"catalog"}
 {"id":"7a063082d690448a","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":8331592,"item_period":"約1949至1988年","review_batch":"supplement"}
@@ -3274,6 +3321,7 @@
 {"id":"7d95dd91b042a934","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":13687939,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"7da06405bd04a075","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10134272,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"7db2a6ef3ab24248","book_id":"8b3661bc576d3c99","group_id":"a357ff02997ba59f","format":"pdf","bytes":180412219,"item_period":"清道光二十四年（1844）","review_batch":"catalog"}
+{"id":"7db88aafeb49c278","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2313068,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"7dce5a899cec87ce","book_id":"f61633f6920d39f1","group_id":"05650303d4e55700","format":"pdf","bytes":1620873753,"item_period":"清康熙時期","review_batch":"initial"}
 {"id":"7dda1459315b63b9","book_id":"1dcec8cd877ea91b","group_id":"dcf7c484be9219a8","format":"pdf","bytes":4392290,"item_period":"清代","review_batch":"catalog"}
 {"id":"7ddb1d07825fd6a9","book_id":"30b2edc5129a5963","group_id":"94152d04ac2ec501","format":"jpeg","bytes":14765528,"item_period":"清代","review_batch":"supplement"}
@@ -3322,6 +3370,7 @@
 {"id":"7f955ccc8b5451a0","book_id":"e2b63b08eb14b1b1","group_id":"06eeea71c03c3fc2","format":"pdf","bytes":169202845,"item_period":"清代","review_batch":"catalog"}
 {"id":"7f9eba6783b15d01","book_id":"30b2edc5129a5963","group_id":"94152d04ac2ec501","format":"jpeg","bytes":14127320,"item_period":"清代","review_batch":"supplement"}
 {"id":"7f9fcdcddfa9ccab","book_id":"06f5cd31b4b8133c","group_id":"6f15c8855c18fcb0","format":"jpeg","bytes":2081363,"item_period":"待考","review_batch":"catalog"}
+{"id":"7fa8b62e94fe891c","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":4726054,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"7faf6cfcba84c1ef","book_id":"821fb70c986a8cf6","group_id":"95a84cca05520682","format":"pdf","bytes":1025116482,"item_period":"江戶時代 · 1847年","review_batch":"catalog"}
 {"id":"7fb4cd00fec22a6d","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":70431394,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"7fb5c833d2483e07","book_id":"304262c541fd91dd","group_id":"76721dfaa999d9e5","format":"pdf","bytes":4957708,"item_period":"明代","review_batch":"catalog"}
@@ -3429,6 +3478,7 @@
 {"id":"83d6df28e7b389f6","book_id":"95ca3bd9ede20b84","group_id":"2ae8ecd67e34595f","format":"pdf","bytes":677577034,"item_period":"明萬曆十三年","review_batch":"catalog"}
 {"id":"83dd2c9d06ae7fcf","book_id":"4e96f0641672e6a0","group_id":"0dff8cdcc0bd4f17","format":"pdf","bytes":1041780439,"item_period":"明天啓四年","review_batch":"catalog"}
 {"id":"83e92f0f43e0399e","book_id":"2b2e3f9fed4a3a1d","group_id":"3d3d1329114400d8","format":"pdf","bytes":284789233,"item_period":"明代","review_batch":"catalog"}
+{"id":"83ead982c04b8c7a","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1550357,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"83f1aebc40432e33","book_id":"a0c43dd29137b003","group_id":"7ff58ef3a1650658","format":"pdf","bytes":1303533847,"item_period":"明代","review_batch":"catalog"}
 {"id":"840472d17a1cd51b","book_id":"acab1a8103c1fdf9","group_id":"9863b09ae22cbb80","format":"pdf","bytes":37682732,"item_period":"明代","review_batch":"catalog"}
 {"id":"84115b951abcb9b6","book_id":"e84af9b2664d2a3e","group_id":"61522b2e6d005484","format":"pdf","bytes":16856924,"item_period":"明治時代","review_batch":"catalog"}
@@ -3537,9 +3587,11 @@
 {"id":"88021df4faf98d59","book_id":"bf8ef50731b90620","group_id":"ed3571f196e0dbab","format":"pdf","bytes":89488012,"item_period":"待考","review_batch":"catalog"}
 {"id":"8825cba43f8bc80f","book_id":"dbf4dc63e6b0c597","group_id":"a0fba645cdae9fd6","format":"pdf","bytes":1120711906,"item_period":"明嘉靖","review_batch":"catalog"}
 {"id":"883f186bcafffc2c","book_id":"ee6c19690b8bc41a","group_id":"39ee52e792f26626","format":"pdf","bytes":1300573212,"item_period":"清乾隆時期","review_batch":"initial"}
+{"id":"8845ddae037dfc6b","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2590509,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"884675eec12d2f42","book_id":"c8df2b5a9a7bcf42","group_id":"6b7ca23763c93929","format":"pdf","bytes":466313313,"item_period":"明萬曆時期","review_batch":"catalog"}
 {"id":"885f327c13956ea7","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":34591258,"item_period":"民國","review_batch":"supplement"}
 {"id":"8865684da1a5d511","book_id":"89dffc5fc3aa6713","group_id":"9defb16a3bb0000d","format":"pdf","bytes":556101389,"item_period":"1927年","review_batch":"catalog"}
+{"id":"886ec9c81a271671","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2121391,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"8874673656aae91a","book_id":"37cfbe65f319e0d0","group_id":"55cbb1ae83fcc93c","format":"jpeg","bytes":49922021,"item_period":"唐代","review_batch":"supplement"}
 {"id":"8879665cd17b5e53","book_id":"5c38e8eed2871d23","group_id":"c46335387c562d77","format":"pdf","bytes":1121413931,"item_period":"明代","review_batch":"initial"}
 {"id":"8885e2d7ed099fdf","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":5843242,"item_period":"待考","review_batch":"supplement"}
@@ -3588,6 +3640,7 @@
 {"id":"8a01fcdf3484a738","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":44220616,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"8a0a246dc0b7cedc","book_id":"9695c9542cf2aabd","group_id":"805fdaa229c9c400","format":"pdf","bytes":968674984,"item_period":"清代","review_batch":"catalog"}
 {"id":"8a0b5e8d58e5a661","book_id":"dcb93cd3c53cf9ec","group_id":"ad6d6bb2b5f00cda","format":"pdf","bytes":886156665,"item_period":"民國十一年","review_batch":"catalog"}
+{"id":"8a1829b62ebc49d9","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1829660,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"8a19eb92723b9bed","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":1705600,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"8a1e74ef5e3f5917","book_id":"a57d155395fc8247","group_id":"d364e4e2c60faa86","format":"pdf","bytes":965227188,"item_period":"清道光十九年（1839）","review_batch":"versions","review_evidence":"书格明列道光十九年初印甲本，四份合四十卷，约 3.41 GiB。"}
 {"id":"8a21f16412149abb","book_id":"1cfee780da7b7813","group_id":"d31f2e63e39f8946","format":"pdf","bytes":147209309,"item_period":"民國","review_batch":"initial"}
@@ -3635,6 +3688,7 @@
 {"id":"8bb48ce9a0adf0b0","book_id":"349ac2e99c1e34e1","group_id":"23d4e37ea92e4db1","format":"pdf","bytes":1099624156,"item_period":"元代","review_batch":"initial"}
 {"id":"8bb7c38799f90cdb","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":67189654,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"8bbb3a257abc3893","book_id":"88aa5d4afdf917c1","group_id":"c7fd5cb28f34e236","format":"pdf","bytes":76990314,"item_period":"待考","review_batch":"catalog"}
+{"id":"8bbbc1b73f76e388","book_id":"c83049416c310386","group_id":"e185dc50dc3a1717","format":"pdf","bytes":51000385,"item_period":"明代","review_batch":"sources","review_evidence":"书格原页快照另列书前版画。46 页分册中的 46 幅内嵌 JPEG 均对应法政大学藏明刊本整书，页数不等同于版画幅数。"}
 {"id":"8bccbe2641bee4bc","book_id":"1f1b7062bd3c2668","group_id":"0ecebbca8522f813","format":"jpeg","bytes":3275029,"item_period":"宋代","review_batch":"supplement"}
 {"id":"8bcf689bfe72a2f5","book_id":"d4d3953caf688879","group_id":"d613213c846fb2f9","format":"tiff","bytes":544905452,"item_period":"12世紀","review_batch":"catalog"}
 {"id":"8bdd17c682cf4c32","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":5813386,"item_period":"約1949至1988年","review_batch":"supplement"}
@@ -3775,12 +3829,14 @@
 {"id":"9115028aacfcf988","book_id":"7e25c76e0b2f6736","group_id":"0b8f808a3b2f96fb","format":"pdf","bytes":423066315,"item_period":"清代","review_batch":"initial"}
 {"id":"9126c2f4973820c5","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":12460533,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"914c0906b7c10480","book_id":"d9589dd5f0793601","group_id":"4099b79372bcb219","format":"pdf","bytes":109690860,"item_period":"南宋","review_batch":"catalog"}
+{"id":"915053a48a76e43b","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2035270,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"9154321b0ba5a71b","book_id":"4edfbbc07da814ab","group_id":"74ecc5a32d6f1f2d","format":"pdf","bytes":863926298,"item_period":"約1934至1937年","review_batch":"initial"}
 {"id":"9155e04a937987a3","book_id":"efd598c975665fd9","group_id":"143520567130caf1","format":"pdf","bytes":424652121,"item_period":"清宣統二年（1910，重刻）","review_batch":"initial"}
 {"id":"91578c9986fdebc2","book_id":"1f1b7062bd3c2668","group_id":"0ecebbca8522f813","format":"jpeg","bytes":2666406,"item_period":"宋代","review_batch":"supplement"}
 {"id":"915ba078f166abbc","book_id":"d51d4e5b66322179","group_id":"1eb391feeba69a11","format":"pdf","bytes":10387485,"item_period":"待考","review_batch":"catalog"}
 {"id":"91623be7a8d5830f","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10129966,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"916255ce07fa75cb","book_id":"6548c987802cb0a9","group_id":"db41df3425543ab4","format":"pdf","bytes":2252462,"item_period":"約1863至1923年","review_batch":"initial"}
+{"id":"91637ffb25808894","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2382960,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"916ed594fd673afe","book_id":"2735ff7b30a1d4a4","group_id":"4a0c2aef48710ba7","format":"pdf","bytes":81537336,"item_period":"清嘉慶三年","review_batch":"catalog"}
 {"id":"917657c5423ad6fa","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":15911237,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"918a49373b34e773","book_id":"a4d2849667e8db66","group_id":"c03e610083fa67b9","format":"pdf","bytes":913288532,"item_period":"清乾隆時期","review_batch":"initial"}
@@ -3948,6 +4004,7 @@
 {"id":"970bef9e5e528f99","book_id":"8ed907ef0d8400d0","group_id":"1b6edc07ef544c31","format":"pdf","bytes":195793292,"item_period":"明萬曆37年","review_batch":"catalog"}
 {"id":"9720c3bdf0e89504","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":23612143,"item_period":"民國","review_batch":"supplement"}
 {"id":"972988bb62672e6d","book_id":"3b3587a29da2820c","group_id":"565549b90a6f5c18","format":"pdf","bytes":691058256,"item_period":"清嘉慶","review_batch":"catalog"}
+{"id":"973fd8685bb1e33c","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2028892,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"97428526afb19358","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":35936856,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"9746f9bc0a8dd139","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10484958,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"974ceb3fec25ad7a","book_id":"0e1806f42bea154d","group_id":"9439e6264c241e2b","format":"pdf","bytes":189256370,"item_period":"元代","review_batch":"catalog"}
@@ -4038,6 +4095,7 @@
 {"id":"9a5697512ce6084b","book_id":"c8fee0ce7db9f056","group_id":"890bd17ae0436f81","format":"jpeg","bytes":41424642,"item_period":"元代","review_batch":"initial"}
 {"id":"9a59a518311ec32d","book_id":"807f41a140ef948c","group_id":"b54ff6b723583616","format":"pdf","bytes":39772797,"item_period":"清代","review_batch":"catalog"}
 {"id":"9a69072bef14ae16","book_id":"c199493a7d53dc26","group_id":"0a5605247624c288","format":"pdf","bytes":408841994,"item_period":"明萬曆三十九年","review_batch":"catalog"}
+{"id":"9a88dd5fbba97eca","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2247567,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"9a9bce636a422df9","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":16097629,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"9a9cc62c09ff8ff3","book_id":"34ffd7739c3c99c3","group_id":"5e6909b0d30627a3","format":"pdf","bytes":385965993,"item_period":"明代","review_batch":"catalog"}
 {"id":"9a9fbdf950850bbb","book_id":"a5f8e5e1fc512ef7","group_id":"a500c72016c06a2a","format":"pdf","bytes":247528995,"item_period":"清嘉慶25年","review_batch":"catalog"}
@@ -4178,6 +4236,7 @@
 {"id":"9ecf9d6f05286792","book_id":"77e687dbfb5b20f0","group_id":"d550fd9dd38f685d","format":"jpeg","bytes":3232303,"item_period":"待考","review_batch":"catalog"}
 {"id":"9ed12cd013fa1e8d","book_id":"6ab79554107903b0","group_id":"78a20a31ed751985","format":"jpeg","bytes":14654770,"item_period":"清代","review_batch":"recheck","review_evidence":"書格另附 23 幀高清圖。逐幀題名與次序相符，寬 8,031 至 8,248 像素，合計約 309 MiB。"}
 {"id":"9ed6520f76cc87c9","book_id":"6ab79554107903b0","group_id":"78a20a31ed751985","format":"jpeg","bytes":14560236,"item_period":"清代","review_batch":"recheck","review_evidence":"書格另附 23 幀高清圖。逐幀題名與次序相符，寬 8,031 至 8,248 像素，合計約 309 MiB。"}
+{"id":"9edd4c237e3635e2","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1986430,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"9ef6cfc1ca10da58","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10185051,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"9efd41225e5cf00d","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10448300,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"9f01cb0e1338950e","book_id":"b367ece8aa496a6a","group_id":"ce738cf696e5201f","format":"pdf","bytes":26639053,"item_period":"1805年","review_batch":"catalog"}
@@ -4196,6 +4255,7 @@
 {"id":"9f5ed8b745063952","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":11990680,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"9f6dc944552c7dc7","book_id":"4137cd7987621d8d","group_id":"dc08562e52e75db3","format":"jpeg","bytes":1745393,"item_period":"約1955年","review_batch":"supplement"}
 {"id":"9f71a60e6fda6dd7","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":613086575,"item_period":"清康熙十二至三十一年","review_batch":"catalog"}
+{"id":"9f798d14b88d0b84","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1760130,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"9f7d0054d9701e9b","book_id":"e1fdc7acf7821ad5","group_id":"85152f817380b1f7","format":"pdf","bytes":846580953,"item_period":"明代","review_batch":"catalog"}
 {"id":"9f7e52413896e348","book_id":"878fd64ee2985aff","group_id":"42444a52512a83cf","format":"jpeg","bytes":5339162,"item_period":"約1860至1871年","review_batch":"supplement"}
 {"id":"9f7fd88c1cec551c","book_id":"d41c97a5ce03ef63","group_id":"405fa6377d176807","format":"pdf","bytes":107434518,"item_period":"明代","review_batch":"catalog"}
@@ -4235,6 +4295,7 @@
 {"id":"a0f395462e19dc06","book_id":"77281d2db25833f5","group_id":"6ef5b4360c4c5451","format":"pdf","bytes":50148279,"item_period":"待考","review_batch":"catalog"}
 {"id":"a0f4a844c98418eb","book_id":"d3d248094df5a4ea","group_id":"936dc5132cadbd17","format":"pdf","bytes":1100453431,"item_period":"明萬曆時期","review_batch":"catalog"}
 {"id":"a0fbf673e0b93b46","book_id":"9a54ada1b1eec084","group_id":"c2aa17eaf5ef817d","format":"pdf","bytes":945639403,"item_period":"明萬曆時期","review_batch":"catalog"}
+{"id":"a105877d227ad231","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1818512,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"a1105af5170335b7","book_id":"fbd25c491335ef5c","group_id":"f059613dcae4036c","format":"png","bytes":1817958665,"item_period":"南宋","review_batch":"initial"}
 {"id":"a11538bd5efb857d","book_id":"80007390ef374db5","group_id":"d7027385612ac53e","format":"pdf","bytes":56622161,"item_period":"待考","review_batch":"catalog"}
 {"id":"a126bd31aa1cba08","book_id":"6e0c403aaee28c3c","group_id":"26b3314e6a2737ac","format":"pdf","bytes":123082218,"item_period":"元代","review_batch":"initial"}
@@ -4257,6 +4318,7 @@
 {"id":"a1b40dae82e11068","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":10931823,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"a1ba15143b7418c0","book_id":"08dab387dd090afc","group_id":"20a4e543c7d19dc9","format":"pdf","bytes":956235327,"item_period":"南宋","review_batch":"initial"}
 {"id":"a1c8890c6cd23585","book_id":"d076580a62498565","group_id":"d8f90498f3127cd7","format":"pdf","bytes":989837369,"item_period":"明代","review_batch":"catalog"}
+{"id":"a1cb2d8e55d04b76","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2864473,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"a1cb678dc79e15cb","book_id":"06f5cd31b4b8133c","group_id":"6f15c8855c18fcb0","format":"jpeg","bytes":1822438,"item_period":"待考","review_batch":"catalog"}
 {"id":"a1cddf12f3542a86","book_id":"af64492b3489b900","group_id":"80f8dc630d0c3db1","format":"pdf","bytes":828371663,"item_period":"明萬曆三十四年","review_batch":"catalog"}
 {"id":"a1ee1e0ac46fca7d","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":10160399,"item_period":"約1949至1988年","review_batch":"supplement"}
@@ -4363,6 +4425,7 @@
 {"id":"a557bed0373cc783","book_id":"bb6d445b9b333b96","group_id":"3f14da329cacf162","format":"pdf","bytes":510935217,"item_period":"清代","review_batch":"catalog"}
 {"id":"a559ef4abd44d76b","book_id":"4c8ef0abb2272fd5","group_id":"4441a62cb422f553","format":"pdf","bytes":1112480847,"item_period":"清乾隆時期","review_batch":"catalog"}
 {"id":"a5607599e473827f","book_id":"c1cc833e8e5637ba","group_id":"903c20c97f3166d4","format":"pdf","bytes":435777937,"item_period":"清道光二十六年（1846）","review_batch":"initial"}
+{"id":"a56a56cd5a2277e1","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1559769,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"a56b2ffe4b6ca3cc","book_id":"3722abb868bc9a67","group_id":"89de9390f28353f0","format":"pdf","bytes":188912897,"item_period":"待考","review_batch":"catalog"}
 {"id":"a56cf5f551add995","book_id":"54f45b2519397764","group_id":"759a3d217d4ca0b2","format":"pdf","bytes":682968790,"item_period":"明代","review_batch":"catalog"}
 {"id":"a571c48d1586ac64","book_id":"e74176245ee523de","group_id":"1c298cf8e0898ea8","format":"pdf","bytes":176184635,"item_period":"待考","review_batch":"catalog"}
@@ -4472,6 +4535,7 @@
 {"id":"a96fb7b62b4c8f14","book_id":"4137cd7987621d8d","group_id":"dc08562e52e75db3","format":"jpeg","bytes":1846418,"item_period":"約1955年","review_batch":"supplement"}
 {"id":"a97a0d4dde801bad","book_id":"c0e24210d40837f7","group_id":"e639aa83078d088a","format":"jpeg","bytes":9657837,"item_period":"唐代","review_batch":"catalog"}
 {"id":"a97ab9ac9371c6ce","book_id":"c695885e22ab40ce","group_id":"ef26ef52134e4dba","format":"jpeg","bytes":10738915,"item_period":"清代","review_batch":"supplement"}
+{"id":"a97b8925028c4f49","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":4186330,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"a981bd5396e42145","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":13234280,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"a98d8dd53916fb18","book_id":"d05a36a05f4c27a3","group_id":"7dfe7d31aa031ef2","format":"jpeg","bytes":60012055,"item_period":"民國","review_batch":"catalog"}
 {"id":"a98ec2d99780bfc6","book_id":"81129435e94a4b03","group_id":"32f6fea2d99b88b5","format":"pdf","bytes":184729203,"item_period":"1765年","review_batch":"catalog"}
@@ -4577,6 +4641,7 @@
 {"id":"ad050d836bd2467f","book_id":"8e2c09ec822a6ed9","group_id":"a8137d4455662d50","format":"jpeg","bytes":10243320,"item_period":"清代","review_batch":"supplement"}
 {"id":"ad0d2acdaaf0bba7","book_id":"f3c9276e1891f24f","group_id":"5dec2845ab085fa1","format":"pdf","bytes":312307707,"item_period":"明代","review_batch":"catalog"}
 {"id":"ad11192a7097c454","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10560622,"item_period":"明萬曆三十一年","review_batch":"catalog"}
+{"id":"ad18aa884d3ebd77","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":3008119,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"ad2955e31508510f","book_id":"878fd64ee2985aff","group_id":"42444a52512a83cf","format":"jpeg","bytes":2635361,"item_period":"約1860至1871年","review_batch":"supplement"}
 {"id":"ad39c017ffe1106f","book_id":"d2374f4d78119991","group_id":"04d021065c1588f5","format":"pdf","bytes":38580211,"item_period":"明崇禎時期","review_batch":"catalog"}
 {"id":"ad4ad54b15245216","book_id":"6548c987802cb0a9","group_id":"db41df3425543ab4","format":"pdf","bytes":33564389,"item_period":"約1863至1923年","review_batch":"initial"}
@@ -4628,6 +4693,7 @@
 {"id":"aeda458c865a70d0","book_id":"8e2c09ec822a6ed9","group_id":"a8137d4455662d50","format":"jpeg","bytes":16806181,"item_period":"清代","review_batch":"supplement"}
 {"id":"aedc8745426952fd","book_id":"2bb603664d2c3bab","group_id":"00e71a627d987cc8","format":"pdf","bytes":115502072,"item_period":"清代","review_batch":"catalog"}
 {"id":"aede472c407947aa","book_id":"1f1b7062bd3c2668","group_id":"0ecebbca8522f813","format":"jpeg","bytes":2857548,"item_period":"宋代","review_batch":"supplement"}
+{"id":"aee2bb5c9dd93356","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":3220191,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"aef4b1eb3ab95d86","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":2952685,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"aef6a106a0e426ae","book_id":"606b8961e7dd7656","group_id":"00ce1c0eaca692cf","format":"pdf","bytes":132486880,"item_period":"清代","review_batch":"catalog"}
 {"id":"af07a00ec4d6c3dc","book_id":"9efc595f15514ce3","group_id":"2715ad38ebe37821","format":"jpeg","bytes":654480,"item_period":"清光緒三十一年","review_batch":"supplement"}
@@ -4668,6 +4734,7 @@
 {"id":"b04a21c4425882bc","book_id":"f013e6690c01cb9a","group_id":"92ad653df2572cf1","format":"pdf","bytes":8352221,"item_period":"待考","review_batch":"catalog"}
 {"id":"b079f97802d6834b","book_id":"8ed907ef0d8400d0","group_id":"1b6edc07ef544c31","format":"pdf","bytes":584149278,"item_period":"明萬曆37年","review_batch":"catalog"}
 {"id":"b08aab86e5543463","book_id":"12a95c58fb8772de","group_id":"a98bc66c27214148","format":"jpeg","bytes":963043,"item_period":"民國十五年（1926）","review_batch":"recheck","review_evidence":"書格明列上冊全形拓 JPG。001 至 086 圖序連續，逐幅像素尺寸均與上冊 PDF 的對應圖像相符。"}
+{"id":"b090d26a1861bde9","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1454313,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"b091a79893ec9898","book_id":"d9cb49dec91101e3","group_id":"8b5554a3c1cdbf84","format":"pdf","bytes":66636618,"item_period":"待考","review_batch":"catalog"}
 {"id":"b0a2cdcee1e3ce4c","book_id":"e6dd96a754a36127","group_id":"459d1f001760a53a","format":"pdf","bytes":1194050436,"item_period":"元代","review_batch":"catalog"}
 {"id":"b0a8812c02f668e7","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":59775743,"item_period":"民國","review_batch":"supplement"}
@@ -4675,6 +4742,8 @@
 {"id":"b0b39a27ed3f846c","book_id":"decbcf3f16947ed6","group_id":"5141cff5273133a4","format":"pdf","bytes":171664908,"item_period":"待考","review_batch":"catalog"}
 {"id":"b0b7e287a69be2fb","book_id":"e832f91ef30a46d1","group_id":"96e228f62552b7f9","format":"pdf","bytes":16750839,"item_period":"清代","review_batch":"catalog"}
 {"id":"b0d5e4f56eb0bf90","book_id":"79f1b9109c9d2cce","group_id":"a013558732c56234","format":"pdf","bytes":284358676,"item_period":"明代","review_batch":"catalog"}
+{"id":"b0d622f0652ab69f","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1472420,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
+{"id":"b0e5395f86ea3f19","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1103174,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"b0ed21debe84c559","book_id":"2d4ca99350717a11","group_id":"5882b3f6a0386e72","format":"pdf","bytes":20062219,"item_period":"約1912年","review_batch":"catalog"}
 {"id":"b0ee4c7816fa5dd3","book_id":"f35663b883ac6c1d","group_id":"b455a23acdfab6f8","format":"pdf","bytes":144545311,"item_period":"明代","review_batch":"initial"}
 {"id":"b0fa13eaa25be6c4","book_id":"326395016020726e","group_id":"d6606bad3c3a8d52","format":"jpeg","bytes":37918802,"item_period":"明代","review_batch":"initial"}
@@ -4700,7 +4769,9 @@
 {"id":"b1a6034f03a78361","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":45471771,"item_period":"民國","review_batch":"supplement"}
 {"id":"b1ab23e3b469f421","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":13403146,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"b1b434366287e0cf","book_id":"d928686e5358e796","group_id":"4c7eb171e015ad03","format":"jpeg","bytes":51022869,"item_period":"宋代","review_batch":"supplement"}
+{"id":"b1b63dda0971d51f","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1763109,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"b1b9281c187fd6e8","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":14237224,"item_period":"待考","review_batch":"supplement"}
+{"id":"b1b96ddeb6d914ae","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1640249,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"b1c435a015075bf1","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":1733675,"item_period":"約1949至1988年","review_batch":"catalog"}
 {"id":"b1d25100665afdbb","book_id":"f0df250f8393acd6","group_id":"866e930342869948","format":"pdf","bytes":906128942,"item_period":"清咸豐十年","review_batch":"catalog"}
 {"id":"b1ef6552f1dfdcd9","book_id":"77e687dbfb5b20f0","group_id":"490394b13a9153e8","format":"jpeg","bytes":2510885,"item_period":"清代","review_batch":"catalog"}
@@ -4782,6 +4853,7 @@
 {"id":"b474293512cbb229","book_id":"eb48b7c13cd72801","group_id":"0823679475d8528f","format":"pdf","bytes":13654939,"item_period":"待考","review_batch":"catalog"}
 {"id":"b47fb574150f4afa","book_id":"f3b5c20ca4fb4d02","group_id":"7eb6ed6e985b59dc","format":"jpeg","bytes":53004074,"item_period":"明代","review_batch":"catalog"}
 {"id":"b48a5f33c816ddc1","book_id":"34ffd7739c3c99c3","group_id":"ea839cde4e991178","format":"pdf","bytes":1304551040,"item_period":"明刻清補","review_batch":"catalog"}
+{"id":"b48e5a39a5473b1a","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":4324542,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"b49763b7abffb87c","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":487174702,"item_period":"清康熙十二至三十一年","review_batch":"catalog"}
 {"id":"b4adc9bd584c5120","book_id":"68590dec3957a7d3","group_id":"2012421ea47ed5ae","format":"jpeg","bytes":65349504,"item_period":"明代","review_batch":"catalog"}
 {"id":"b4b08c61d4470996","book_id":"35602f35ebfa3b0e","group_id":"fa58e2b47a700b55","format":"pdf","bytes":528235579,"item_period":"南宋","review_batch":"catalog"}
@@ -4799,6 +4871,7 @@
 {"id":"b534ad6cb7544606","book_id":"42cb1c556300b2fe","group_id":"24506aecf1a700ca","format":"pdf","bytes":309991622,"item_period":"約清乾隆三十年（1765）","review_batch":"initial"}
 {"id":"b53647366b302d7f","book_id":"946512530c31c605","group_id":"e07ec3536ec0521f","format":"pdf","bytes":47253155,"item_period":"1891年","review_batch":"catalog"}
 {"id":"b537a770e4378569","book_id":"09611fdd096e8f8a","group_id":"6770073eefbbad75","format":"pdf","bytes":1024030405,"item_period":"明代","review_batch":"catalog"}
+{"id":"b54060fcecb81d78","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2271519,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"b542a56ced7458fa","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10188168,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"b5432d2e1e22742a","book_id":"3ce2914e7270593d","group_id":"535e80b5b5607fff","format":"pdf","bytes":586576947,"item_period":"1921年","review_batch":"catalog"}
 {"id":"b545e4c75ed1ded0","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":1946086,"item_period":"約1949至1988年","review_batch":"supplement"}
@@ -4807,6 +4880,7 @@
 {"id":"b55d44f2e7d24ef9","book_id":"c57d4b3cc0946552","group_id":"0af1a77ae5c6d8d7","format":"pdf","bytes":317292587,"item_period":"1850至1883年","review_batch":"catalog"}
 {"id":"b5716e0863d6ec01","book_id":"d68f017bbf9f72ed","group_id":"266d749db109d128","format":"jpeg","bytes":4838240,"item_period":"民國","review_batch":"versions","review_evidence":"书格明列哈佛大学图书馆藏民国拓片七幅，格式与幅序齐全，另有故宫藏本。"}
 {"id":"b588c3c4bd3485e1","book_id":"3bab39d8e3a8549a","group_id":"3d603ec23f9a4088","format":"pdf","bytes":101156747,"item_period":"明代","review_batch":"catalog"}
+{"id":"b58bc872a726a9b9","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1662975,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"b58c37c9f3e13756","book_id":"f3e0036fb2f58b90","group_id":"77031657450d8183","format":"jpeg","bytes":27226273,"item_period":"平安時代 · 12世紀","review_batch":"catalog"}
 {"id":"b58fc05fe4f1e7f3","book_id":"0eac1478c8adfcb2","group_id":"3cf8665281aec617","format":"pdf","bytes":110543061,"item_period":"1907年","review_batch":"catalog"}
 {"id":"b5a36a5162dfb66e","book_id":"c695885e22ab40ce","group_id":"ef26ef52134e4dba","format":"jpeg","bytes":13517037,"item_period":"清代","review_batch":"supplement"}
@@ -4948,6 +5022,7 @@
 {"id":"bb1f24a5b6a6be25","book_id":"7df3d4e40c363bd2","group_id":"a99e3d90a9450eae","format":"pdf","bytes":77421335,"item_period":"約19世紀末","review_batch":"catalog"}
 {"id":"bb2606b4c4ac2d6b","book_id":"a5510b5263a7e9e1","group_id":"f544b77d79c72888","format":"jpeg","bytes":2332978,"item_period":"清乾隆二十二年","review_batch":"versions","review_evidence":"原页另列 TIFF 分裁的 37 幅 JPEG，按 01 至 37 核对幅序、尺寸和合计容量。"}
 {"id":"bb26e94f4341fbac","book_id":"99da59b9bf5322f5","group_id":"f32f51fc35c4393c","format":"pdf","bytes":806127402,"item_period":"清嘉慶十七年","review_batch":"catalog"}
+{"id":"bb2e5c1ae9fdc22c","book_id":"77368286faa49171","group_id":"d8e865d7738a8759","format":"pdf","bytes":524943608,"item_period":"明萬曆時期","review_batch":"sources","review_evidence":"书格原页明确另附日本内阁文库同版四卷本。212 页，刊本信息及书格整理标记与 2025 年更新记录相符。"}
 {"id":"bb35128894f232c3","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":35744651,"item_period":"民國","review_batch":"supplement"}
 {"id":"bb5590fa17896a76","book_id":"6548c987802cb0a9","group_id":"db41df3425543ab4","format":"pdf","bytes":3839015,"item_period":"約1863至1923年","review_batch":"initial"}
 {"id":"bb559b390f758609","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":11344895,"item_period":"待考","review_batch":"supplement"}
@@ -4966,6 +5041,7 @@
 {"id":"bbd246312b6dd8ea","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":17906768,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"bbd930e43ad3e33c","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":11824121,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"bbdab58bca2b5c6a","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":15090479,"item_period":"約1949至1988年","review_batch":"supplement"}
+{"id":"bbe0a83f8ad831f1","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1666968,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"bbef241f6dccccdb","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":11092480,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"bbf3ff09495c335e","book_id":"1f1b7062bd3c2668","group_id":"0ecebbca8522f813","format":"jpeg","bytes":2846670,"item_period":"宋代","review_batch":"supplement"}
 {"id":"bbf549b0ee0a1cd2","book_id":"56c8a244f798e087","group_id":"5cdfd9439c793596","format":"pdf","bytes":1257081207,"item_period":"民國","review_batch":"catalog"}
@@ -5069,6 +5145,7 @@
 {"id":"bff6cd1e5a20e3fb","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":20908818,"item_period":"待考","review_batch":"supplement"}
 {"id":"c0061ce74717fb53","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10434648,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"c0162495869baf7f","book_id":"fe3e930881b40753","group_id":"39c8cd4e85db3f20","format":"pdf","bytes":36981468,"item_period":"清代","review_batch":"catalog"}
+{"id":"c0190cd074e2d46a","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2251556,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"c0239b9fdf1368e4","book_id":"10d494a2b4395796","group_id":"fd5d0954a345a48a","format":"pdf","bytes":887445203,"item_period":"明萬曆十一年","review_batch":"initial"}
 {"id":"c03222b68ac5188c","book_id":"de25428e7179e88a","group_id":"425b2df6c2021c65","format":"pdf","bytes":833352855,"item_period":"清代","review_batch":"catalog"}
 {"id":"c03940abbd18f024","book_id":"d928686e5358e796","group_id":"4c7eb171e015ad03","format":"jpeg","bytes":82007991,"item_period":"宋代","review_batch":"supplement"}
@@ -5301,6 +5378,7 @@
 {"id":"c8c5338e4411b8c1","book_id":"8fb5bf4937c4b1ba","group_id":"6054427aaab60995","format":"pdf","bytes":942490558,"item_period":"清光緒時期","review_batch":"catalog"}
 {"id":"c8c68f8e9dd917e7","book_id":"588b95646cef65ab","group_id":"52cb42dc32599bb5","format":"pdf","bytes":22430333,"item_period":"待考","review_batch":"catalog"}
 {"id":"c8c814aee693d64a","book_id":"2bb603664d2c3bab","group_id":"00e71a627d987cc8","format":"pdf","bytes":123255387,"item_period":"清代","review_batch":"catalog"}
+{"id":"c8ccd5141a985e1f","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1442035,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"c8cdb4ca3aab30a1","book_id":"349ac2e99c1e34e1","group_id":"23d4e37ea92e4db1","format":"pdf","bytes":1627981363,"item_period":"元代","review_batch":"initial"}
 {"id":"c8d1a3c2ff713c5b","book_id":"a0c43dd29137b003","group_id":"7ff58ef3a1650658","format":"pdf","bytes":130431979,"item_period":"明代","review_batch":"catalog"}
 {"id":"c8e6a7c607633cb0","book_id":"98e5a9138e105498","group_id":"14c52013597fd54a","format":"pdf","bytes":96140069,"item_period":"清光緒十五年（1889）","review_batch":"catalog"}
@@ -5326,6 +5404,7 @@
 {"id":"c9927d2f10dc4e7b","book_id":"d928686e5358e796","group_id":"4c7eb171e015ad03","format":"jpeg","bytes":7363963,"item_period":"宋代","review_batch":"supplement"}
 {"id":"c994afac0b498c69","book_id":"30b2edc5129a5963","group_id":"94152d04ac2ec501","format":"jpeg","bytes":13254851,"item_period":"清代","review_batch":"supplement"}
 {"id":"c9973d9fcd8526e8","book_id":"ebb9d063cd9b7d62","group_id":"3c473051ea20535b","format":"pdf","bytes":36202983,"item_period":"清代","review_batch":"catalog"}
+{"id":"c9c0510359fd4aa8","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1585687,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"c9cdf336dfa05883","book_id":"0cabd4620a642da7","group_id":"de0bfd3ebf6d2aec","format":"pdf","bytes":16734487,"item_period":"江戶時代 · 1647年","review_batch":"catalog"}
 {"id":"c9d3bee098ef50a6","book_id":"4e96f0641672e6a0","group_id":"0dff8cdcc0bd4f17","format":"pdf","bytes":755336409,"item_period":"明天啓四年","review_batch":"catalog"}
 {"id":"c9d6bdcec73214df","book_id":"9776bb17274b248d","group_id":"83d9cc8f05092174","format":"pdf","bytes":82017808,"item_period":"待考","review_batch":"catalog"}
@@ -5475,6 +5554,7 @@
 {"id":"cf39be4b7aa6699c","book_id":"1cfd9435a872a492","group_id":"3f21956df3149952","format":"pdf","bytes":50863706,"item_period":"待考","review_batch":"catalog"}
 {"id":"cf470e4878912d71","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":28334656,"item_period":"民國","review_batch":"supplement"}
 {"id":"cf4a66ac3e6ed28f","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10485367,"item_period":"明萬曆三十一年","review_batch":"catalog"}
+{"id":"cf4bcc5095a8a0ba","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1862114,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"cf57d9066ea20cca","book_id":"e263843c45e70037","group_id":"16da4a9803346bf6","format":"pdf","bytes":630065298,"item_period":"約1879年","review_batch":"catalog"}
 {"id":"cf63c1aa9ffed963","book_id":"d3d248094df5a4ea","group_id":"936dc5132cadbd17","format":"pdf","bytes":1230286662,"item_period":"明萬曆時期","review_batch":"catalog"}
 {"id":"cf729a4d77cabcc5","book_id":"a27f69777f595f16","group_id":"7e679838c52cf6af","format":"pdf","bytes":273722454,"item_period":"1904年","review_batch":"catalog"}
@@ -5500,6 +5580,7 @@
 {"id":"d03f1d258cf67bbb","book_id":"2391358f080bbabc","group_id":"732308872a0cc075","format":"jpeg","bytes":9142519,"item_period":"1920年","review_batch":"catalog"}
 {"id":"d047e18f3dd0486a","book_id":"821fb70c986a8cf6","group_id":"95a84cca05520682","format":"pdf","bytes":957695504,"item_period":"江戶時代 · 1847年","review_batch":"catalog"}
 {"id":"d050687115dbc10e","book_id":"dfefc46a9aedf11e","group_id":"d47159c8a9199363","format":"pdf","bytes":420391771,"item_period":"明代","review_batch":"catalog"}
+{"id":"d06c7ce2b2923eae","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1702842,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"d0757f6bddd7c3c3","book_id":"d68f017bbf9f72ed","group_id":"0dd8e2f4cc26aa88","format":"pdf","bytes":111128617,"item_period":"民國","review_batch":"catalog"}
 {"id":"d07728f9bc771f8e","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":10243892,"item_period":"待考","review_batch":"supplement"}
 {"id":"d0794b7fb3a3348a","book_id":"04bca9d55dae3c94","group_id":"7a8b31c68e4f2853","format":"pdf","bytes":1057440696,"item_period":"江戶時代 · 1779年","review_batch":"initial"}
@@ -5571,6 +5652,7 @@
 {"id":"d2adb3aa220549b3","book_id":"99fed3d9d4a7759b","group_id":"87a5ce2d15a673dc","format":"pdf","bytes":1175651203,"item_period":"南宋紹興十七年（1147）","review_batch":"catalog"}
 {"id":"d2afebc9b467119b","book_id":"878fd64ee2985aff","group_id":"42444a52512a83cf","format":"jpeg","bytes":1528095,"item_period":"約1860至1871年","review_batch":"supplement"}
 {"id":"d2b16d8c8856f1f2","book_id":"96d1829dd573323c","group_id":"2b5a3a059c22ad49","format":"pdf","bytes":27510303,"item_period":"清代","review_batch":"catalog"}
+{"id":"d2b2c5e18c5ca029","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":3222223,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"d2baa741b2112a87","book_id":"0e14859a6d25e087","group_id":"cdffb59c051707ff","format":"jpeg","bytes":53218996,"item_period":"元代","review_batch":"catalog"}
 {"id":"d2ce8c17762bacef","book_id":"67238eff8dc0cb69","group_id":"c83e62655a3e002b","format":"pdf","bytes":198454163,"item_period":"待考","review_batch":"catalog"}
 {"id":"d2d0224affe882c0","book_id":"958631ef3eb5bc9d","group_id":"698ed228da55d5fd","format":"pdf","bytes":258068739,"item_period":"待考","review_batch":"catalog"}
@@ -5578,6 +5660,7 @@
 {"id":"d2e971cdec9a443d","book_id":"f6d99e2458db6b60","group_id":"490e976f4e493d84","format":"pdf","bytes":77872339,"item_period":"明正德16年","review_batch":"catalog"}
 {"id":"d2f0605e832a2303","book_id":"08666eb82fa715a3","group_id":"6a248bd15dc08d79","format":"pdf","bytes":898271358,"item_period":"清乾隆時期","review_batch":"initial"}
 {"id":"d2f0d3fec6fb313c","book_id":"28aee4294d14bfba","group_id":"071d68c10f783ebb","format":"pdf","bytes":981879876,"item_period":"南宋慶元年間","review_batch":"initial"}
+{"id":"d2f8903828ce5737","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2026130,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"d2fdde354ab6be58","book_id":"5cbf01d8e0b421e2","group_id":"b801c8a68b1f9f04","format":"jpeg","bytes":22422436,"item_period":"清代","review_batch":"supplement"}
 {"id":"d3011b26b35db9d9","book_id":"6f37ad0ef3a840ef","group_id":"3168bf06e35bb10a","format":"tiff","bytes":598884788,"item_period":"明代","review_batch":"catalog"}
 {"id":"d3163ee32773bfed","book_id":"40a859d63e1e827e","group_id":"9f4b521789d8e379","format":"pdf","bytes":54129730,"item_period":"清代","review_batch":"supplement"}
@@ -5635,6 +5718,7 @@
 {"id":"d52e799c796ea221","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":25353044,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"d535494fb160f726","book_id":"e9665455b2abe97f","group_id":"39ae1c5bccf1d691","format":"pdf","bytes":957461132,"item_period":"明代","review_batch":"catalog"}
 {"id":"d53adfac99fd8578","book_id":"34ffd7739c3c99c3","group_id":"ea839cde4e991178","format":"pdf","bytes":1114853242,"item_period":"明刻清補","review_batch":"catalog"}
+{"id":"d54ffcdcdcd48925","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1633524,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"d556d4a8a20c4028","book_id":"6ab79554107903b0","group_id":"78a20a31ed751985","format":"jpeg","bytes":13912892,"item_period":"清代","review_batch":"recheck","review_evidence":"書格另附 23 幀高清圖。逐幀題名與次序相符，寬 8,031 至 8,248 像素，合計約 309 MiB。"}
 {"id":"d56e81bbe357d242","book_id":"986b7a9f9d7b2223","group_id":"8c49c5b3ea821a7d","format":"pdf","bytes":1310000595,"item_period":"清康熙五十五年（1716）","review_batch":"initial"}
 {"id":"d56efb4d1f75ad41","book_id":"8d5053f4a9102aa6","group_id":"ef4b4322d5af8b20","format":"tiff","bytes":1326363536,"item_period":"明代","review_batch":"catalog"}
@@ -5645,6 +5729,7 @@
 {"id":"d5876abd85cdbdc3","book_id":"404c61c214c8db40","group_id":"e3a6f41a929e06a6","format":"pdf","bytes":7773311,"item_period":"待考","review_batch":"catalog"}
 {"id":"d5944444d15e11c9","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":41100772,"item_period":"民國","review_batch":"supplement"}
 {"id":"d59bb34c74e12711","book_id":"d0454720aab81f04","group_id":"c6ad8cb34457f0e2","format":"pdf","bytes":42001529,"item_period":"待考","review_batch":"recheck","review_evidence":"第 4 組製漆、爐灶與水稻生產合冊，題名首詞有異寫，三項內容、世紀、PDF 及約 40 MiB 相符。"}
+{"id":"d5b2432ec692dc85","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":3033185,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"d5bb6372fb094690","book_id":"2259f506316aa5fb","group_id":"ba72214351278c0e","format":"pdf","bytes":30242238,"item_period":"宋代","review_batch":"catalog"}
 {"id":"d5bba8e52af03716","book_id":"ee72390d62fad0fd","group_id":"c7e6f7f2b525da81","format":"pdf","bytes":599982531,"item_period":"元至正三年","review_batch":"catalog"}
 {"id":"d5c00003337434dc","book_id":"f3e321cf9db0a77c","group_id":"017cac572115286a","format":"pdf","bytes":1231990882,"item_period":"明代","review_batch":"catalog"}
@@ -5762,7 +5847,9 @@
 {"id":"d90a1501b44abe4a","book_id":"d4d3953caf688879","group_id":"d613213c846fb2f9","format":"jpeg","bytes":16637338,"item_period":"12世紀","review_batch":"supplement"}
 {"id":"d90e33cf881d064a","book_id":"49729dfb039b59e1","group_id":"1e2714b957b2b608","format":"pdf","bytes":1449132334,"item_period":"清同治四年（1865）","review_batch":"initial"}
 {"id":"d9172d8fa6f93796","book_id":"82fbefe6f31aefa4","group_id":"aef26e116e83f87f","format":"pdf","bytes":370190594,"item_period":"明萬曆四十二年（1614）","review_batch":"initial"}
+{"id":"d9226525cb7d537d","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":3188268,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"d9347188be32e110","book_id":"870d3249af3b7dc5","group_id":"06ed52f6b8f0d1dc","format":"pdf","bytes":125490811,"item_period":"江戶時代 · 1853年","review_batch":"catalog"}
+{"id":"d93c1074322f9dda","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2020359,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"d941bdbf6552cfec","book_id":"d0454720aab81f04","group_id":"95ae6fc7c8662cfe","format":"pdf","bytes":24208256,"item_period":"清代","review_batch":"catalog"}
 {"id":"d9470f1868f63cd9","book_id":"4137cd7987621d8d","group_id":"dc08562e52e75db3","format":"jpeg","bytes":3957722,"item_period":"約1955年","review_batch":"supplement"}
 {"id":"d9481bd98fca348b","book_id":"28997e77b7ca736a","group_id":"07269660287bdb18","format":"pdf","bytes":1112902832,"item_period":"清宣統三年（1911）","review_batch":"initial"}
@@ -5900,6 +5987,7 @@
 {"id":"dde29ceeded4ffc0","book_id":"d9f728f1aea82283","group_id":"efd65346e406d4ed","format":"pdf","bytes":655207736,"item_period":"南宋咸淳元年（1265）","review_batch":"catalog"}
 {"id":"dde8a137b1a0e358","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":11756845,"item_period":"民國","review_batch":"supplement"}
 {"id":"ddeb0562a522baf1","book_id":"6548c987802cb0a9","group_id":"db41df3425543ab4","format":"pdf","bytes":12289893,"item_period":"約1863至1923年","review_batch":"initial"}
+{"id":"ddf5333c85e8d09e","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":3403211,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"ddf7fa0b4db145fa","book_id":"77e7609607466e2e","group_id":"f278a7fe81153684","format":"pdf","bytes":639858037,"item_period":"宋代","review_batch":"catalog"}
 {"id":"de0ed1bb5d921651","book_id":"e4c226b14f9b0bc4","group_id":"575564ba60f39d5d","format":"pdf","bytes":126980597,"item_period":"明代","review_batch":"catalog"}
 {"id":"de12c46b0b7da4ac","book_id":"7800d158c94d62d9","group_id":"4093581d467bac59","format":"pdf","bytes":87214791,"item_period":"或為宋代","review_batch":"catalog"}
@@ -5946,6 +6034,7 @@
 {"id":"dfabf93aeb920321","book_id":"1b6d9d776d78ac4d","group_id":"bef0305f5409b95c","format":"pdf","bytes":686868570,"item_period":"待考","review_batch":"catalog"}
 {"id":"dfaf464c589bd3ae","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":9025949,"item_period":"待考","review_batch":"supplement"}
 {"id":"dfc3a46e87b9d68a","book_id":"6cc1e437d3993bde","group_id":"b055fa3529119ed7","format":"pdf","bytes":422854818,"item_period":"清乾隆48年","review_batch":"catalog"}
+{"id":"dfcbb397f4e8270c","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2319055,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"dfd37bef015d59db","book_id":"dfdcbfcf9e3ecbfb","group_id":"cf91d663c827f44b","format":"pdf","bytes":385508751,"item_period":"清康熙58年","review_batch":"catalog"}
 {"id":"dfd3e63238c7932c","book_id":"1f1b7062bd3c2668","group_id":"0ecebbca8522f813","format":"jpeg","bytes":2672989,"item_period":"宋代","review_batch":"supplement"}
 {"id":"e0038e6a52902954","book_id":"bdf35defe555bca0","group_id":"05fdc364f9e860e0","format":"pdf","bytes":133453337,"item_period":"清代","review_batch":"catalog"}
@@ -6030,6 +6119,7 @@
 {"id":"e314ba14c75bcbd0","book_id":"a686eea020070195","group_id":"7f02454a12f839d7","format":"pdf","bytes":1446591545,"item_period":"清代","review_batch":"catalog"}
 {"id":"e31d0d10a12c39f9","book_id":"f3e321cf9db0a77c","group_id":"017cac572115286a","format":"pdf","bytes":1198592111,"item_period":"明代","review_batch":"catalog"}
 {"id":"e31debc223f9b4fc","book_id":"46c6052a11ba4bfc","group_id":"600e24e27cd1dc68","format":"pdf","bytes":460789224,"item_period":"明代","review_batch":"catalog"}
+{"id":"e330b3b02f7a7a5e","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2162949,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"e334031d0bc28812","book_id":"d4d3953caf688879","group_id":"d613213c846fb2f9","format":"jpeg","bytes":26910645,"item_period":"12世紀","review_batch":"supplement"}
 {"id":"e3401923c044d21c","book_id":"0bbac26826988f4f","group_id":"759e11f019523f79","format":"pdf","bytes":125722142,"item_period":"清雍正四年","review_batch":"catalog"}
 {"id":"e346d194c270dd4b","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":47142514,"item_period":"約1949至1988年","review_batch":"supplement"}
@@ -6176,6 +6266,7 @@
 {"id":"e861891abe1109c3","book_id":"7c5f44115d8b12df","group_id":"f40e3ea3024de9fc","format":"pdf","bytes":58220307,"item_period":"南宋","review_batch":"catalog"}
 {"id":"e87e89f8b9b75ac1","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":9799389,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"e87ea8e514594e0e","book_id":"878fd64ee2985aff","group_id":"42444a52512a83cf","format":"jpeg","bytes":2966937,"item_period":"約1860至1871年","review_batch":"supplement"}
+{"id":"e87f3fe8e4ae28a4","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":2147291,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"e883616a55a42899","book_id":"7a3b7740e287a559","group_id":"92a543cbf00d3833","format":"png","bytes":701646380,"item_period":"南宋","review_batch":"initial"}
 {"id":"e88686085a1d6f4b","book_id":"28aee4294d14bfba","group_id":"071d68c10f783ebb","format":"pdf","bytes":1054831869,"item_period":"南宋慶元年間","review_batch":"initial"}
 {"id":"e8895bd3b53abd3d","book_id":"1cfd9435a872a492","group_id":"eb04ac72b4f90625","format":"pdf","bytes":108840562,"item_period":"清乾隆十年","review_batch":"supplement"}
@@ -6196,6 +6287,7 @@
 {"id":"e9445d094247eafd","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":7119202,"item_period":"待考","review_batch":"supplement"}
 {"id":"e94753ba3b88aeae","book_id":"289224940bf234fc","group_id":"f402bcf3cecf329a","format":"pdf","bytes":22013236,"item_period":"清代","review_batch":"initial"}
 {"id":"e9532b470279b9c2","book_id":"1f1b7062bd3c2668","group_id":"0ecebbca8522f813","format":"jpeg","bytes":2667779,"item_period":"宋代","review_batch":"supplement"}
+{"id":"e9557030a573f4f1","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1650749,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"e9649676574a483f","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":1761322,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"e96a06590fac7231","book_id":"a0c43dd29137b003","group_id":"7ff58ef3a1650658","format":"pdf","bytes":254165929,"item_period":"明代","review_batch":"catalog"}
 {"id":"e96e6a9fcf21cd75","book_id":"9f438456fe1e06de","group_id":"506577c56f02b3c8","format":"pdf","bytes":25693052,"item_period":"清康熙十年（1671）","review_batch":"catalog"}
@@ -6287,6 +6379,7 @@
 {"id":"ec2f2ff2cd449a02","book_id":"960405a63d3c0859","group_id":"782ae5b90656e70a","format":"jpeg","bytes":1689843,"item_period":"昭和十七年（1942）","review_batch":"catalog"}
 {"id":"ec3279e4711a801a","book_id":"d2374f4d78119991","group_id":"04d021065c1588f5","format":"pdf","bytes":220188692,"item_period":"明崇禎時期","review_batch":"catalog"}
 {"id":"ec344fa74d8ee04c","book_id":"42cddf040f693fd5","group_id":"9718f548bf3d5f9b","format":"pdf","bytes":688795711,"item_period":"清代","review_batch":"catalog"}
+{"id":"ec39a945c6816705","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1137199,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"ec55f2004e945f78","book_id":"096c8941a790aa18","group_id":"ac80246338e832f7","format":"pdf","bytes":40867803,"item_period":"約1943至1946年","review_batch":"catalog"}
 {"id":"ec78386b596cae3c","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":1555589772,"item_period":"清康熙十二至三十一年","review_batch":"catalog"}
 {"id":"ec837295fd6512c7","book_id":"2ab4bfec3e0b44bc","group_id":"d693dd1bc58f0605","format":"pdf","bytes":457562670,"item_period":"清代","review_batch":"catalog"}
@@ -6435,6 +6528,7 @@
 {"id":"f1efa8fa5de4dc10","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":1317118740,"item_period":"清康熙十二至三十一年","review_batch":"catalog"}
 {"id":"f213d297b191cfc4","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":63779477,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"f21aa3b2c1c2dad1","book_id":"36c2f8a8d662b9ac","group_id":"817547ff570ae1f9","format":"pdf","bytes":9113140,"item_period":"江戶時代 · 1814年","review_batch":"catalog"}
+{"id":"f2255d150d87001b","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1916554,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"f2269e50e047150c","book_id":"2bb603664d2c3bab","group_id":"00e71a627d987cc8","format":"pdf","bytes":75697312,"item_period":"清代","review_batch":"catalog"}
 {"id":"f250b6bca980f02a","book_id":"1cbae4577fb88ffc","group_id":"0a84e1758f3bff14","format":"pdf","bytes":1388085336,"item_period":"明正統十二年（1447）","review_batch":"initial"}
 {"id":"f25a9f322d5e02f0","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":198080362,"item_period":"約1949至1988年","review_batch":"supplement"}
@@ -6511,6 +6605,7 @@
 {"id":"f50d53277a36a27b","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":78944404,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"f513ba2dab7b37bb","book_id":"fb95a0380f4a1741","group_id":"e10f1fa607aa6e0c","format":"jpeg","bytes":9785907,"item_period":"清代","review_batch":"catalog"}
 {"id":"f514587e900fb577","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":9922077,"item_period":"約1949至1988年","review_batch":"supplement"}
+{"id":"f515ac9342656c9c","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1656206,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"f5194fa36bfed67b","book_id":"e095e449f202c42f","group_id":"85c642eaf01b7a82","format":"pdf","bytes":823262878,"item_period":"明代","review_batch":"catalog"}
 {"id":"f5213ab42df33f39","book_id":"9efc595f15514ce3","group_id":"2715ad38ebe37821","format":"jpeg","bytes":4132513,"item_period":"清光緒三十一年","review_batch":"supplement"}
 {"id":"f5263f43cdf56ae1","book_id":"8e2c09ec822a6ed9","group_id":"a8137d4455662d50","format":"jpeg","bytes":10918444,"item_period":"清代","review_batch":"supplement"}
@@ -6771,6 +6866,7 @@
 {"id":"feb70b9afe80ad24","book_id":"ed7474e3e14a676e","group_id":"ac22e5135d5be3e1","format":"pdf","bytes":37727800,"item_period":"待考","review_batch":"catalog"}
 {"id":"feb71581664f0361","book_id":"516a8bd9714b5ddf","group_id":"282eaaf8a46858a6","format":"pdf","bytes":263012526,"item_period":"明代","review_batch":"catalog"}
 {"id":"febde140a7b4460f","book_id":"d7f638414e662a1f","group_id":"d094ce2f238ac9fa","format":"pdf","bytes":440911277,"item_period":"明崇禎六年（1633）","review_batch":"catalog"}
+{"id":"febdf99e7b145ebe","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1817053,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"fec98f32658fe6d6","book_id":"9c7a4848eeb828bb","group_id":"176a6c16b679339f","format":"pdf","bytes":219869923,"item_period":"清康熙八年（1669）","review_batch":"initial"}
 {"id":"fef1a5c33b50e5f2","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":11987204,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"fef298104c1f851f","book_id":"5b31220ff2a045cf","group_id":"6a48fe2c46f35659","format":"pdf","bytes":78388003,"item_period":"待考","review_batch":"catalog"}

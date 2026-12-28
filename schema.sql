@@ -3,14 +3,14 @@ CREATE TABLE books(
  id TEXT PRIMARY KEY NOT NULL, title TEXT NOT NULL, source_title TEXT NOT NULL,
  source_url TEXT NOT NULL UNIQUE, status TEXT NOT NULL CHECK(status IN ('source_only','matched')),
  reader_url TEXT UNIQUE, item_count INTEGER NOT NULL CHECK(item_count>=0),
- category TEXT, era TEXT, subjects TEXT, responsibility TEXT, imprint TEXT, holding TEXT,
+ category TEXT, era TEXT, subjects TEXT, topics TEXT, custodians TEXT, custody_history TEXT, custody_note TEXT, reference_url TEXT, responsibility TEXT, imprint TEXT, holding TEXT,
  rights_note TEXT, legacy_statement TEXT, work_label TEXT, work_period TEXT, item_label TEXT,
  item_period TEXT, dating_note TEXT, flags TEXT NOT NULL,
  source_byline TEXT NOT NULL CHECK(length(trim(source_byline))>0),
  source_keywords TEXT NOT NULL CHECK(length(trim(source_keywords))>0),
  source_features TEXT, description TEXT NOT NULL CHECK(length(trim(description))>0),
  CHECK((status='source_only' AND item_count=0 AND reader_url IS NULL)
-    OR (status='matched' AND item_count>0 AND reader_url IS NOT NULL AND work_period IS NOT NULL
+    OR (status='matched' AND topics IS NOT NULL AND custodians IS NOT NULL AND custody_history IS NOT NULL AND item_count>0 AND reader_url IS NOT NULL AND work_period IS NOT NULL
         AND item_period IS NOT NULL AND category IS NOT NULL))
 );
 CREATE TABLE listings(
@@ -27,10 +27,10 @@ CREATE TABLE items(
  id TEXT PRIMARY KEY NOT NULL, book_id TEXT NOT NULL REFERENCES books, group_id TEXT NOT NULL,
  format TEXT NOT NULL CHECK(format IN ('pdf','jpeg','png','tiff')),
  bytes INTEGER NOT NULL CHECK(bytes>0), item_period TEXT NOT NULL,
- review_batch TEXT NOT NULL CHECK(review_batch IN ('initial','catalog','supplement','recheck','versions')),
+ review_batch TEXT NOT NULL CHECK(review_batch IN ('initial','catalog','supplement','recheck','versions','sources')),
  review_evidence TEXT,
- CHECK((review_batch IN ('recheck','versions') AND review_evidence IS NOT NULL AND length(trim(review_evidence))>0)
-    OR (review_batch NOT IN ('recheck','versions') AND review_evidence IS NULL))
+ CHECK((review_batch IN ('recheck','versions','sources') AND review_evidence IS NOT NULL AND length(trim(review_evidence))>0)
+    OR (review_batch NOT IN ('recheck','versions','sources') AND review_evidence IS NULL))
 );
 CREATE INDEX by_title ON books(title);
 CREATE INDEX by_original_title ON books(source_title);

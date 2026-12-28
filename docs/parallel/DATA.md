@@ -96,12 +96,12 @@
 
 | 11 | DATA |
 | --- | --- |
-| **简体中文** | 1,970 套中，359 套可列作品或对象分期，1,766 套至少一件可列本件年代，两者兼有 323 套，两栏均待考 167 套。共有 6,114 件原件可列本件分期。「可列分期」涵盖约年、时段及年号，不代表精确年份。 |
-| **繁體中文** | 1,970 套中，359 套可列作品或對象分期，1,766 套至少一件可列本件年代，兩者兼有 323 套，兩欄均待考 167 套。共有 6,114 件原件可列本件分期。「可列分期」涵蓋約年、時段及年號，不代表精確年份。 |
-| **日本語** | 1,970組中、作品・被写体の年代があるもの359組、最低1点の資料年代があるもの1,766組、両方あるもの323組、両方未確定のもの167組です。資料6,114点に年代があります。概年、期間、年号も含み、年を確定したとは限りません。 |
-| **한국어** | 1,970세트 중 작품이나 피사체의 연대가 있는 것은 359세트, 원본 한 점 이상에 연대가 있는 것은 1,766세트, 둘 다 있는 것은 323세트, 둘 다 미확정인 것은 167세트입니다. 원본 6,114점에 연대가 있습니다. 추정 연도, 기간, 연호도 포함하므로 정확한 연도만 뜻하지 않습니다. |
-| **English** | Of 1,970 sets, 359 have a period for the work or subject, 1,766 have at least one dated item, 323 have both and 167 have neither. Periods are available for 6,114 items and may be approximate dates, intervals or reign eras. |
-| **Français** | Sur 1 970 ensembles, 359 ont une période pour l’œuvre ou le sujet, 1 766 au moins un fichier daté, 323 les deux et 167 aucun des deux. Une période est disponible pour 6 114 fichiers. Elle peut être une date approximative, un intervalle ou une ère de règne. |
+| **简体中文** | 1,970 套中，359 套可列作品或对象分期，1,766 套至少一件可列本件年代，两者兼有 323 套，两栏均待考 167 套。共有 6,210 件原件可列本件分期。「可列分期」涵盖约年、时段及年号，不代表精确年份。 |
+| **繁體中文** | 1,970 套中，359 套可列作品或對象分期，1,766 套至少一件可列本件年代，兩者兼有 323 套，兩欄均待考 167 套。共有 6,210 件原件可列本件分期。「可列分期」涵蓋約年、時段及年號，不代表精確年份。 |
+| **日本語** | 1,970組中、作品・被写体の年代があるもの359組、最低1点の資料年代があるもの1,766組、両方あるもの323組、両方未確定のもの167組です。資料6,210点に年代があります。概年、期間、年号も含み、年を確定したとは限りません。 |
+| **한국어** | 1,970세트 중 작품이나 피사체의 연대가 있는 것은 359세트, 원본 한 점 이상에 연대가 있는 것은 1,766세트, 둘 다 있는 것은 323세트, 둘 다 미확정인 것은 167세트입니다. 원본 6,210점에 연대가 있습니다. 추정 연도, 기간, 연호도 포함하므로 정확한 연도만 뜻하지 않습니다. |
+| **English** | Of 1,970 sets, 359 have a period for the work or subject, 1,766 have at least one dated item, 323 have both and 167 have neither. Periods are available for 6,210 items and may be approximate dates, intervals or reign eras. |
+| **Français** | Sur 1 970 ensembles, 359 ont une période pour l’œuvre ou le sujet, 1 766 au moins un fichier daté, 323 les deux et 167 aucun des deux. Une période est disponible pour 6 210 fichiers. Elle peut être une date approximative, un intervalle ou une ère de règne. |
 
 | 12 | DATA |
 | --- | --- |
@@ -132,12 +132,12 @@
 
 | 15 | DATA |
 | --- | --- |
-| **简体中文** | 3. 书格详情快照采集于 2026-12-27。原有 6,718 件已核验，新增 86 件经只读检查，未逐页鉴定内容。资料库保留元数据与出处，不分发原件或未核准明细。 |
-| **繁體中文** | 3. 書格詳情快照採集於 2026-12-27。原有 6,718 件已核驗，新增 86 件經唯讀檢查，未逐頁鑑定內容。資料庫保留詮釋資料與出處，不分發原件或未核准明細。 |
-| **日本語** | 3. 書格のページは 2026-12-27 に収集しました。既存の 6,718 件を維持し、新規 86 件を読み取り専用で検査しました。全ページの鑑定はしていません。資料と出典の情報のみを配布し、原本や未公開の明細は含みません。 |
-| **한국어** | 3. 서격 페이지는 2026-12-27에 수집했습니다. 기존 6,718건을 유지하고 추가된 86건을 읽기 전용으로 점검했으며 모든 페이지 내용을 검증하지는 않았습니다. 메타데이터와 출처만 제공하며 원본과 미공개 목록은 제외했습니다. |
-| **English** | 3. Shuge pages were captured on 2026-12-27. The 6,718 previously checked items are retained, and 86 additions were inspected read-only. This did not verify every page. The dataset contains metadata and sources. It excludes originals and individual records for withheld files. |
-| **Français** | 3. Les pages de Shuge datent du 2026-12-27. Les 6 718 fichiers vérifiés ont été conservés et 86 ajouts examinés en lecture seule, sans contrôle exhaustif de chaque page. Le catalogue contient métadonnées et sources, sans originaux ni liste des fichiers exclus. |
+| **简体中文** | 3. 书格详情快照采集于 2026-12-27。原有 6,804 件已核验，新增 96 件经只读检查，未逐页鉴定内容。资料库保留元数据与出处，不分发原件或未核准明细。 |
+| **繁體中文** | 3. 書格詳情快照採集於 2026-12-27。原有 6,804 件已核驗，新增 96 件經唯讀檢查，未逐頁鑑定內容。資料庫保留詮釋資料與出處，不分發原件或未核准明細。 |
+| **日本語** | 3. 書格のページは 2026-12-27 に収集しました。既存の 6,804 件を維持し、新規 96 件を読み取り専用で検査しました。全ページの鑑定はしていません。資料と出典の情報のみを配布し、原本や未公開の明細は含みません。 |
+| **한국어** | 3. 서격 페이지는 2026-12-27에 수집했습니다. 기존 6,804건을 유지하고 추가된 96건을 읽기 전용으로 점검했으며 모든 페이지 내용을 검증하지는 않았습니다. 메타데이터와 출처만 제공하며 원본과 미공개 목록은 제외했습니다. |
+| **English** | 3. Shuge pages were captured on 2026-12-27. The 6,804 previously checked items are retained, and 96 additions were inspected read-only. This did not verify every page. The dataset contains metadata and sources. It excludes originals and individual records for withheld files. |
+| **Français** | 3. Les pages de Shuge datent du 2026-12-27. Les 6 804 fichiers vérifiés ont été conservés et 96 ajouts examinés en lecture seule, sans contrôle exhaustif de chaque page. Le catalogue contient métadonnées et sources, sans originaux ni liste des fichiers exclus. |
 
 | 16 | DATA |
 | --- | --- |
@@ -276,17 +276,17 @@
 
 | 31 | DATA |
 | --- | --- |
-| **简体中文** | 2,015 条均有提要、检索词和原页撰稿人 source_byline。书格撰稿人与古籍责任人 responsibility 分开记录。 五轮首次核准批次依次是 initial、catalog、supplement、recheck 和 versions。第四轮核对题名、版本、分幅顺序、像素、容量及相关 PDF 的图像结构，items.review_evidence 记录各补件的核准依据。按 book_id 关联 books 的 source_title、source_byline 和 source_url，引用原页撰稿人未曾及悠游泡泡整理版本。新增同版附件后 group_id 可能变化，跨版本请用原件 id 对照。 |
-| **繁體中文** | 2,015 條均有提要、檢索詞和原頁撰稿人 source_byline。書格撰稿人與古籍責任人 responsibility 分開記錄。 五輪首次核准批次依次為 initial、catalog、supplement、recheck 和 versions。第四輪核對題名、版本、分幅順序、像素、容量及相關 PDF 的影像結構，items.review_evidence 記錄各補件的核准依據。依 book_id 關聯 books 的 source_title、source_byline 和 source_url，引用原頁撰稿人未曾及悠遊泡泡整理版本。新增同版附件後 group_id 可能變化，跨版本請用原件 id 對照。 |
-| **日本語** | 2,015 件すべてに解説、検索語、紹介文の筆者 source_byline があり、原著の責任者 responsibility と区別しています。 初回承認の区分は initial、catalog、supplement、recheck、versions です。第4回の題名、版、順序、寸法、容量、PDF 画像構成の照合根拠は items.review_evidence にあります。book_id と books.id を結び source_title、source_byline、source_url を取得し、筆者の未曾と悠遊泡泡の版を明記してください。追加で group_id が変わる場合はファイルの id で照合します。 |
-| **한국어** | 2,015건 전체에 설명, 검색어, 소개문 작성자 source_byline이 있습니다. 원저작물의 책임자 responsibility와 구분합니다. 최초 승인 단계는 initial, catalog, supplement, recheck, versions입니다. 4차의 제목, 판본, 순서, 화소, 용량, PDF 이미지 구조 대조 근거는 items.review_evidence에 있습니다. book_id와 books.id를 연결하여 source_title, source_byline, source_url을 확인하고 작성자 未曾와 YoyoPop 편집 버전을 밝혀 주세요. 추가로 group_id가 변경될 수 있어 파일 id로 대조합니다. |
-| **English** | All 2,015 records have notes, keywords and a source_byline crediting the page writer, distinct from the creators in responsibility. First approval is labelled initial, catalog, supplement, recheck or versions. For the fourth round, items.review_evidence gives the relevant checks on title, edition, sequence, dimensions, file size and PDF image structure. Join book_id to books.id for source_title, source_byline and source_url. Cite the page writer 未曾 and the YoyoPop revision. Adding files can change group_id. Match individual items across releases by id. |
-| **Français** | Les 2 015 notices ont un résumé, des mots-clés et une signature source_byline distincte des auteurs de l’œuvre (responsibility). Les cinq étapes de première validation sont initial, catalog, supplement, recheck et versions. Pour la quatrième étape, items.review_evidence précise les contrôles de titre, édition, ordre, dimensions, taille et structure des images PDF. Relier book_id à books.id pour source_title, source_byline et source_url. Citer la signature 未曾 et la révision de YoyoPop. Un ajout peut changer group_id. Utiliser id pour suivre un fichier. |
+| **简体中文** | 2,015 条均有提要、检索词和原页撰稿人 source_byline。书格撰稿人与古籍责任人 responsibility 分开记录。 六轮首次核准批次依次是 initial、catalog、supplement、recheck、versions 和 sources。第四轮核对题名、版本、分幅顺序、像素、容量及相关 PDF 的图像结构，items.review_evidence 记录各补件的核准依据。按 book_id 关联 books 的 source_title、source_byline 和 source_url，引用原页撰稿人未曾及悠游泡泡整理版本。新增同版附件后 group_id 可能变化，跨版本请用原件 id 对照。 |
+| **繁體中文** | 2,015 條均有提要、檢索詞和原頁撰稿人 source_byline。書格撰稿人與古籍責任人 responsibility 分開記錄。 六輪首次核准批次依次為 initial、catalog、supplement、recheck、versions 和 sources。第四輪核對題名、版本、分幅順序、像素、容量及相關 PDF 的影像結構，items.review_evidence 記錄各補件的核准依據。依 book_id 關聯 books 的 source_title、source_byline 和 source_url，引用原頁撰稿人未曾及悠遊泡泡整理版本。新增同版附件後 group_id 可能變化，跨版本請用原件 id 對照。 |
+| **日本語** | 2,015 件すべてに解説、検索語、紹介文の筆者 source_byline があり、原著の責任者 responsibility と区別しています。 初回承認の区分は initial、catalog、supplement、recheck、versions、sources です。第4回の題名、版、順序、寸法、容量、PDF 画像構成の照合根拠は items.review_evidence にあります。book_id と books.id を結び source_title、source_byline、source_url を取得し、筆者の未曾と悠遊泡泡の版を明記してください。追加で group_id が変わる場合はファイルの id で照合します。 |
+| **한국어** | 2,015건 전체에 설명, 검색어, 소개문 작성자 source_byline이 있습니다. 원저작물의 책임자 responsibility와 구분합니다. 최초 승인 단계는 initial, catalog, supplement, recheck, versions, sources입니다. 4차의 제목, 판본, 순서, 화소, 용량, PDF 이미지 구조 대조 근거는 items.review_evidence에 있습니다. book_id와 books.id를 연결하여 source_title, source_byline, source_url을 확인하고 작성자 未曾와 YoyoPop 편집 버전을 밝혀 주세요. 추가로 group_id가 변경될 수 있어 파일 id로 대조합니다. |
+| **English** | All 2,015 records have notes, keywords and a source_byline crediting the page writer, distinct from the creators in responsibility. First approval is labelled initial, catalog, supplement, recheck, versions or sources. For the fourth round, items.review_evidence gives the relevant checks on title, edition, sequence, dimensions, file size and PDF image structure. Join book_id to books.id for source_title, source_byline and source_url. Cite the page writer 未曾 and the YoyoPop revision. Adding files can change group_id. Match individual items across releases by id. |
+| **Français** | Les 2 015 notices ont un résumé, des mots-clés et une signature source_byline distincte des auteurs de l’œuvre (responsibility). Les six étapes de première validation sont initial, catalog, supplement, recheck, versions et sources. Pour la quatrième étape, items.review_evidence précise les contrôles de titre, édition, ordre, dimensions, taille et structure des images PDF. Relier book_id à books.id pour source_title, source_byline et source_url. Citer la signature 未曾 et la révision de YoyoPop. Un ajout peut changer group_id. Utiliser id pour suivre un fichier. |
 
 ```sql
 SELECT review_batch, COUNT(*) AS files, COUNT(DISTINCT book_id) AS records
 FROM items GROUP BY review_batch
-ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 WHEN 'supplement' THEN 3 ELSE 4 END;
+ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 WHEN 'supplement' THEN 3 WHEN 'recheck' THEN 4 WHEN 'versions' THEN 5 ELSE 6 END;
 ```
 
 | 33 | DATA |
@@ -297,3 +297,30 @@ ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 WHEN 'sup
 | **한국어** | [2026-12-28 09:06:31 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A06%3A31) · 38 PDF · 47 JPEG · 1 TIFF · `items.review_batch = 'versions'` · `items.review_evidence` |
 | **English** | [2026-12-28 09:06:31 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A06%3A31) · 38 PDF · 47 JPEG · 1 TIFF · `items.review_batch = 'versions'` · `items.review_evidence` |
 | **Français** | [2026-12-28 09:06:31 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A06%3A31) · 38 PDF · 47 JPEG · 1 TIFF · `items.review_batch = 'versions'` · `items.review_evidence` |
+
+| 34 | DATA |
+| --- | --- |
+| **简体中文** | [2026-12-28 09:30:06 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A30%3A06) · 3 PDF · 93 JPEG · `items.review_batch = 'sources'` · `items.review_evidence` |
+| **繁體中文** | [2026-12-28 09:30:06 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A30%3A06) · 3 PDF · 93 JPEG · `items.review_batch = 'sources'` · `items.review_evidence` |
+| **日本語** | [2026-12-28 09:30:06 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A30%3A06) · 3 PDF · 93 JPEG · `items.review_batch = 'sources'` · `items.review_evidence` |
+| **한국어** | [2026-12-28 09:30:06 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A30%3A06) · 3 PDF · 93 JPEG · `items.review_batch = 'sources'` · `items.review_evidence` |
+| **English** | [2026-12-28 09:30:06 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A30%3A06) · 3 PDF · 93 JPEG · `items.review_batch = 'sources'` · `items.review_evidence` |
+| **Français** | [2026-12-28 09:30:06 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A30%3A06) · 3 PDF · 93 JPEG · `items.review_batch = 'sources'` · `items.review_evidence` |
+
+| 35 | DATA |
+| --- | --- |
+| **简体中文** | `books.topics` · `books.custodians` · `books.custody_history` (JSON · date, text) · `books.custody_note` · `books.source_url` · `books.reference_url` |
+| **繁體中文** | `books.topics` · `books.custodians` · `books.custody_history` (JSON · date, text) · `books.custody_note` · `books.source_url` · `books.reference_url` |
+| **日本語** | `books.topics` · `books.custodians` · `books.custody_history` (JSON · date, text) · `books.custody_note` · `books.source_url` · `books.reference_url` |
+| **한국어** | `books.topics` · `books.custodians` · `books.custody_history` (JSON · date, text) · `books.custody_note` · `books.source_url` · `books.reference_url` |
+| **English** | `books.topics` · `books.custodians` · `books.custody_history` (JSON · date, text) · `books.custody_note` · `books.source_url` · `books.reference_url` |
+| **Français** | `books.topics` · `books.custodians` · `books.custody_history` (JSON · date, text) · `books.custody_note` · `books.source_url` · `books.reference_url` |
+
+| 36 | DATA |
+| --- | --- |
+| **简体中文** | 内容主题取自题名和来源关键词，20 个主题可交叉统计。1,970 套中 1,182 套至少有一家可辨的现藏机构，788 套待考。36 套有 71 条递藏事件。并列机构可能各藏不同版本，不代表先后转藏。空数组表示暂无可靠事件。成书和开放日期不算入藏时间。 |
+| **繁體中文** | 內容主題依題名和來源關鍵詞整理，20 個主題可交叉統計。1,970 套中 1,182 套至少有一家可辨的現藏機構，788 套待考。36 套有 71 條遞藏事件。並列機構可能各藏不同版本，不代表先後轉藏。空陣列表示暫無可靠事件。成書和開放日期不算入藏時間。 |
+| **日本語** | 題名と出典の索引語に基づく 20 主題は重複可能です。1,970 件中 1,182 件で少なくとも一つの現所蔵機関を特定し、788 件は未詳です。36 件に 71 件の来歴を記録しました。複数の機関は別の伝本を含み、移管順を示しません。空の配列は来歴未確認を示します。成立・公開日は収蔵日と区別します。 |
+| **한국어** | 제목과 출처 키워드에 따른 20개 주제는 중복될 수 있습니다. 1,970건 중 1,182건에서 현재 소장처를 하나 이상 확인했고 788건은 미상입니다. 36건에 소장 이력 71건을 기록했습니다. 여러 소장처는 서로 다른 판본을 가리킬 수 있어 이관 순서를 뜻하지 않습니다. 빈 배열은 확인된 이력이 없음을 뜻합니다. 제작일과 공개일은 입수일과 구분합니다. |
+| **English** | The 20 overlapping topics derive from titles and source keywords. Of 1,970 records, 1,182 identify at least one current holder and 788 are unresolved. There are 71 documented custody events for 36 records. Institutions may hold separate copies. Their order does not imply transfers. An empty array means no verified event. Creation and publication dates are distinct from acquisition dates. |
+| **Français** | Les 20 thèmes issus des titres et des mots-clés peuvent se recouper. Sur 1 970 notices, 1 182 identifient au moins une institution de conservation actuelle et 788 restent à préciser. Nous avons relevé 71 événements de provenance pour 36 notices. Les institutions peuvent détenir des exemplaires distincts. Leur ordre ne suppose aucun transfert. Un tableau vide indique une provenance sans événement vérifié. Les dates de création et de diffusion sont distinctes des dates d’acquisition. |

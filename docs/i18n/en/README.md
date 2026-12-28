@@ -21,8 +21,8 @@ Start with a catalogue record to compare when and where different editions were 
 | Listings | 2,246 | 774 across 65 new pages and 1,472 across 165 old pages, including repeated entries |
 | Distinct records | 2,015 | By canonical URL. Of 774 new and 1,464 old records, 223 occur in both |
 | Matched sets | 1,970 | At least one approved item per set. The other 45 records have public metadata only |
-| Description groups | 2,166 | Grouped by edition and production details, with 2,171 statements of origin or publication |
-| Digital items | 6,804 | 3,903 PDFs, 2,765 JPEGs, 100 TIFFs and 36 PNGs |
+| Description groups | 2,171 | Grouped by edition and production details, with 2,176 statements of origin or publication |
+| Digital items | 6,900 | 3,906 PDFs, 2,858 JPEGs, 100 TIFFs and 36 PNGs |
 
 A shared title does not establish identity. [《史記》](https://www.shuge.org/view/song_ben_shi_ji/) dates to the Western Han, while the recorded printing dates to the Qingyuan era of the Southern Song. [《毛詩品物圖考》](https://www.shuge.org/view/mao_shi_pin_wu_tu_kao/) has separate groups for Qing China and Edo Japan. [《天龍山石窟》](https://www.shuge.org/view/tian_long_shan_shi_ku/) distinguishes the age of the caves, the photographic exposure and the album publication year.
 
@@ -33,6 +33,35 @@ A shared title does not establish identity. [《史記》](https://www.shuge.org
 All 2,015 distinct public Shuge records are included. Of these, 1,970 (97.77%) have at least one approved item and 45 have metadata only. Of 13,490 inventoried files, cumulative approvals rose from 1,034 (7.66%) to 4,620 (34.25%) and then 6,589 (48.84%). Derivatives and system files count toward the denominator, so the percentage cannot measure completeness of works.
 
 Round two added 3,586 items. It cleared 309 of 310 pending records (1,692 items), added 1,197 from the old catalogue (1,875 items) and supplemented initial records with 19 items. Round three added 1,969 items (1,909 JPEG, 54 PDF, 6 TIFF) to 62 existing records. The number of matched records stayed constant. Of 8,870 pending files, 6,901 remain. The dataset distributes metadata for approved files only.
+
+### Sixth source review
+
+[2026-12-28 09:30:06 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A30%3A06) · 3 PDF · 93 JPEG · `items.review_batch = 'sources'` · `items.review_evidence`
+
+Of 229 files checked individually, 96 join five existing records. For 133, the edition or basis for separate release remains unclear. Open files now total 6,900 of 13,490 (51.15%), with 6,590 withheld. We compared order, dimensions and grayscale thumbnails for 92 railway photographs from volume one. The scroll is documented by Cleveland’s CC0 record. Shuge lists the three PDFs as separate copies or sections.
+
+| Category | Records | Previous items | Added items | Records affected | Current items | Last addition |
+|---|---:|---:|---:|---:|---:|---|
+| Rare books | 1200 | 2594 | 3 | 3 | 2597 | 2026-12-28 |
+| Manuscripts | 50 | 345 | 0 | 0 | 345 | 2026-12-27 |
+| Paintings | 437 | 2338 | 1 | 1 | 2339 | 2026-12-28 |
+| Calligraphy | 143 | 230 | 0 | 0 | 230 | 2026-12-28 |
+| Rubbings | 50 | 754 | 0 | 0 | 754 | 2026-12-28 |
+| Maps | 14 | 296 | 0 | 0 | 296 | 2026-12-28 |
+| Photographs | 88 | 280 | 92 | 1 | 372 | 2026-12-28 |
+| Total | 1970 | 6804 | 96 | 5 | 6900 | 2026-12-28 |
+
+| Original Shuge page and author | Added items | Catalogue |
+|---|---:|---|
+| [京张路工撮影](https://old.shuge.org/ebook/jing-zhang-lu-gong-cuo-ying/) · 未曾 | 92 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/8f9e3fb5931a0afe) |
+| [御选唐宋诗醇](https://www.shuge.org/view/yu_xuan_tang_song_shi_chun/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/6a53892d38f06af4) |
+| [耕织图系列](https://old.shuge.org/ebook/geng-zhi-tu/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/f346c4167df5412d) |
+| [古今小说](https://www.shuge.org/view/gu_jin_xiao_shuo/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/c83049416c310386) |
+| [新刻江湖历览杜骗新书](https://www.shuge.org/view/du_pian_xin_shu/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/77368286faa49171) |
+
+[Library of Congress · 2021668851](https://www.loc.gov/item/2021668851/) · [Cleveland Museum of Art · 1977.5 · CC0](https://www.clevelandart.org/art/1977.5) · [国立公文書館 · 二次利用](https://www.digital.archives.go.jp/secondary-use)
+
+The 20 overlapping topics derive from titles and source keywords. Of 1,970 records, 1,182 identify at least one current holder and 788 are unresolved. There are 71 documented custody events for 36 records. Institutions may hold separate copies. Their order does not imply transfers. An empty array means no verified event. Creation and publication dates are distinct from acquisition dates.
 
 ### Fifth review of editions
 
@@ -115,11 +144,11 @@ In Beijing time, items.review_batch values initial, catalog and supplement corre
 | [西湖志纂](https://www.shuge.org/view/xi_hu_zhi_zuan/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/03720c21f0661c73) |
 | [龙门二十品](https://old.shuge.org/ebook/longmen-er-shi-pin/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/960405a63d3c0859) |
 
-[Files outside the public collection](https://culture.yoyopop.net/guji/shuge/?info=restricted) · Each file has one primary reason. Of these, 361 are withheld or restricted, 1,581 unclassified and 4,744 fall into the seven groups below.
+[Files outside the public collection](https://culture.yoyopop.net/guji/shuge/?info=restricted) · Each file has one primary reason. Of these, 361 are withheld or restricted, 1,581 unclassified and 4,648 fall into the seven groups below.
 
 | Reason | Files | Next check |
 | --- | ---: | --- |
-| Related record, file or edition pending | 809 | Prioritize edition, volume, image order, dimensions and size (164 PDFs and 645 images) |
+| Related record, file or edition pending | 713 | Prioritize edition, volume, image order, dimensions and size (161 PDFs and 552 images) |
 | Archives and video | 30 | Inspect 28 ZIP contents and check provenance and rights for 2 MP4s |
 | Same title as an unpublished entry | 1,375 | Verify edition, holding institution and publication status |
 | Berkeley rubbings | 1,415 | Check each accession number, publication evidence and terms |

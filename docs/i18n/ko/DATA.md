@@ -21,13 +21,13 @@ books.category, era, subjects 는 유형, 분류 시대, 주제입니다. 새 �
 
 work_label 과 work_period 는 저술, 창작 또는 피사체의 연대입니다. item_label 과 item_period 는 해당 판본의 제작, 탁본 채취 또는 촬영 시기입니다. dating_note 에 판단 근거를 기록합니다. 사진 출판은 production.event 에서 확인하고 촬영 연도와 구별합니다. 저자의 생몰년, 서문·발문, 소장 등록일, 온라인 공개일만으로 작품 연대를 정하지 않습니다.
 
-1,970세트 중 작품이나 피사체의 연대가 있는 것은 359세트, 원본 한 점 이상에 연대가 있는 것은 1,766세트, 둘 다 있는 것은 323세트, 둘 다 미확정인 것은 167세트입니다. 원본 6,114점에 연대가 있습니다. 추정 연도, 기간, 연호도 포함하므로 정확한 연도만 뜻하지 않습니다.
+1,970세트 중 작품이나 피사체의 연대가 있는 것은 359세트, 원본 한 점 이상에 연대가 있는 것은 1,766세트, 둘 다 있는 것은 323세트, 둘 다 미확정인 것은 167세트입니다. 원본 6,210점에 연대가 있습니다. 추정 연도, 기간, 연호도 포함하므로 정확한 연도만 뜻하지 않습니다.
 
 ## 대조 절차
 
 1. 새 목록 65쪽과 옛 목록 165쪽의 공개 항목을 모았습니다. 옛 new.shuge.org 링크는 www.shuge.org 에서 확인하고 《東都事略》와 《宣大山西三鎮圖說》의 리디렉션도 검증했습니다. 원래 링크는 listings 에 남기고 대표 URL이 같은 항목만 병합합니다.
 2. 상세 페이지 2,015개의 canonical과 제목을 대조했습니다. 짧은 서지 필드만 추출하고 HTML, 일부 주석, 여분의 공백을 제거하되 다른 제목은 남겼습니다. 목록과 상세 페이지의 수집 시점은 다를 수 있습니다.
-3. 서격 페이지는 2026-12-27에 수집했습니다. 기존 6,718건을 유지하고 추가된 86건을 읽기 전용으로 점검했으며 모든 페이지 내용을 검증하지는 않았습니다. 메타데이터와 출처만 제공하며 원본과 미공개 목록은 제외했습니다.
+3. 서격 페이지는 2026-12-27에 수집했습니다. 기존 6,804건을 유지하고 추가된 96건을 읽기 전용으로 점검했으며 모든 페이지 내용을 검증하지는 않았습니다. 메타데이터와 출처만 제공하며 원본과 미공개 목록은 제외했습니다.
 4. 원본 ID는 book_id 와 공개 첨부 ID를, 그룹 ID는 book_id 와 정렬한 공개 첨부 ID 목록을 결합해 짧은 해시로 만듭니다. 그룹 변경 시 ID도 바뀔 수 있습니다. 한 서지에 여러 판본이 있으며 그룹과 물리적 판본이 일대일로 대응하지 않을 수 있습니다.
 5. 승인된 대응 자료가 없는 45건에 열람 URL, 원본, 추정 연대를 만들지 않습니다. 해당 출처가 비공개라는 뜻은 아니며 다른 서지와 관련이 있을 수 있습니다.
 
@@ -51,12 +51,18 @@ bibliography 는 서지별 요약입니다. review 는 플래그가 있거나 �
 
 description은 서격의 공개 페이지를 바탕으로 YoyoPop이 오프라인에서 자동 작성한 중국어 검색용 설명입니다. 소개문 속 용어, 관련 서명, 형태 단서와 연결 정보를 담습니다. 용어가 등장해도 주제가 확정되지는 않으며 수량은 다른 판본을 가리킬 수 있습니다. source_keywords는 페이지 키워드와 분류, source_features는 수량·장정·재료 단서(1,134건)입니다. 전문과 이미지는 source_url에서 확인하세요.
 
-2,015건 전체에 설명, 검색어, 소개문 작성자 source_byline이 있습니다. 원저작물의 책임자 responsibility와 구분합니다. 최초 승인 단계는 initial, catalog, supplement, recheck, versions입니다. 4차의 제목, 판본, 순서, 화소, 용량, PDF 이미지 구조 대조 근거는 items.review_evidence에 있습니다. book_id와 books.id를 연결하여 source_title, source_byline, source_url을 확인하고 작성자 未曾와 YoyoPop 편집 버전을 밝혀 주세요. 추가로 group_id가 변경될 수 있어 파일 id로 대조합니다.
+2,015건 전체에 설명, 검색어, 소개문 작성자 source_byline이 있습니다. 원저작물의 책임자 responsibility와 구분합니다. 최초 승인 단계는 initial, catalog, supplement, recheck, versions, sources입니다. 4차의 제목, 판본, 순서, 화소, 용량, PDF 이미지 구조 대조 근거는 items.review_evidence에 있습니다. book_id와 books.id를 연결하여 source_title, source_byline, source_url을 확인하고 작성자 未曾와 YoyoPop 편집 버전을 밝혀 주세요. 추가로 group_id가 변경될 수 있어 파일 id로 대조합니다.
 
 ```sql
 SELECT review_batch, COUNT(*) AS files, COUNT(DISTINCT book_id) AS records
 FROM items GROUP BY review_batch
-ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 WHEN 'supplement' THEN 3 ELSE 4 END;
+ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 WHEN 'supplement' THEN 3 WHEN 'recheck' THEN 4 WHEN 'versions' THEN 5 ELSE 6 END;
 ```
 
 [2026-12-28 09:06:31 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A06%3A31) · 38 PDF · 47 JPEG · 1 TIFF · `items.review_batch = 'versions'` · `items.review_evidence`
+
+[2026-12-28 09:30:06 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A30%3A06) · 3 PDF · 93 JPEG · `items.review_batch = 'sources'` · `items.review_evidence`
+
+`books.topics` · `books.custodians` · `books.custody_history` (JSON · date, text) · `books.custody_note` · `books.source_url` · `books.reference_url`
+
+제목과 출처 키워드에 따른 20개 주제는 중복될 수 있습니다. 1,970건 중 1,182건에서 현재 소장처를 하나 이상 확인했고 788건은 미상입니다. 36건에 소장 이력 71건을 기록했습니다. 여러 소장처는 서로 다른 판본을 가리킬 수 있어 이관 순서를 뜻하지 않습니다. 빈 배열은 확인된 이력이 없음을 뜻합니다. 제작일과 공개일은 입수일과 구분합니다.

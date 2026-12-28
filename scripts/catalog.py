@@ -52,6 +52,23 @@ def insert(db, table, row):
     require(set(row) <= set(fields), "unexpected column in " + table)
     safe(row)
     if table == "books":
+        if row.get("reference_url"):
+            require(row["reference_url"] in {
+                "https://asia-archive.si.edu/object/F1939.37/",
+                "https://www.clevelandart.org/art/1977.5",
+                "https://www.digital.archives.go.jp/secondary-use",
+                "https://www.loc.gov/item/2021668851/",
+                "https://www.shuge.org/view/gu_jin_xiao_shuo/",
+                "https://www.shuge.org/view/yu_xuan_tang_song_shi_chun/",
+            }, "collection source")
+        if row["status"] == "matched":
+            events = json.loads(row.get("custody_history", "null"))
+            require(isinstance(events, list), "history")
+            for event in events:
+                require(isinstance(event, dict) and set(event) == {"date", "text"}
+                        and all(isinstance(x, str) and x.strip() for x in event.values()), "event")
+                safe(event)
+            require(row.get("topics") and row.get("custodians"), "collection fields")
         u = row["source_url"]
         require(
             re.fullmatch(
