@@ -143,3 +143,21 @@ git ls-remote https://gitee.com/YoyoPop/guji-catalog.git HEAD refs/heads/main
 | **한국어** | 자료별 근거를 공개 색인과 대조하며 미공개 자료는 통계만 남깁니다. |
 | **English** | Reconcile evidence for each item with the live index and report only aggregates for excluded files. |
 | **Français** | Comparer les justificatifs de chaque ajout avec l’index public et conserver les exclusions sous forme agrégée. |
+
+| 17 | DESIGN |
+| --- | --- |
+| **简体中文** | REQ-622　第七轮旧版与附件复核 |
+| **繁體中文** | REQ-622　第七輪舊版與附件復核 |
+| **日本語** | REQ-622　第7回　旧版と付録の照合 |
+| **한국어** | REQ-622　제7차 검토 · 구판과 부록 |
+| **English** | REQ-622　Round seven · Earlier editions and attachments |
+| **Français** | REQ-622　Septième examen · Éditions anciennes et annexes |
+
+| 18 | DESIGN |
+| --- | --- |
+| **简体中文** | 旧版《御题棉花图》的墨拓、蓝拓与石刻拓并图木刻印本各立一组，与绘本分列。《一个博物学家在华西》另收威尔逊相关文书 13 张。 |
+| **繁體中文** | 舊版《御題棉花圖》的墨拓、藍拓與石刻拓並圖木刻印本各立一組，與繪本分列。《一個博物學家在華西》另收威爾遜相關文書 13 張。 |
+| **日本語** | 旧版『御題棉花図』の墨拓、藍拓、石刻拓と木版画を併用した版をそれぞれ別の組とし、絵画版と区別しました。『一個博物学家在華西』にはウィルソン関連文書の画像13点を追加しました。 |
+| **한국어** | 구판 『어제면화도』의 묵탁본, 남탁본, 석각 탁본과 목판화를 결합한 판본을 각각 분류하고 회화본과 구분했습니다. 『한 박물학자의 중국 서부 여행』에 윌슨 관련 문서 이미지 13장을 추가했습니다. |
+| **English** | The earlier cotton illustrations record has three separate groups for black rubbings, blue rubbings and rubbings with woodblock prints. The painted edition remains separate. A Naturalist in Western China gains 13 images of Wilson’s papers. |
+| **Français** | Les trois versions des illustrations du coton sont distinctes de la version peinte. On distingue les estampages noirs, les estampages bleus et les estampages avec gravures sur bois. Treize images des documents de Wilson complètent A Naturalist in Western China. |

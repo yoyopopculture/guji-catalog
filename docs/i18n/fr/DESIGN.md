@@ -38,3 +38,7 @@ Conserver la signature et le lien vers le texte intégral de Shuge. Ajouter les 
 ## REQ-608　Ajouts et sources
 
 Comparer les justificatifs de chaque ajout avec l’index public et conserver les exclusions sous forme agrégée.
+
+## REQ-622　Septième examen · Éditions anciennes et annexes
+
+Les trois versions des illustrations du coton sont distinctes de la version peinte. On distingue les estampages noirs, les estampages bleus et les estampages avec gravures sur bois. Treize images des documents de Wilson complètent A Naturalist in Western China.

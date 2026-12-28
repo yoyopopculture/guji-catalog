@@ -109,6 +109,7 @@
 {"id":"03ba096bd696e4c9","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":8551329,"item_period":"待考","review_batch":"supplement"}
 {"id":"03c73ad316dcdc08","book_id":"8e2c09ec822a6ed9","group_id":"a8137d4455662d50","format":"jpeg","bytes":16372108,"item_period":"清代","review_batch":"supplement"}
 {"id":"03cce85f66aad80e","book_id":"06752bf2310dc53f","group_id":"1b88f6e858ac706f","format":"pdf","bytes":177698301,"item_period":"民國二十三年（1934）","review_batch":"catalog"}
+{"id":"03e19b52aa0cd3b9","book_id":"d8c2ec1bf47d02e4","group_id":"d0d02d4b71ba38c0","format":"jpeg","bytes":815817,"item_period":"待考","review_batch":"attachments","review_evidence":"威爾遜相關文書，書格另列的 13 張 JPEG 依序編號，合計 7.86 MiB。圖序 08/13。"}
 {"id":"03e50b55b2762d84","book_id":"6ab79554107903b0","group_id":"78a20a31ed751985","format":"jpeg","bytes":14849661,"item_period":"清代","review_batch":"recheck","review_evidence":"書格另附 23 幀高清圖。逐幀題名與次序相符，寬 8,031 至 8,248 像素，合計約 309 MiB。"}
 {"id":"03ee15bbf40619ce","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":1086878878,"item_period":"清康熙十二至三十一年","review_batch":"catalog"}
 {"id":"03f740fcf0764cd8","book_id":"49a7c8e7beb220ce","group_id":"6e73900314a72c00","format":"pdf","bytes":144408426,"item_period":"明代","review_batch":"initial"}
@@ -187,6 +188,7 @@
 {"id":"07398053460e3bb6","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":11732723,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"073d4dbb997e7ce8","book_id":"98df04d6372fdd62","group_id":"4ed7e0055a787809","format":"pdf","bytes":1471084948,"item_period":"明天啓元年（1621）","review_batch":"initial"}
 {"id":"073e16e7ef504e82","book_id":"a5510b5263a7e9e1","group_id":"f544b77d79c72888","format":"jpeg","bytes":2805050,"item_period":"清乾隆二十二年","review_batch":"versions","review_evidence":"原页另列 TIFF 分裁的 37 幅 JPEG，按 01 至 37 核对幅序、尺寸和合计容量。"}
+{"id":"074609f4cd1af4a8","book_id":"82c8872ac28c62d1","group_id":"7a2340583767422f","format":"pdf","bytes":53520943,"item_period":"待考","review_batch":"attachments","review_evidence":"石刻拓並圖木刻印本，德國柏林國立圖書館藏，33 頁。書格舊版明列三種，合計 131.51 MiB。"}
 {"id":"074aac9375dd6d1c","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":9655934,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"074c0cdaabf9d6ba","book_id":"f1c011a63a01fe71","group_id":"41871d142455beae","format":"pdf","bytes":847623172,"item_period":"清道光六年（1826）","review_batch":"initial"}
 {"id":"07627581d8439d67","book_id":"1043aa00f3eaa875","group_id":"7b74e6f8ba4b1d46","format":"pdf","bytes":614703116,"item_period":"明天啓時期","review_batch":"catalog"}
@@ -803,6 +805,7 @@
 {"id":"1f543082b3ff3bed","book_id":"6ac00eb0e0228db0","group_id":"a0c5acad93098d69","format":"pdf","bytes":9137319,"item_period":"清代","review_batch":"catalog"}
 {"id":"1f73d159a9a3593d","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":14830324,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"1f7b951b102d76ac","book_id":"818703466ea39094","group_id":"68c218d939f22b3d","format":"pdf","bytes":1654108959,"item_period":"清乾隆四年（1739）","review_batch":"initial"}
+{"id":"1f96ebb885358541","book_id":"d8c2ec1bf47d02e4","group_id":"d0d02d4b71ba38c0","format":"jpeg","bytes":811398,"item_period":"待考","review_batch":"attachments","review_evidence":"威爾遜相關文書，書格另列的 13 張 JPEG 依序編號，合計 7.86 MiB。圖序 03/13。"}
 {"id":"1f999cb471e8cb4e","book_id":"08dab387dd090afc","group_id":"20a4e543c7d19dc9","format":"pdf","bytes":896292103,"item_period":"南宋","review_batch":"initial"}
 {"id":"1f9a1618bb37f1b0","book_id":"7860dbfe9c289814","group_id":"17ec4830c06e1260","format":"pdf","bytes":103866467,"item_period":"1922至1928年","review_batch":"catalog"}
 {"id":"1fa4f3c2f9577ad0","book_id":"84cdee0930c665b2","group_id":"15ba37adc0b16742","format":"pdf","bytes":5074453,"item_period":"清代","review_batch":"catalog"}
@@ -1563,6 +1566,7 @@
 {"id":"3e3982fc36da805a","book_id":"c0604d17548e790b","group_id":"d6e25aa7191b123c","format":"pdf","bytes":88890587,"item_period":"民國","review_batch":"catalog"}
 {"id":"3e5aca7e265d797e","book_id":"0d487e4aeb50e8e6","group_id":"f1bf591860b06540","format":"pdf","bytes":19114639,"item_period":"江戶時代 · 中期","review_batch":"catalog"}
 {"id":"3e5df3ea8bf31f81","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":618282594,"item_period":"清康熙十二至三十一年","review_batch":"catalog"}
+{"id":"3e5f913facd6c1c9","book_id":"d8c2ec1bf47d02e4","group_id":"d0d02d4b71ba38c0","format":"jpeg","bytes":341848,"item_period":"待考","review_batch":"attachments","review_evidence":"威爾遜相關文書，書格另列的 13 張 JPEG 依序編號，合計 7.86 MiB。圖序 07/13。"}
 {"id":"3e668a7e637fbce0","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":1809065,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"3e72eecd0fffab70","book_id":"d4d3953caf688879","group_id":"d613213c846fb2f9","format":"jpeg","bytes":16162539,"item_period":"12世紀","review_batch":"supplement"}
 {"id":"3e7a728388e331b9","book_id":"d6a3cbf53098e162","group_id":"98295d8708b47343","format":"tiff","bytes":833526304,"item_period":"明代","review_batch":"catalog"}
@@ -2221,6 +2225,7 @@
 {"id":"5529383d3e25f3d4","book_id":"dc69eaa7e2935e61","group_id":"d63a482e384c93be","format":"pdf","bytes":309018199,"item_period":"明代","review_batch":"catalog"}
 {"id":"552ce162b597e873","book_id":"989fd0ab991995a4","group_id":"2a59a6ec6ef8cf07","format":"pdf","bytes":452506266,"item_period":"明代","review_batch":"catalog"}
 {"id":"55306e69bc00e77c","book_id":"f9a6823a008d892b","group_id":"3497ee8196c8191b","format":"pdf","bytes":831626879,"item_period":"明代","review_batch":"initial"}
+{"id":"553097eb3249f11d","book_id":"d8c2ec1bf47d02e4","group_id":"d0d02d4b71ba38c0","format":"jpeg","bytes":621123,"item_period":"待考","review_batch":"attachments","review_evidence":"威爾遜相關文書，書格另列的 13 張 JPEG 依序編號，合計 7.86 MiB。圖序 11/13。"}
 {"id":"5533a82cd9242c18","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":11331812,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"553b795ccf23079a","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":11620446,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"553daeee4001b9aa","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":9485163,"item_period":"約1949至1988年","review_batch":"supplement"}
@@ -2538,6 +2543,7 @@
 {"id":"5fbc5a533ddd943a","book_id":"d8b5d4e5530b0341","group_id":"53f5a1e10a8cd441","format":"pdf","bytes":1265102565,"item_period":"清乾隆六年","review_batch":"catalog"}
 {"id":"5fbeb5a452d58737","book_id":"950e4a2b777b4b49","group_id":"aa1736cf011f2468","format":"pdf","bytes":34147156,"item_period":"江戶時代 · 1820年","review_batch":"catalog"}
 {"id":"5fc2a435de76db7a","book_id":"a0c43dd29137b003","group_id":"7ff58ef3a1650658","format":"pdf","bytes":54514980,"item_period":"明代","review_batch":"catalog"}
+{"id":"5fc94c763cc4af5b","book_id":"d8c2ec1bf47d02e4","group_id":"d0d02d4b71ba38c0","format":"jpeg","bytes":837812,"item_period":"待考","review_batch":"attachments","review_evidence":"威爾遜相關文書，書格另列的 13 張 JPEG 依序編號，合計 7.86 MiB。圖序 04/13。"}
 {"id":"5fcebac7bd2cc070","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":16079786,"item_period":"待考","review_batch":"supplement"}
 {"id":"5fd85f6e6a7e236d","book_id":"05b0dbe038df0a60","group_id":"a3958b294641d6fd","format":"pdf","bytes":18991272,"item_period":"待考","review_batch":"catalog"}
 {"id":"5fd8b2238e92d926","book_id":"88688add47f40d2f","group_id":"8d6289ff5b2d16d0","format":"pdf","bytes":336791316,"item_period":"待考","review_batch":"catalog"}
@@ -2949,6 +2955,7 @@
 {"id":"6ed20e94bd7fbe42","book_id":"89290d0ce59a62d1","group_id":"eff9d79382542cbc","format":"jpeg","bytes":38560125,"item_period":"約1375年","review_batch":"supplement"}
 {"id":"6edfcf140ad7609a","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":12175944,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"6ee02617d8175ae9","book_id":"c1681b2997c82456","group_id":"ba8aa1c46895b8e3","format":"pdf","bytes":488173714,"item_period":"江戶時代","review_batch":"initial"}
+{"id":"6ee24279af928131","book_id":"d8c2ec1bf47d02e4","group_id":"d0d02d4b71ba38c0","format":"jpeg","bytes":622642,"item_period":"待考","review_batch":"attachments","review_evidence":"威爾遜相關文書，書格另列的 13 張 JPEG 依序編號，合計 7.86 MiB。圖序 12/13。"}
 {"id":"6ee4e28e0d5f8c27","book_id":"a8b4f6d5b8d9b0bb","group_id":"24eec866ddfb0d3a","format":"pdf","bytes":59732264,"item_period":"清嘉慶時期","review_batch":"catalog"}
 {"id":"6eedd35d28fc4679","book_id":"a0c43dd29137b003","group_id":"7ff58ef3a1650658","format":"pdf","bytes":64348311,"item_period":"明代","review_batch":"catalog"}
 {"id":"6ef93ca4359c8b45","book_id":"a0c43dd29137b003","group_id":"7ff58ef3a1650658","format":"pdf","bytes":380016727,"item_period":"明代","review_batch":"catalog"}
@@ -3127,6 +3134,7 @@
 {"id":"7500a1eab436956c","book_id":"40a859d63e1e827e","group_id":"21345c2111bf3c60","format":"jpeg","bytes":52932058,"item_period":"待考","review_batch":"supplement"}
 {"id":"7501f535097b762e","book_id":"1c8aa15ed2a33663","group_id":"3dfddc7810e9733a","format":"pdf","bytes":66994228,"item_period":"清末民國","review_batch":"catalog"}
 {"id":"750f370c9099c917","book_id":"d0454720aab81f04","group_id":"afca30dc9b83682e","format":"pdf","bytes":50665011,"item_period":"待考","review_batch":"catalog"}
+{"id":"7524e66f592ac73a","book_id":"d8c2ec1bf47d02e4","group_id":"d0d02d4b71ba38c0","format":"jpeg","bytes":951449,"item_period":"待考","review_batch":"attachments","review_evidence":"威爾遜相關文書，書格另列的 13 張 JPEG 依序編號，合計 7.86 MiB。圖序 02/13。"}
 {"id":"7534665f2634f0f4","book_id":"b6e04a543fc2479a","group_id":"2a969d9cc8fdb16e","format":"pdf","bytes":1065398829,"item_period":"明宣德七年","review_batch":"catalog"}
 {"id":"7542ca5bb05be62e","book_id":"0d553a3b7c0c22a9","group_id":"4f147395f333b250","format":"pdf","bytes":779171150,"item_period":"清代","review_batch":"catalog"}
 {"id":"754cb34022806651","book_id":"b4acd138b69589cf","group_id":"c12d75edcfa446cb","format":"pdf","bytes":96300941,"item_period":"南宋紹定二年（1229）","review_batch":"initial"}
@@ -3154,6 +3162,7 @@
 {"id":"7632a8e29f914068","book_id":"d4d3953caf688879","group_id":"d613213c846fb2f9","format":"pdf","bytes":191587686,"item_period":"12世紀","review_batch":"catalog"}
 {"id":"7634e6aac44533ca","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":34531138,"item_period":"民國","review_batch":"supplement"}
 {"id":"7640515cbbe40dc9","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":855231321,"item_period":"清康熙十二至三十一年","review_batch":"catalog"}
+{"id":"764e18ce8d06e3d1","book_id":"d8c2ec1bf47d02e4","group_id":"d0d02d4b71ba38c0","format":"jpeg","bytes":638969,"item_period":"待考","review_batch":"attachments","review_evidence":"威爾遜相關文書，書格另列的 13 張 JPEG 依序編號，合計 7.86 MiB。圖序 10/13。"}
 {"id":"766b0d6f08382cbd","book_id":"47e8a30cf0ce9c45","group_id":"53ec402272e92d7f","format":"pdf","bytes":827661102,"item_period":"明萬曆時期","review_batch":"initial"}
 {"id":"76707ffab016ba5b","book_id":"629bb5002acd49ce","group_id":"a619d88fc271cced","format":"pdf","bytes":101540065,"item_period":"明代","review_batch":"catalog"}
 {"id":"767a54b26569e3f1","book_id":"99e8b2bbb7162ca2","group_id":"1b1166e90d0f24d7","format":"pdf","bytes":181115503,"item_period":"明代","review_batch":"catalog"}
@@ -3268,6 +3277,7 @@
 {"id":"7b115fb85d585718","book_id":"0f22f9a104c107a5","group_id":"d0b4150c3df9b6e9","format":"pdf","bytes":90409976,"item_period":"明萬曆時期","review_batch":"initial"}
 {"id":"7b11d27075da3297","book_id":"f02316bfe860010b","group_id":"bc2b92c700f638fd","format":"pdf","bytes":985135038,"item_period":"清康熙四十九年","review_batch":"catalog"}
 {"id":"7b146955e11aaaa6","book_id":"d928686e5358e796","group_id":"4c7eb171e015ad03","format":"jpeg","bytes":73488506,"item_period":"宋代","review_batch":"supplement"}
+{"id":"7b19d87e4f788420","book_id":"d8c2ec1bf47d02e4","group_id":"d0d02d4b71ba38c0","format":"jpeg","bytes":339284,"item_period":"待考","review_batch":"attachments","review_evidence":"威爾遜相關文書，書格另列的 13 張 JPEG 依序編號，合計 7.86 MiB。圖序 05/13。"}
 {"id":"7b4289ec7d964aab","book_id":"e9665455b2abe97f","group_id":"39ae1c5bccf1d691","format":"pdf","bytes":679311257,"item_period":"明代","review_batch":"catalog"}
 {"id":"7b4cc73b9987b1f9","book_id":"1f1b7062bd3c2668","group_id":"0ecebbca8522f813","format":"jpeg","bytes":2434337,"item_period":"宋代","review_batch":"supplement"}
 {"id":"7b5d574992e56b31","book_id":"d2ae633cc8af73bf","group_id":"cacf601fb9468e2a","format":"jpeg","bytes":2738703,"item_period":"清代","review_batch":"supplement"}
@@ -4012,6 +4022,7 @@
 {"id":"9754195c22422e4f","book_id":"096c8941a790aa18","group_id":"ac80246338e832f7","format":"pdf","bytes":83975940,"item_period":"約1943至1946年","review_batch":"catalog"}
 {"id":"975f238a91328f3d","book_id":"606b8961e7dd7656","group_id":"9254d49715bc70ad","format":"pdf","bytes":811270994,"item_period":"明崇禎十四年","review_batch":"catalog"}
 {"id":"9769ac964224e054","book_id":"9f438456fe1e06de","group_id":"506577c56f02b3c8","format":"tiff","bytes":1111779054,"item_period":"清康熙十年（1671）","review_batch":"catalog"}
+{"id":"9770792dfd8640c2","book_id":"d8c2ec1bf47d02e4","group_id":"d0d02d4b71ba38c0","format":"jpeg","bytes":337831,"item_period":"待考","review_batch":"attachments","review_evidence":"威爾遜相關文書，書格另列的 13 張 JPEG 依序編號，合計 7.86 MiB。圖序 06/13。"}
 {"id":"9773b081f604bbef","book_id":"3d9a010a3554016d","group_id":"a51220cdff9ee9f2","format":"pdf","bytes":744043121,"item_period":"明代","review_batch":"initial"}
 {"id":"97766bb0fa5baf1a","book_id":"c9b7c831fd25d06f","group_id":"b25e9a22ab59d3b1","format":"pdf","bytes":12364441,"item_period":"江戶時代 · 1862年","review_batch":"catalog"}
 {"id":"9797186d6c2fca03","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":5668469,"item_period":"待考","review_batch":"supplement"}
@@ -4295,6 +4306,7 @@
 {"id":"a0f395462e19dc06","book_id":"77281d2db25833f5","group_id":"6ef5b4360c4c5451","format":"pdf","bytes":50148279,"item_period":"待考","review_batch":"catalog"}
 {"id":"a0f4a844c98418eb","book_id":"d3d248094df5a4ea","group_id":"936dc5132cadbd17","format":"pdf","bytes":1100453431,"item_period":"明萬曆時期","review_batch":"catalog"}
 {"id":"a0fbf673e0b93b46","book_id":"9a54ada1b1eec084","group_id":"c2aa17eaf5ef817d","format":"pdf","bytes":945639403,"item_period":"明萬曆時期","review_batch":"catalog"}
+{"id":"a1011cd5c1e4f239","book_id":"d8c2ec1bf47d02e4","group_id":"d0d02d4b71ba38c0","format":"jpeg","bytes":511869,"item_period":"待考","review_batch":"attachments","review_evidence":"威爾遜相關文書，書格另列的 13 張 JPEG 依序編號，合計 7.86 MiB。圖序 13/13。"}
 {"id":"a105877d227ad231","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1818512,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"a1105af5170335b7","book_id":"fbd25c491335ef5c","group_id":"f059613dcae4036c","format":"png","bytes":1817958665,"item_period":"南宋","review_batch":"initial"}
 {"id":"a11538bd5efb857d","book_id":"80007390ef374db5","group_id":"d7027385612ac53e","format":"pdf","bytes":56622161,"item_period":"待考","review_batch":"catalog"}
@@ -5978,6 +5990,7 @@
 {"id":"dd7cc438f9f85b45","book_id":"d9589dd5f0793601","group_id":"4099b79372bcb219","format":"jpeg","bytes":88429272,"item_period":"南宋","review_batch":"catalog"}
 {"id":"dd88b87c74f3b9cd","book_id":"7a13ad49b91711f9","group_id":"b666b8c9699601db","format":"pdf","bytes":61097955,"item_period":"清代","review_batch":"initial"}
 {"id":"dd9117f0b05f6a27","book_id":"4e96f0641672e6a0","group_id":"0dff8cdcc0bd4f17","format":"pdf","bytes":1110984552,"item_period":"明天啓四年","review_batch":"catalog"}
+{"id":"dd9191a4a42dda9e","book_id":"82c8872ac28c62d1","group_id":"6804463a2e9bc24d","format":"pdf","bytes":71860328,"item_period":"待考","review_batch":"attachments","review_evidence":"墨拓本，美國國會圖書館藏，22 頁。書格舊版明列三種，合計 131.51 MiB。"}
 {"id":"dda79ddf4f930024","book_id":"fa47597619a00104","group_id":"2421e4dc60b18f17","format":"pdf","bytes":406372268,"item_period":"1906年（最早）","review_batch":"catalog"}
 {"id":"ddb5ff7f63460f1b","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":24905022,"item_period":"民國","review_batch":"supplement"}
 {"id":"ddb980f2a69e03e4","book_id":"77e687dbfb5b20f0","group_id":"d550fd9dd38f685d","format":"jpeg","bytes":3571915,"item_period":"待考","review_batch":"catalog"}
@@ -6024,6 +6037,7 @@
 {"id":"df37f9cf270f6500","book_id":"9efc595f15514ce3","group_id":"2715ad38ebe37821","format":"jpeg","bytes":4778826,"item_period":"清光緒三十一年","review_batch":"supplement"}
 {"id":"df3cf386f868fad9","book_id":"017b1ca6109e1b73","group_id":"e4d734d8fd9df62c","format":"pdf","bytes":124347270,"item_period":"宋代","review_batch":"initial"}
 {"id":"df544f206ea1c5a5","book_id":"02b33b08bdc494c7","group_id":"7a24c1b7849eed5b","format":"pdf","bytes":44220452,"item_period":"明萬曆43年","review_batch":"catalog"}
+{"id":"df59068fcd79689a","book_id":"d8c2ec1bf47d02e4","group_id":"d0d02d4b71ba38c0","format":"jpeg","bytes":629291,"item_period":"待考","review_batch":"attachments","review_evidence":"威爾遜相關文書，書格另列的 13 張 JPEG 依序編號，合計 7.86 MiB。圖序 09/13。"}
 {"id":"df5bc19f30d38717","book_id":"06f5cd31b4b8133c","group_id":"6f15c8855c18fcb0","format":"jpeg","bytes":1692004,"item_period":"待考","review_batch":"catalog"}
 {"id":"df6e8253e4410382","book_id":"86f743bcf7756855","group_id":"e02faf85b02947e5","format":"pdf","bytes":1061225552,"item_period":"清乾隆十一年（1746）","review_batch":"catalog"}
 {"id":"df7fe7da1faa62e6","book_id":"4c0bc2ba0f607e25","group_id":"4763aa3b12dbb9be","format":"pdf","bytes":385547567,"item_period":"清代","review_batch":"catalog"}
@@ -6283,6 +6297,7 @@
 {"id":"e9090bdbbba8d2a7","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":96635698,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"e9154f83b17c105f","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":7986271,"item_period":"待考","review_batch":"supplement"}
 {"id":"e926707f5c7bf3ce","book_id":"ecaa6ebdd732ada4","group_id":"51317366e3b898a1","format":"pdf","bytes":825207600,"item_period":"明代","review_batch":"catalog"}
+{"id":"e93d3c774be21c1e","book_id":"82c8872ac28c62d1","group_id":"aaed6f6129032ddd","format":"pdf","bytes":12516801,"item_period":"待考","review_batch":"attachments","review_evidence":"藍拓本，東京國立博物館藏，24 頁。書格舊版明列三種，合計 131.51 MiB。"}
 {"id":"e94268f67430c5a9","book_id":"99aa4c49e5649520","group_id":"4a77a2237d1c53cc","format":"pdf","bytes":1120141789,"item_period":"清代","review_batch":"catalog"}
 {"id":"e9445d094247eafd","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":7119202,"item_period":"待考","review_batch":"supplement"}
 {"id":"e94753ba3b88aeae","book_id":"289224940bf234fc","group_id":"f402bcf3cecf329a","format":"pdf","bytes":22013236,"item_period":"清代","review_batch":"initial"}
@@ -6492,6 +6507,7 @@
 {"id":"f09706e22a7c797a","book_id":"f3e0036fb2f58b90","group_id":"77031657450d8183","format":"jpeg","bytes":26370837,"item_period":"平安時代 · 12世紀","review_batch":"catalog"}
 {"id":"f0a0b0b69b5a632f","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10387482,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"f0ac1b887aa71634","book_id":"e9a0455c5e7860e9","group_id":"f00411531243ca14","format":"pdf","bytes":1142620532,"item_period":"明嘉靖三年（1524）","review_batch":"initial"}
+{"id":"f0ad168bd3265fc5","book_id":"d8c2ec1bf47d02e4","group_id":"d0d02d4b71ba38c0","format":"jpeg","bytes":786483,"item_period":"待考","review_batch":"attachments","review_evidence":"威爾遜相關文書，書格另列的 13 張 JPEG 依序編號，合計 7.86 MiB。圖序 01/13。"}
 {"id":"f0b28815549f164a","book_id":"cf9134d5cc09916c","group_id":"e5ee17abe8d4b891","format":"pdf","bytes":525870966,"item_period":"待考","review_batch":"versions","review_evidence":"书格另附 William Roxburgh 英文图文完整版，三卷共 425 页，约 501 MiB。"}
 {"id":"f0b611d50bfe0598","book_id":"52c14f935ed8a387","group_id":"defd6bc5d771c783","format":"pdf","bytes":658947954,"item_period":"明代","review_batch":"catalog"}
 {"id":"f0b80c88ec847cb7","book_id":"99a3d96329f84023","group_id":"24ea45973295f7fa","format":"pdf","bytes":49735803,"item_period":"清代","review_batch":"catalog"}

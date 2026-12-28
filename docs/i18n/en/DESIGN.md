@@ -38,3 +38,7 @@ Credit the writer and link to the full Shuge entry. Add searchable Chinese notes
 ## REQ-608　New items and sources
 
 Reconcile evidence for each item with the live index and report only aggregates for excluded files.
+
+## REQ-622　Round seven · Earlier editions and attachments
+
+The earlier cotton illustrations record has three separate groups for black rubbings, blue rubbings and rubbings with woodblock prints. The painted edition remains separate. A Naturalist in Western China gains 13 images of Wilson’s papers.
