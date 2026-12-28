@@ -83,7 +83,7 @@ class TestCatalogue(unittest.TestCase):
         ).fetchone(), (96, 5, 96))
         self.assertEqual(self.db.execute(
             "SELECT count(topics), sum(custodians<>'待考'), sum(custody_history<>'[]') FROM books"
-        ).fetchone(), (1971, 1271, 36))
+        ).fetchone(), (1971, 1308, 36))
         self.assertEqual(self.db.execute(
             "SELECT book_id,format,count(*),count(DISTINCT group_id),count(review_evidence) "
             "FROM items WHERE review_batch='attachments' GROUP BY book_id,format ORDER BY book_id"

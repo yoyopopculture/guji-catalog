@@ -96,12 +96,12 @@
 
 | 11 | README |
 | --- | --- |
-| **简体中文** | 著录分组 · 2,184 · 依照原件的版本与制作信息分组，含 2,189 笔制作地或出版记载 |
-| **繁體中文** | 著錄分組 · 2,184 · 依照原件的版本與製作資訊分組，含 2,189 筆製作地或出版記載 |
-| **日本語** | 記述グループ · 2,184 · 版と制作情報で分類。制作地または出版に関する記述は2,189件 |
-| **한국어** | 기술 그룹 · 2,184 · 판본과 제작 정보에 따라 묶음. 제작지 또는 출판 기록 2,189건 포함 |
-| **English** | Description groups · 2,184 · Grouped by edition and production details, with 2,189 statements of origin or publication |
-| **Français** | Groupes de description · 2,184 · Par édition et caractéristiques de production, avec 2 189 mentions de provenance ou de publication |
+| **简体中文** | 著录分组 · 2,207 · 依照原件的版本与制作信息分组，含 2,212 笔制作地或出版记载 |
+| **繁體中文** | 著錄分組 · 2,207 · 依照原件的版本與製作資訊分組，含 2,212 筆製作地或出版記載 |
+| **日本語** | 記述グループ · 2,207 · 版と制作情報で分類。制作地または出版に関する記述は2,212件 |
+| **한국어** | 기술 그룹 · 2,207 · 판본과 제작 정보에 따라 묶음. 제작지 또는 출판 기록 2,212건 포함 |
+| **English** | Description groups · 2,207 · Grouped by edition and production details, with 2,212 statements of origin or publication |
+| **Français** | Groupes de description · 2,207 · Par édition et caractéristiques de production, avec 2 212 mentions de provenance ou de publication |
 
 | 12 | README |
 | --- | --- |
@@ -433,12 +433,12 @@ SELECT category, catalogued, readable, files, remaining FROM site_stats;
 
 | 49 | README |
 | --- | --- |
-| **简体中文** | 内容主题取自题名和来源关键词，20 个主题可交叉统计。1,971 套中 1,271 套至少有一家可辨的现藏机构，700 套待考。36 套有 71 条递藏事件。并列机构可能各藏不同版本，不代表先后转藏。空数组表示暂无可靠事件。成书和开放日期不算入藏时间。 |
-| **繁體中文** | 內容主題依題名和來源關鍵詞整理，20 個主題可交叉統計。1,971 套中 1,271 套至少有一家可辨的現藏機構，700 套待考。36 套有 71 條遞藏事件。並列機構可能各藏不同版本，不代表先後轉藏。空陣列表示暫無可靠事件。成書和開放日期不算入藏時間。 |
-| **日本語** | 題名と出典の索引語に基づく 20 主題は重複可能です。1,971 件中 1,271 件で少なくとも一つの現所蔵機関を特定し、700 件は未詳です。36 件に 71 件の来歴を記録しました。複数の機関は別の伝本を含み、移管順を示しません。空の配列は来歴未確認を示します。成立・公開日は収蔵日と区別します。 |
-| **한국어** | 제목과 출처 키워드에 따른 20개 주제는 중복될 수 있습니다. 1,971건 중 1,271건에서 현재 소장처를 하나 이상 확인했고 700건은 미상입니다. 36건에 소장 이력 71건을 기록했습니다. 여러 소장처는 서로 다른 판본을 가리킬 수 있어 이관 순서를 뜻하지 않습니다. 빈 배열은 확인된 이력이 없음을 뜻합니다. 제작일과 공개일은 입수일과 구분합니다. |
-| **English** | The 20 overlapping topics derive from titles and source keywords. Of 1,971 records, 1,271 identify at least one current holder and 700 are unresolved. There are 71 documented custody events for 36 records. Institutions may hold separate copies. Their order does not imply transfers. An empty array means no verified event. Creation and publication dates are distinct from acquisition dates. |
-| **Français** | Les 20 thèmes issus des titres et des mots-clés peuvent se recouper. Sur 1 971 notices, 1 271 identifient au moins une institution de conservation actuelle et 700 restent à préciser. Nous avons relevé 71 événements de provenance pour 36 notices. Les institutions peuvent détenir des exemplaires distincts. Leur ordre ne suppose aucun transfert. Un tableau vide indique une provenance sans événement vérifié. Les dates de création et de diffusion sont distinctes des dates d’acquisition. |
+| **简体中文** | 内容主题取自题名和来源关键词，20 个主题可交叉统计。1,971 套中 1,308 套至少有一家可辨的现藏机构，663 套待考。36 套有 71 条递藏事件。并列机构可能各藏不同版本，不代表先后转藏。空数组表示暂无可靠事件。成书和开放日期不算入藏时间。 |
+| **繁體中文** | 內容主題依題名和來源關鍵詞整理，20 個主題可交叉統計。1,971 套中 1,308 套至少有一家可辨的現藏機構，663 套待考。36 套有 71 條遞藏事件。並列機構可能各藏不同版本，不代表先後轉藏。空陣列表示暫無可靠事件。成書和開放日期不算入藏時間。 |
+| **日本語** | 題名と出典の索引語に基づく 20 主題は重複可能です。1,971 件中 1,308 件で少なくとも一つの現所蔵機関を特定し、663 件は未詳です。36 件に 71 件の来歴を記録しました。複数の機関は別の伝本を含み、移管順を示しません。空の配列は来歴未確認を示します。成立・公開日は収蔵日と区別します。 |
+| **한국어** | 제목과 출처 키워드에 따른 20개 주제는 중복될 수 있습니다. 1,971건 중 1,308건에서 현재 소장처를 하나 이상 확인했고 663건은 미상입니다. 36건에 소장 이력 71건을 기록했습니다. 여러 소장처는 서로 다른 판본을 가리킬 수 있어 이관 순서를 뜻하지 않습니다. 빈 배열은 확인된 이력이 없음을 뜻합니다. 제작일과 공개일은 입수일과 구분합니다. |
+| **English** | The 20 overlapping topics derive from titles and source keywords. Of 1,971 records, 1,308 identify at least one current holder and 663 are unresolved. There are 71 documented custody events for 36 records. Institutions may hold separate copies. Their order does not imply transfers. An empty array means no verified event. Creation and publication dates are distinct from acquisition dates. |
+| **Français** | Les 20 thèmes issus des titres et des mots-clés peuvent se recouper. Sur 1 971 notices, 1 308 identifient au moins une institution de conservation actuelle et 663 restent à préciser. Nous avons relevé 71 événements de provenance pour 36 notices. Les institutions peuvent détenir des exemplaires distincts. Leur ordre ne suppose aucun transfert. Un tableau vide indique une provenance sans événement vérifié. Les dates de création et de diffusion sont distinctes des dates d’acquisition. |
 
 | 50 | README |
 | --- | --- |

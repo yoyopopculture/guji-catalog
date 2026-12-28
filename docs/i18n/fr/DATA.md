@@ -27,7 +27,7 @@ books.category, era et subjects indiquent le type, la période de classement et 
 
 work_label et work_period décrivent la période de composition, de création ou du sujet photographié. item_label et item_period datent la production de l’édition, l’estampage ou la prise de vue. dating_note précise les indices. Voir production.event pour la publication des photos, distincte de la prise de vue. Les dates de vie de l’auteur, d’une préface, d’une postface, d’une entrée en collection ou d’une mise en ligne ne suffisent pas à dater l’œuvre.
 
-Sur 1 971 ensembles, 379 ont une période pour l’œuvre ou le sujet, 1 779 au moins un fichier daté, 343 les deux et 156 aucun des deux. Une période est disponible pour 6 216 fichiers. Elle peut être une date approximative, un intervalle ou une ère de règne.
+Sur 1 971 ensembles, 404 ont une période pour l’œuvre ou le sujet, 1 823 au moins un fichier daté, 368 les deux et 112 aucun des deux. Une période est disponible pour 6 281 fichiers. Elle peut être une date approximative, un intervalle ou une ère de règne.
 
 ## Méthode de rapprochement
 
@@ -45,9 +45,9 @@ Sur 1 971 ensembles, 379 ont une période pour l’œuvre ou le sujet, 1 779
 | spacing | Titres identiques après normalisation des espaces | 1 |
 | redirect | Redirection vérifiée | 2 |
 | same_title | Même titre mais URL canoniques distinctes | 77 |
-| work_unknown | Période de l’œuvre ou du sujet incertaine | 1,592 |
-| item_unknown | Au moins un fichier sans date établie | 226 |
-| multiple_groups | Plusieurs groupes d’éditions pour la même notice | 142 |
+| work_unknown | Période de l’œuvre ou du sujet incertaine | 1,567 |
+| item_unknown | Au moins un fichier sans date établie | 185 |
+| multiple_groups | Plusieurs groupes d’éditions pour la même notice | 149 |
 
 bibliography récapitule les notices. review regroupe les notices signalées ou sans autre donnée que la source. item_origins relie fichiers et mentions de production. Plusieurs mentions par groupe répètent le même fichier. Calculer les tailles et quantités directement dans items.
 
@@ -75,4 +75,4 @@ ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 WHEN 'sup
 
 `books.topics` · `books.custodians` · `books.custody_history` (JSON · date, text) · `books.custody_note` · `books.source_url` · `books.reference_url`
 
-Les 20 thèmes issus des titres et des mots-clés peuvent se recouper. Sur 1 971 notices, 1 271 identifient au moins une institution de conservation actuelle et 700 restent à préciser. Nous avons relevé 71 événements de provenance pour 36 notices. Les institutions peuvent détenir des exemplaires distincts. Leur ordre ne suppose aucun transfert. Un tableau vide indique une provenance sans événement vérifié. Les dates de création et de diffusion sont distinctes des dates d’acquisition.
+Les 20 thèmes issus des titres et des mots-clés peuvent se recouper. Sur 1 971 notices, 1 308 identifient au moins une institution de conservation actuelle et 663 restent à préciser. Nous avons relevé 71 événements de provenance pour 36 notices. Les institutions peuvent détenir des exemplaires distincts. Leur ordre ne suppose aucun transfert. Un tableau vide indique une provenance sans événement vérifié. Les dates de création et de diffusion sont distinctes des dates d’acquisition.

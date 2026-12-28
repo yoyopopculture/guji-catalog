@@ -123,12 +123,12 @@
 
 | 14 | DATA |
 | --- | --- |
-| **简体中文** | 1,971 套中，379 套可列作品或对象分期，1,779 套至少一件可列本件年代，两者兼有 343 套，两栏均待考 156 套。共有 6,216 件原件可列本件分期。「可列分期」涵盖约年、时段及年号，不代表精确年份。 |
-| **繁體中文** | 1,971 套中，379 套可列作品或對象分期，1,779 套至少一件可列本件年代，兩者兼有 343 套，兩欄均待考 156 套。共有 6,216 件原件可列本件分期。「可列分期」涵蓋約年、時段及年號，不代表精確年份。 |
-| **日本語** | 1,971組中、作品・被写体の年代があるもの379組、最低1点の資料年代があるもの1,779組、両方あるもの343組、両方未確定のもの156組です。資料6,216点に年代があります。概年、期間、年号も含み、年を確定したとは限りません。 |
-| **한국어** | 1,971세트 중 작품이나 피사체의 연대가 있는 것은 379세트, 원본 한 점 이상에 연대가 있는 것은 1,779세트, 둘 다 있는 것은 343세트, 둘 다 미확정인 것은 156세트입니다. 원본 6,216점에 연대가 있습니다. 추정 연도, 기간, 연호도 포함하므로 정확한 연도만 뜻하지 않습니다. |
-| **English** | Of 1,971 sets, 379 have a period for the work or subject, 1,779 have at least one dated item, 343 have both and 156 have neither. Periods are available for 6,216 items and may be approximate dates, intervals or reign eras. |
-| **Français** | Sur 1 971 ensembles, 379 ont une période pour l’œuvre ou le sujet, 1 779 au moins un fichier daté, 343 les deux et 156 aucun des deux. Une période est disponible pour 6 216 fichiers. Elle peut être une date approximative, un intervalle ou une ère de règne. |
+| **简体中文** | 1,971 套中，404 套可列作品或对象分期，1,823 套至少一件可列本件年代，两者兼有 368 套，两栏均待考 112 套。共有 6,281 件原件可列本件分期。「可列分期」涵盖约年、时段及年号，不代表精确年份。 |
+| **繁體中文** | 1,971 套中，404 套可列作品或對象分期，1,823 套至少一件可列本件年代，兩者兼有 368 套，兩欄均待考 112 套。共有 6,281 件原件可列本件分期。「可列分期」涵蓋約年、時段及年號，不代表精確年份。 |
+| **日本語** | 1,971組中、作品・被写体の年代があるもの404組、最低1点の資料年代があるもの1,823組、両方あるもの368組、両方未確定のもの112組です。資料6,281点に年代があります。概年、期間、年号も含み、年を確定したとは限りません。 |
+| **한국어** | 1,971세트 중 작품이나 피사체의 연대가 있는 것은 404세트, 원본 한 점 이상에 연대가 있는 것은 1,823세트, 둘 다 있는 것은 368세트, 둘 다 미확정인 것은 112세트입니다. 원본 6,281점에 연대가 있습니다. 추정 연도, 기간, 연호도 포함하므로 정확한 연도만 뜻하지 않습니다. |
+| **English** | Of 1,971 sets, 404 have a period for the work or subject, 1,823 have at least one dated item, 368 have both and 112 have neither. Periods are available for 6,281 items and may be approximate dates, intervals or reign eras. |
+| **Français** | Sur 1 971 ensembles, 404 ont une période pour l’œuvre ou le sujet, 1 823 au moins un fichier daté, 368 les deux et 112 aucun des deux. Une période est disponible pour 6 281 fichiers. Elle peut être une date approximative, un intervalle ou une ère de règne. |
 
 | 15 | DATA |
 | --- | --- |
@@ -240,30 +240,30 @@
 
 | 27 | DATA |
 | --- | --- |
-| **简体中文** | work_unknown · 作品或对象年代待考 · 1,592 |
-| **繁體中文** | work_unknown · 作品或對象年代待考 · 1,592 |
-| **日本語** | work_unknown · 作品または被写体の年代未確定 · 1,592 |
-| **한국어** | work_unknown · 작품이나 피사체의 연대 미확정 · 1,592 |
-| **English** | work_unknown · Work or subject date unresolved · 1,592 |
-| **Français** | work_unknown · Période de l’œuvre ou du sujet incertaine · 1,592 |
+| **简体中文** | work_unknown · 作品或对象年代待考 · 1,567 |
+| **繁體中文** | work_unknown · 作品或對象年代待考 · 1,567 |
+| **日本語** | work_unknown · 作品または被写体の年代未確定 · 1,567 |
+| **한국어** | work_unknown · 작품이나 피사체의 연대 미확정 · 1,567 |
+| **English** | work_unknown · Work or subject date unresolved · 1,567 |
+| **Français** | work_unknown · Période de l’œuvre ou du sujet incertaine · 1,567 |
 
 | 28 | DATA |
 | --- | --- |
-| **简体中文** | item_unknown · 至少一件本件年代待考 · 226 |
-| **繁體中文** | item_unknown · 至少一件本件年代待考 · 226 |
-| **日本語** | item_unknown · 少なくとも1点の資料年代が未確定 · 226 |
-| **한국어** | item_unknown · 원본 한 점 이상의 연대 미확정 · 226 |
-| **English** | item_unknown · At least one item lacks a date · 226 |
-| **Français** | item_unknown · Au moins un fichier sans date établie · 226 |
+| **简体中文** | item_unknown · 至少一件本件年代待考 · 185 |
+| **繁體中文** | item_unknown · 至少一件本件年代待考 · 185 |
+| **日本語** | item_unknown · 少なくとも1点の資料年代が未確定 · 185 |
+| **한국어** | item_unknown · 원본 한 점 이상의 연대 미확정 · 185 |
+| **English** | item_unknown · At least one item lacks a date · 185 |
+| **Français** | item_unknown · Au moins un fichier sans date établie · 185 |
 
 | 29 | DATA |
 | --- | --- |
-| **简体中文** | multiple_groups · 同一书目有多组版本著录 · 142 |
-| **繁體中文** | multiple_groups · 同一書目有多組版本著錄 · 142 |
-| **日本語** | multiple_groups · 一書誌に複数の版の記述グループがある · 142 |
-| **한국어** | multiple_groups · 서지 하나에 여러 판본 기술 그룹이 있음 · 142 |
-| **English** | multiple_groups · Multiple edition groups for a single record · 142 |
-| **Français** | multiple_groups · Plusieurs groupes d’éditions pour la même notice · 142 |
+| **简体中文** | multiple_groups · 同一书目有多组版本著录 · 149 |
+| **繁體中文** | multiple_groups · 同一書目有多組版本著錄 · 149 |
+| **日本語** | multiple_groups · 一書誌に複数の版の記述グループがある · 149 |
+| **한국어** | multiple_groups · 서지 하나에 여러 판본 기술 그룹이 있음 · 149 |
+| **English** | multiple_groups · Multiple edition groups for a single record · 149 |
+| **Français** | multiple_groups · Plusieurs groupes d’éditions pour la même notice · 149 |
 
 | 30 | DATA |
 | --- | --- |
@@ -354,9 +354,9 @@ ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 WHEN 'sup
 
 | 40 | DATA |
 | --- | --- |
-| **简体中文** | 内容主题取自题名和来源关键词，20 个主题可交叉统计。1,971 套中 1,271 套至少有一家可辨的现藏机构，700 套待考。36 套有 71 条递藏事件。并列机构可能各藏不同版本，不代表先后转藏。空数组表示暂无可靠事件。成书和开放日期不算入藏时间。 |
-| **繁體中文** | 內容主題依題名和來源關鍵詞整理，20 個主題可交叉統計。1,971 套中 1,271 套至少有一家可辨的現藏機構，700 套待考。36 套有 71 條遞藏事件。並列機構可能各藏不同版本，不代表先後轉藏。空陣列表示暫無可靠事件。成書和開放日期不算入藏時間。 |
-| **日本語** | 題名と出典の索引語に基づく 20 主題は重複可能です。1,971 件中 1,271 件で少なくとも一つの現所蔵機関を特定し、700 件は未詳です。36 件に 71 件の来歴を記録しました。複数の機関は別の伝本を含み、移管順を示しません。空の配列は来歴未確認を示します。成立・公開日は収蔵日と区別します。 |
-| **한국어** | 제목과 출처 키워드에 따른 20개 주제는 중복될 수 있습니다. 1,971건 중 1,271건에서 현재 소장처를 하나 이상 확인했고 700건은 미상입니다. 36건에 소장 이력 71건을 기록했습니다. 여러 소장처는 서로 다른 판본을 가리킬 수 있어 이관 순서를 뜻하지 않습니다. 빈 배열은 확인된 이력이 없음을 뜻합니다. 제작일과 공개일은 입수일과 구분합니다. |
-| **English** | The 20 overlapping topics derive from titles and source keywords. Of 1,971 records, 1,271 identify at least one current holder and 700 are unresolved. There are 71 documented custody events for 36 records. Institutions may hold separate copies. Their order does not imply transfers. An empty array means no verified event. Creation and publication dates are distinct from acquisition dates. |
-| **Français** | Les 20 thèmes issus des titres et des mots-clés peuvent se recouper. Sur 1 971 notices, 1 271 identifient au moins une institution de conservation actuelle et 700 restent à préciser. Nous avons relevé 71 événements de provenance pour 36 notices. Les institutions peuvent détenir des exemplaires distincts. Leur ordre ne suppose aucun transfert. Un tableau vide indique une provenance sans événement vérifié. Les dates de création et de diffusion sont distinctes des dates d’acquisition. |
+| **简体中文** | 内容主题取自题名和来源关键词，20 个主题可交叉统计。1,971 套中 1,308 套至少有一家可辨的现藏机构，663 套待考。36 套有 71 条递藏事件。并列机构可能各藏不同版本，不代表先后转藏。空数组表示暂无可靠事件。成书和开放日期不算入藏时间。 |
+| **繁體中文** | 內容主題依題名和來源關鍵詞整理，20 個主題可交叉統計。1,971 套中 1,308 套至少有一家可辨的現藏機構，663 套待考。36 套有 71 條遞藏事件。並列機構可能各藏不同版本，不代表先後轉藏。空陣列表示暫無可靠事件。成書和開放日期不算入藏時間。 |
+| **日本語** | 題名と出典の索引語に基づく 20 主題は重複可能です。1,971 件中 1,308 件で少なくとも一つの現所蔵機関を特定し、663 件は未詳です。36 件に 71 件の来歴を記録しました。複数の機関は別の伝本を含み、移管順を示しません。空の配列は来歴未確認を示します。成立・公開日は収蔵日と区別します。 |
+| **한국어** | 제목과 출처 키워드에 따른 20개 주제는 중복될 수 있습니다. 1,971건 중 1,308건에서 현재 소장처를 하나 이상 확인했고 663건은 미상입니다. 36건에 소장 이력 71건을 기록했습니다. 여러 소장처는 서로 다른 판본을 가리킬 수 있어 이관 순서를 뜻하지 않습니다. 빈 배열은 확인된 이력이 없음을 뜻합니다. 제작일과 공개일은 입수일과 구분합니다. |
+| **English** | The 20 overlapping topics derive from titles and source keywords. Of 1,971 records, 1,308 identify at least one current holder and 663 are unresolved. There are 71 documented custody events for 36 records. Institutions may hold separate copies. Their order does not imply transfers. An empty array means no verified event. Creation and publication dates are distinct from acquisition dates. |
+| **Français** | Les 20 thèmes issus des titres et des mots-clés peuvent se recouper. Sur 1 971 notices, 1 308 identifient au moins une institution de conservation actuelle et 663 restent à préciser. Nous avons relevé 71 événements de provenance pour 36 notices. Les institutions peuvent détenir des exemplaires distincts. Leur ordre ne suppose aucun transfert. Un tableau vide indique une provenance sans événement vérifié. Les dates de création et de diffusion sont distinctes des dates d’acquisition. |

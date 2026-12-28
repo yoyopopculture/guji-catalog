@@ -21,7 +21,7 @@
 | Entrées du catalogue | 2,246 | 774 sur 65 pages du nouveau site et 1 472 sur 165 pages de l’ancien, doublons compris |
 | Notices distinctes | 2,015 | Dédoublonnage par URL canonique. Les 774 nouvelles et 1 464 anciennes notices en ont 223 en commun |
 | Ensembles rapprochés | 1,971 | Au moins un fichier rapproché par ensemble. Les 44 autres notices ne contiennent que des métadonnées |
-| Groupes de description | 2,184 | Par édition et caractéristiques de production, avec 2 189 mentions de provenance ou de publication |
+| Groupes de description | 2,207 | Par édition et caractéristiques de production, avec 2 212 mentions de provenance ou de publication |
 | Fichiers numériques | 6,947 | 3 940 PDF, 2 871 JPEG, 100 TIFF et 36 PNG |
 
 Un même titre peut désigner plusieurs notices. [《史記》](https://www.shuge.org/view/song_ben_shi_ji/) remonte aux Han occidentaux, mais l’édition décrite fut imprimée sous les Song du Sud, durant l’ère Qingyuan. [《毛詩品物圖考》](https://www.shuge.org/view/mao_shi_pin_wu_tu_kao/) distingue la Chine des Qing du Japon d’Edo. [《天龍山石窟》](https://www.shuge.org/view/tian_long_shan_shi_ku/) sépare la datation des grottes, celle des prises de vue et l’année de publication de l’album.
@@ -87,7 +87,7 @@ Sur 229 fichiers vérifiés, 96 rejoignent cinq notices. Pour 133 autres, l’é
 
 [Library of Congress · 2021668851](https://www.loc.gov/item/2021668851/) · [Cleveland Museum of Art · 1977.5 · CC0](https://www.clevelandart.org/art/1977.5) · [国立公文書館 · 二次利用](https://www.digital.archives.go.jp/secondary-use)
 
-Les 20 thèmes issus des titres et des mots-clés peuvent se recouper. Sur 1 971 notices, 1 271 identifient au moins une institution de conservation actuelle et 700 restent à préciser. Nous avons relevé 71 événements de provenance pour 36 notices. Les institutions peuvent détenir des exemplaires distincts. Leur ordre ne suppose aucun transfert. Un tableau vide indique une provenance sans événement vérifié. Les dates de création et de diffusion sont distinctes des dates d’acquisition.
+Les 20 thèmes issus des titres et des mots-clés peuvent se recouper. Sur 1 971 notices, 1 308 identifient au moins une institution de conservation actuelle et 663 restent à préciser. Nous avons relevé 71 événements de provenance pour 36 notices. Les institutions peuvent détenir des exemplaires distincts. Leur ordre ne suppose aucun transfert. Un tableau vide indique une provenance sans événement vérifié. Les dates de création et de diffusion sont distinctes des dates d’acquisition.
 
 ### Cinquième vérification des éditions
 

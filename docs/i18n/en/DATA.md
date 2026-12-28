@@ -27,7 +27,7 @@ books.category, era and subjects record type, classification period and topics. 
 
 work_label and work_period describe composition, creation or the photographed subject. item_label and item_period date the edition, rubbing or exposure. dating_note records the evidence. See production.event for photographic publication, which may differ from exposure. An author's lifetime, preface, colophon, accession or upload date alone cannot date the work.
 
-Of 1,971 sets, 379 have a period for the work or subject, 1,779 have at least one dated item, 343 have both and 156 have neither. Periods are available for 6,216 items and may be approximate dates, intervals or reign eras.
+Of 1,971 sets, 404 have a period for the work or subject, 1,823 have at least one dated item, 368 have both and 112 have neither. Periods are available for 6,281 items and may be approximate dates, intervals or reign eras.
 
 ## Matching procedure
 
@@ -45,9 +45,9 @@ Of 1,971 sets, 379 have a period for the work or subject, 1,779 have at least on
 | spacing | Titles agree after normalising whitespace | 1 |
 | redirect | Verified redirect | 2 |
 | same_title | Same title at different canonical URLs | 77 |
-| work_unknown | Work or subject date unresolved | 1,592 |
-| item_unknown | At least one item lacks a date | 226 |
-| multiple_groups | Multiple edition groups for a single record | 142 |
+| work_unknown | Work or subject date unresolved | 1,567 |
+| item_unknown | At least one item lacks a date | 185 |
+| multiple_groups | Multiple edition groups for a single record | 149 |
 
 bibliography summarises records. review contains flagged and source-only records. item_origins joins each item to production statements and repeats items when a group has multiple statements. Count files and bytes directly from items.
 
@@ -75,4 +75,4 @@ ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 WHEN 'sup
 
 `books.topics` · `books.custodians` · `books.custody_history` (JSON · date, text) · `books.custody_note` · `books.source_url` · `books.reference_url`
 
-The 20 overlapping topics derive from titles and source keywords. Of 1,971 records, 1,271 identify at least one current holder and 700 are unresolved. There are 71 documented custody events for 36 records. Institutions may hold separate copies. Their order does not imply transfers. An empty array means no verified event. Creation and publication dates are distinct from acquisition dates.
+The 20 overlapping topics derive from titles and source keywords. Of 1,971 records, 1,308 identify at least one current holder and 663 are unresolved. There are 71 documented custody events for 36 records. Institutions may hold separate copies. Their order does not imply transfers. An empty array means no verified event. Creation and publication dates are distinct from acquisition dates.
