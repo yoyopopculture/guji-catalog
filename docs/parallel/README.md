@@ -96,21 +96,21 @@
 
 | 11 | README |
 | --- | --- |
-| **简体中文** | 著录分组 · 2,175 · 依照原件的版本与制作信息分组，含 2,180 笔制作地或出版记载 |
-| **繁體中文** | 著錄分組 · 2,175 · 依照原件的版本與製作資訊分組，含 2,180 筆製作地或出版記載 |
-| **日本語** | 記述グループ · 2,175 · 版と制作情報で分類。制作地または出版に関する記述は2,180件 |
-| **한국어** | 기술 그룹 · 2,175 · 판본과 제작 정보에 따라 묶음. 제작지 또는 출판 기록 2,180건 포함 |
-| **English** | Description groups · 2,175 · Grouped by edition and production details, with 2,180 statements of origin or publication |
-| **Français** | Groupes de description · 2,175 · Par édition et caractéristiques de production, avec 2 180 mentions de provenance ou de publication |
+| **简体中文** | 著录分组 · 2,181 · 依照原件的版本与制作信息分组，含 2,186 笔制作地或出版记载 |
+| **繁體中文** | 著錄分組 · 2,181 · 依照原件的版本與製作資訊分組，含 2,186 筆製作地或出版記載 |
+| **日本語** | 記述グループ · 2,181 · 版と制作情報で分類。制作地または出版に関する記述は2,186件 |
+| **한국어** | 기술 그룹 · 2,181 · 판본과 제작 정보에 따라 묶음. 제작지 또는 출판 기록 2,186건 포함 |
+| **English** | Description groups · 2,181 · Grouped by edition and production details, with 2,186 statements of origin or publication |
+| **Français** | Groupes de description · 2,181 · Par édition et caractéristiques de production, avec 2 186 mentions de provenance ou de publication |
 
 | 12 | README |
 | --- | --- |
-| **简体中文** | 数字原件 · 6,916 · PDF 3,909 件、JPEG 2,871 件、TIFF 100 件、PNG 36 件 |
-| **繁體中文** | 數位原件 · 6,916 · PDF 3,909 件、JPEG 2,871 件、TIFF 100 件、PNG 36 件 |
-| **日本語** | デジタル資料 · 6,916 · PDF 3,909点、JPEG 2,871点、TIFF 100点、PNG 36点 |
-| **한국어** | 디지털 원본 · 6,916 · PDF 3,909점, JPEG 2,871점, TIFF 100점, PNG 36점 |
-| **English** | Digital items · 6,916 · 3,909 PDFs, 2,871 JPEGs, 100 TIFFs and 36 PNGs |
-| **Français** | Fichiers numériques · 6,916 · 3 909 PDF, 2 871 JPEG, 100 TIFF et 36 PNG |
+| **简体中文** | 数字原件 · 6,947 · PDF 3,940 件、JPEG 2,871 件、TIFF 100 件、PNG 36 件 |
+| **繁體中文** | 數位原件 · 6,947 · PDF 3,940 件、JPEG 2,871 件、TIFF 100 件、PNG 36 件 |
+| **日本語** | デジタル資料 · 6,947 · PDF 3,940点、JPEG 2,871点、TIFF 100点、PNG 36点 |
+| **한국어** | 디지털 원본 · 6,947 · PDF 3,940점, JPEG 2,871점, TIFF 100점, PNG 36점 |
+| **English** | Digital items · 6,947 · 3,940 PDFs, 2,871 JPEGs, 100 TIFFs and 36 PNGs |
+| **Français** | Fichiers numériques · 6,947 · 3 940 PDF, 2 871 JPEG, 100 TIFF et 36 PNG |
 
 | 13 | README |
 | --- | --- |
@@ -159,6 +159,42 @@
 
 | 18 | README |
 | --- | --- |
+| **简体中文** | 第八轮馆藏附本核对 |
+| **繁體中文** | 第八輪館藏附本核對 |
+| **日本語** | 第8回　所蔵本と付録の照合 |
+| **한국어** | 제8차 검토 · 소장본과 부록 |
+| **English** | Round eight · Library copies and supplements |
+| **Français** | Huitième examen · Exemplaires et annexes |
+
+| 19 | README |
+| --- | --- |
+| **简体中文** | 6 套书新增 31 件 PDF，共 9,720 页。天津图书馆藏《古逸丛书》补入 25 件，《急就篇》已另立书目。附图册的 100 幅插图逐幅对应正文。 |
+| **繁體中文** | 6 套書新增 31 件 PDF，共 9,720 頁。天津圖書館藏《古逸叢書》補入 25 件，《急就篇》已另立書目。附圖冊的 100 幅插圖逐幅對應正文。 |
+| **日本語** | 6 書目に PDF 31 件、計 9,720 ページを追加しました。天津図書館所蔵『古逸叢書』25 件には別途登録済みの『急就篇』を含めません。別冊挿絵 100 図は本文の画像と個別に照合しました。 |
+| **한국어** | 6개 서목에 PDF 31건, 총 9,720쪽을 추가했습니다. 톈진도서관의 『고일총서』 25건에서 이미 별도로 등록한 『급취편』은 제외했습니다. 별책 삽화 100점은 각각 본문의 그림과 일치합니다. |
+| **English** | Six titles gain 31 PDFs totalling 9,720 pages. The 25 Tianjin Library files for Gu Yi Cong Shu exclude Ji Jiu Pian, already catalogued separately. Each of the 100 images in the separate illustration volume matches an image in the text volumes. |
+| **Français** | Six titres gagnent 31 PDF, soit 9 720 pages. Les 25 fichiers de Gu Yi Cong Shu de la bibliothèque de Tianjin excluent Ji Jiu Pian, déjà catalogué séparément. Les 100 images du recueil illustré correspondent chacune à une image du texte. |
+
+| 20 | README |
+| --- | --- |
+| **简体中文** | [鸡峰普济方](https://www.shuge.org/view/ji_feng_pu_ji_fang/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/aca5f3ef5da71633) · [书集传](https://www.shuge.org/view/shu_ji_zhuan/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/385947f51b3dca87) · [新定九宫大成南北词宫谱](https://www.shuge.org/view/xin_ding_jiu_gong_da_cheng/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/86f743bcf7756855) · [精镌合刻三国水浒全传](https://old.shuge.org/ebook/he-ke-san-guo-shui-hu/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2b2e3f9fed4a3a1d) · [古逸丛书](https://www.shuge.org/view/gu_yi_cong_shu/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/a0514e1a97d4aeaf) · [南北宋志传通俗演义题评](https://old.shuge.org/ebook/nan-bei-song-zhi-zhuan-tong-su-yan-yi/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9cc0db11516a6834) |
+| **繁體中文** | [鸡峰普济方](https://www.shuge.org/view/ji_feng_pu_ji_fang/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/aca5f3ef5da71633) · [书集传](https://www.shuge.org/view/shu_ji_zhuan/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/385947f51b3dca87) · [新定九宫大成南北词宫谱](https://www.shuge.org/view/xin_ding_jiu_gong_da_cheng/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/86f743bcf7756855) · [精镌合刻三国水浒全传](https://old.shuge.org/ebook/he-ke-san-guo-shui-hu/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2b2e3f9fed4a3a1d) · [古逸丛书](https://www.shuge.org/view/gu_yi_cong_shu/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/a0514e1a97d4aeaf) · [南北宋志传通俗演义题评](https://old.shuge.org/ebook/nan-bei-song-zhi-zhuan-tong-su-yan-yi/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9cc0db11516a6834) |
+| **日本語** | [鸡峰普济方](https://www.shuge.org/view/ji_feng_pu_ji_fang/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/aca5f3ef5da71633) · [书集传](https://www.shuge.org/view/shu_ji_zhuan/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/385947f51b3dca87) · [新定九宫大成南北词宫谱](https://www.shuge.org/view/xin_ding_jiu_gong_da_cheng/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/86f743bcf7756855) · [精镌合刻三国水浒全传](https://old.shuge.org/ebook/he-ke-san-guo-shui-hu/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2b2e3f9fed4a3a1d) · [古逸丛书](https://www.shuge.org/view/gu_yi_cong_shu/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/a0514e1a97d4aeaf) · [南北宋志传通俗演义题评](https://old.shuge.org/ebook/nan-bei-song-zhi-zhuan-tong-su-yan-yi/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9cc0db11516a6834) |
+| **한국어** | [鸡峰普济方](https://www.shuge.org/view/ji_feng_pu_ji_fang/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/aca5f3ef5da71633) · [书集传](https://www.shuge.org/view/shu_ji_zhuan/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/385947f51b3dca87) · [新定九宫大成南北词宫谱](https://www.shuge.org/view/xin_ding_jiu_gong_da_cheng/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/86f743bcf7756855) · [精镌合刻三国水浒全传](https://old.shuge.org/ebook/he-ke-san-guo-shui-hu/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2b2e3f9fed4a3a1d) · [古逸丛书](https://www.shuge.org/view/gu_yi_cong_shu/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/a0514e1a97d4aeaf) · [南北宋志传通俗演义题评](https://old.shuge.org/ebook/nan-bei-song-zhi-zhuan-tong-su-yan-yi/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9cc0db11516a6834) |
+| **English** | [鸡峰普济方](https://www.shuge.org/view/ji_feng_pu_ji_fang/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/aca5f3ef5da71633) · [书集传](https://www.shuge.org/view/shu_ji_zhuan/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/385947f51b3dca87) · [新定九宫大成南北词宫谱](https://www.shuge.org/view/xin_ding_jiu_gong_da_cheng/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/86f743bcf7756855) · [精镌合刻三国水浒全传](https://old.shuge.org/ebook/he-ke-san-guo-shui-hu/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2b2e3f9fed4a3a1d) · [古逸丛书](https://www.shuge.org/view/gu_yi_cong_shu/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/a0514e1a97d4aeaf) · [南北宋志传通俗演义题评](https://old.shuge.org/ebook/nan-bei-song-zhi-zhuan-tong-su-yan-yi/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9cc0db11516a6834) |
+| **Français** | [鸡峰普济方](https://www.shuge.org/view/ji_feng_pu_ji_fang/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/aca5f3ef5da71633) · [书集传](https://www.shuge.org/view/shu_ji_zhuan/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/385947f51b3dca87) · [新定九宫大成南北词宫谱](https://www.shuge.org/view/xin_ding_jiu_gong_da_cheng/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/86f743bcf7756855) · [精镌合刻三国水浒全传](https://old.shuge.org/ebook/he-ke-san-guo-shui-hu/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2b2e3f9fed4a3a1d) · [古逸丛书](https://www.shuge.org/view/gu_yi_cong_shu/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/a0514e1a97d4aeaf) · [南北宋志传通俗演义题评](https://old.shuge.org/ebook/nan-bei-song-zhi-zhuan-tong-su-yan-yi/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9cc0db11516a6834) |
+
+| 21 | README |
+| --- | --- |
+| **简体中文** | [2026-12-28 13:30:00 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T13%3A30%3A00) · 31 PDF · `items.review_batch = 'holdings'` |
+| **繁體中文** | [2026-12-28 13:30:00 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T13%3A30%3A00) · 31 PDF · `items.review_batch = 'holdings'` |
+| **日本語** | [2026-12-28 13:30:00 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T13%3A30%3A00) · 31 PDF · `items.review_batch = 'holdings'` |
+| **한국어** | [2026-12-28 13:30:00 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T13%3A30%3A00) · 31 PDF · `items.review_batch = 'holdings'` |
+| **English** | [2026-12-28 13:30:00 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T13%3A30%3A00) · 31 PDF · `items.review_batch = 'holdings'` |
+| **Français** | [2026-12-28 13:30:00 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T13%3A30%3A00) · 31 PDF · `items.review_batch = 'holdings'` |
+
+| 22 | README |
+| --- | --- |
 | **简体中文** | 第七轮旧版与附件复核 |
 | **繁體中文** | 第七輪舊版與附件復核 |
 | **日本語** | 第7回　旧版と付録の照合 |
@@ -166,7 +202,7 @@
 | **English** | Round seven · Earlier editions and attachments |
 | **Français** | Septième examen · Éditions anciennes et annexes |
 
-| 19 | README |
+| 23 | README |
 | --- | --- |
 | **简体中文** | 旧版《御题棉花图》的墨拓、蓝拓与石刻拓并图木刻印本各立一组，与绘本分列。《一个博物学家在华西》另收威尔逊相关文书 13 张。 |
 | **繁體中文** | 舊版《御題棉花圖》的墨拓、藍拓與石刻拓並圖木刻印本各立一組，與繪本分列。《一個博物學家在華西》另收威爾遜相關文書 13 張。 |
@@ -175,7 +211,7 @@
 | **English** | The earlier cotton illustrations record has three separate groups for black rubbings, blue rubbings and rubbings with woodblock prints. The painted edition remains separate. A Naturalist in Western China gains 13 images of Wilson’s papers. |
 | **Français** | Les trois versions des illustrations du coton sont distinctes de la version peinte. On distingue les estampages noirs, les estampages bleus et les estampages avec gravures sur bois. Treize images des documents de Wilson complètent A Naturalist in Western China. |
 
-| 20 | README |
+| 24 | README |
 | --- | --- |
 | **简体中文** | [御题棉花图](https://old.shuge.org/ebook/yu-ti-mian-hua-tu/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/82c8872ac28c62d1) · [一个博物学家在华西](https://old.shuge.org/ebook/a-naturalist-in-western-china/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d8c2ec1bf47d02e4) |
 | **繁體中文** | [御题棉花图](https://old.shuge.org/ebook/yu-ti-mian-hua-tu/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/82c8872ac28c62d1) · [一个博物学家在华西](https://old.shuge.org/ebook/a-naturalist-in-western-china/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d8c2ec1bf47d02e4) |
@@ -184,7 +220,7 @@
 | **English** | [御题棉花图](https://old.shuge.org/ebook/yu-ti-mian-hua-tu/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/82c8872ac28c62d1) · [一个博物学家在华西](https://old.shuge.org/ebook/a-naturalist-in-western-china/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d8c2ec1bf47d02e4) |
 | **Français** | [御题棉花图](https://old.shuge.org/ebook/yu-ti-mian-hua-tu/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/82c8872ac28c62d1) · [一个博物学家在华西](https://old.shuge.org/ebook/a-naturalist-in-western-china/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d8c2ec1bf47d02e4) |
 
-| 21 | README |
+| 25 | README |
 | --- | --- |
 | **简体中文** | [2026-12-28 11:34:00 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T11%3A34%3A00) · 3 PDF · 13 JPEG · `items.review_batch = 'attachments'` |
 | **繁體中文** | [2026-12-28 11:34:00 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T11%3A34%3A00) · 3 PDF · 13 JPEG · `items.review_batch = 'attachments'` |
@@ -193,7 +229,7 @@
 | **English** | [2026-12-28 11:34:00 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T11%3A34%3A00) · 3 PDF · 13 JPEG · `items.review_batch = 'attachments'` |
 | **Français** | [2026-12-28 11:34:00 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T11%3A34%3A00) · 3 PDF · 13 JPEG · `items.review_batch = 'attachments'` |
 
-| 22 | README |
+| 26 | README |
 | --- | --- |
 | **简体中文** | 第六轮来源复核 |
 | **繁體中文** | 第六輪來源複核 |
@@ -202,7 +238,7 @@
 | **English** | Sixth source review |
 | **Français** | Sixième vérification des sources |
 
-| 23 | README |
+| 27 | README |
 | --- | --- |
 | **简体中文** | [2026-12-28 09:30:06 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A30%3A06) · 3 PDF · 93 JPEG · `items.review_batch = 'sources'` · `items.review_evidence` |
 | **繁體中文** | [2026-12-28 09:30:06 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A30%3A06) · 3 PDF · 93 JPEG · `items.review_batch = 'sources'` · `items.review_evidence` |
@@ -211,7 +247,7 @@
 | **English** | [2026-12-28 09:30:06 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A30%3A06) · 3 PDF · 93 JPEG · `items.review_batch = 'sources'` · `items.review_evidence` |
 | **Français** | [2026-12-28 09:30:06 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A30%3A06) · 3 PDF · 93 JPEG · `items.review_batch = 'sources'` · `items.review_evidence` |
 
-| 24 | README |
+| 28 | README |
 | --- | --- |
 | **简体中文** | 逐件复核 229 件，向已有 5 套增补 96 件，133 件仍缺版本或独立发布依据。累计开放 6,900 / 13,490 件（51.15%），未开放 6,590 件。京张路上卷的 92 幅按顺序、尺寸和灰度缩略图比对。克利夫兰藏卷使用馆方 CC0 记录，另 3 件 PDF 依据书格分列藏本或分册核准。 |
 | **繁體中文** | 逐件複核 229 件，向既有 5 套增補 96 件，133 件仍缺版本或獨立發佈依據。累計開放 6,900 / 13,490 件（51.15%），未開放 6,590 件。京張路上卷的 92 幅按順序、尺寸和灰階縮圖比對。克利夫蘭藏卷使用館方 CC0 記錄，另 3 件 PDF 依書格分列藏本或分冊核准。 |
@@ -220,7 +256,7 @@
 | **English** | Of 229 files checked individually, 96 join five existing records. For 133, the edition or basis for separate release remains unclear. Open files now total 6,900 of 13,490 (51.15%), with 6,590 withheld. We compared order, dimensions and grayscale thumbnails for 92 railway photographs from volume one. The scroll is documented by Cleveland’s CC0 record. Shuge lists the three PDFs as separate copies or sections. |
 | **Français** | Sur 229 fichiers vérifiés, 96 rejoignent cinq notices. Pour 133 autres, l’édition ou la diffusion séparée reste à justifier. Au total, 6 900 fichiers sur 13 490 (51,15 %) sont ouverts et 6 590 restent fermés. Nous avons comparé l’ordre, les dimensions et les vignettes en gris des 92 photographies ferroviaires du premier volume. Le musée de Cleveland documente le rouleau sous CC0. Shuge distingue les exemplaires ou fascicules des trois PDF. |
 
-| 25 | README |
+| 29 | README |
 | --- | --- |
 | **简体中文** | 分类 · 套数 · 补充前件数 · 新增件数 · 涉及套数 · 当前件数 · 最近新增日期 |
 | **繁體中文** | 分類 · 套數 · 補充前件數 · 新增件數 · 涉及套數 · 目前件數 · 最近新增日期 |
@@ -229,7 +265,7 @@
 | **English** | Category · Records · Previous items · Added items · Records affected · Current items · Last addition |
 | **Français** | Catégorie · Notices · Fichiers avant ajout · Ajouts · Notices concernées · Fichiers actuels · Dernier ajout |
 
-| 26 | README |
+| 30 | README |
 | --- | --- |
 | **简体中文** | 古籍 · 1200 · 2594 · 3 · 3 · 2597 · 2026-12-28 |
 | **繁體中文** | 古籍 · 1200 · 2594 · 3 · 3 · 2597 · 2026-12-28 |
@@ -238,7 +274,7 @@
 | **English** | Rare books · 1200 · 2594 · 3 · 3 · 2597 · 2026-12-28 |
 | **Français** | Livres anciens · 1200 · 2594 · 3 · 3 · 2597 · 2026-12-28 |
 
-| 27 | README |
+| 31 | README |
 | --- | --- |
 | **简体中文** | 稿钞本 · 50 · 345 · 0 · 0 · 345 · 2026-12-27 |
 | **繁體中文** | 稿鈔本 · 50 · 345 · 0 · 0 · 345 · 2026-12-27 |
@@ -247,7 +283,7 @@
 | **English** | Manuscripts · 50 · 345 · 0 · 0 · 345 · 2026-12-27 |
 | **Français** | Manuscrits · 50 · 345 · 0 · 0 · 345 · 2026-12-27 |
 
-| 28 | README |
+| 32 | README |
 | --- | --- |
 | **简体中文** | 绘画 · 437 · 2338 · 1 · 1 · 2339 · 2026-12-28 |
 | **繁體中文** | 繪畫 · 437 · 2338 · 1 · 1 · 2339 · 2026-12-28 |
@@ -256,7 +292,7 @@
 | **English** | Paintings · 437 · 2338 · 1 · 1 · 2339 · 2026-12-28 |
 | **Français** | Peintures · 437 · 2338 · 1 · 1 · 2339 · 2026-12-28 |
 
-| 29 | README |
+| 33 | README |
 | --- | --- |
 | **简体中文** | 书法 · 143 · 230 · 0 · 0 · 230 · 2026-12-28 |
 | **繁體中文** | 書法 · 143 · 230 · 0 · 0 · 230 · 2026-12-28 |
@@ -265,7 +301,7 @@
 | **English** | Calligraphy · 143 · 230 · 0 · 0 · 230 · 2026-12-28 |
 | **Français** | Calligraphies · 143 · 230 · 0 · 0 · 230 · 2026-12-28 |
 
-| 30 | README |
+| 34 | README |
 | --- | --- |
 | **简体中文** | 碑拓 · 50 · 754 · 0 · 0 · 754 · 2026-12-28 |
 | **繁體中文** | 碑拓 · 50 · 754 · 0 · 0 · 754 · 2026-12-28 |
@@ -274,7 +310,7 @@
 | **English** | Rubbings · 50 · 754 · 0 · 0 · 754 · 2026-12-28 |
 | **Français** | Estampages · 50 · 754 · 0 · 0 · 754 · 2026-12-28 |
 
-| 31 | README |
+| 35 | README |
 | --- | --- |
 | **简体中文** | 舆图 · 14 · 296 · 0 · 0 · 296 · 2026-12-28 |
 | **繁體中文** | 輿圖 · 14 · 296 · 0 · 0 · 296 · 2026-12-28 |
@@ -283,7 +319,7 @@
 | **English** | Maps · 14 · 296 · 0 · 0 · 296 · 2026-12-28 |
 | **Français** | Cartes · 14 · 296 · 0 · 0 · 296 · 2026-12-28 |
 
-| 32 | README |
+| 36 | README |
 | --- | --- |
 | **简体中文** | 影像 · 88 · 280 · 92 · 1 · 372 · 2026-12-28 |
 | **繁體中文** | 影像 · 88 · 280 · 92 · 1 · 372 · 2026-12-28 |
@@ -292,7 +328,7 @@
 | **English** | Photographs · 88 · 280 · 92 · 1 · 372 · 2026-12-28 |
 | **Français** | Photographies · 88 · 280 · 92 · 1 · 372 · 2026-12-28 |
 
-| 33 | README |
+| 37 | README |
 | --- | --- |
 | **简体中文** | 全站 · 1970 · 6804 · 96 · 5 · 6900 · 2026-12-28 |
 | **繁體中文** | 全站 · 1970 · 6804 · 96 · 5 · 6900 · 2026-12-28 |
@@ -301,7 +337,7 @@
 | **English** | Total · 1970 · 6804 · 96 · 5 · 6900 · 2026-12-28 |
 | **Français** | Total · 1970 · 6804 · 96 · 5 · 6900 · 2026-12-28 |
 
-| 34 | README |
+| 38 | README |
 | --- | --- |
 | **简体中文** | 书格原页及撰稿人 · 新增件数 · 站内书目 |
 | **繁體中文** | 書格原頁及撰稿人 · 新增件數 · 站內書目 |
@@ -310,7 +346,7 @@
 | **English** | Original Shuge page and author · Added items · Catalogue |
 | **Français** | Notice de Shuge et auteur · Fichiers ajoutés · Catalogue |
 
-| 35 | README |
+| 39 | README |
 | --- | --- |
 | **简体中文** | [京张路工撮影](https://old.shuge.org/ebook/jing-zhang-lu-gong-cuo-ying/) · 未曾 · 92 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/8f9e3fb5931a0afe) |
 | **繁體中文** | [京张路工撮影](https://old.shuge.org/ebook/jing-zhang-lu-gong-cuo-ying/) · 未曾 · 92 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/8f9e3fb5931a0afe) |
@@ -319,7 +355,7 @@
 | **English** | [京张路工撮影](https://old.shuge.org/ebook/jing-zhang-lu-gong-cuo-ying/) · 未曾 · 92 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/8f9e3fb5931a0afe) |
 | **Français** | [京张路工撮影](https://old.shuge.org/ebook/jing-zhang-lu-gong-cuo-ying/) · 未曾 · 92 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/8f9e3fb5931a0afe) |
 
-| 36 | README |
+| 40 | README |
 | --- | --- |
 | **简体中文** | [御选唐宋诗醇](https://www.shuge.org/view/yu_xuan_tang_song_shi_chun/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/6a53892d38f06af4) |
 | **繁體中文** | [御选唐宋诗醇](https://www.shuge.org/view/yu_xuan_tang_song_shi_chun/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/6a53892d38f06af4) |
@@ -328,7 +364,7 @@
 | **English** | [御选唐宋诗醇](https://www.shuge.org/view/yu_xuan_tang_song_shi_chun/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/6a53892d38f06af4) |
 | **Français** | [御选唐宋诗醇](https://www.shuge.org/view/yu_xuan_tang_song_shi_chun/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/6a53892d38f06af4) |
 
-| 37 | README |
+| 41 | README |
 | --- | --- |
 | **简体中文** | [耕织图系列](https://old.shuge.org/ebook/geng-zhi-tu/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/f346c4167df5412d) |
 | **繁體中文** | [耕织图系列](https://old.shuge.org/ebook/geng-zhi-tu/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/f346c4167df5412d) |
@@ -337,7 +373,7 @@
 | **English** | [耕织图系列](https://old.shuge.org/ebook/geng-zhi-tu/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/f346c4167df5412d) |
 | **Français** | [耕织图系列](https://old.shuge.org/ebook/geng-zhi-tu/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/f346c4167df5412d) |
 
-| 38 | README |
+| 42 | README |
 | --- | --- |
 | **简体中文** | [古今小说](https://www.shuge.org/view/gu_jin_xiao_shuo/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/c83049416c310386) |
 | **繁體中文** | [古今小说](https://www.shuge.org/view/gu_jin_xiao_shuo/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/c83049416c310386) |
@@ -346,7 +382,7 @@
 | **English** | [古今小说](https://www.shuge.org/view/gu_jin_xiao_shuo/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/c83049416c310386) |
 | **Français** | [古今小说](https://www.shuge.org/view/gu_jin_xiao_shuo/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/c83049416c310386) |
 
-| 39 | README |
+| 43 | README |
 | --- | --- |
 | **简体中文** | [新刻江湖历览杜骗新书](https://www.shuge.org/view/du_pian_xin_shu/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/77368286faa49171) |
 | **繁體中文** | [新刻江湖历览杜骗新书](https://www.shuge.org/view/du_pian_xin_shu/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/77368286faa49171) |
@@ -355,7 +391,7 @@
 | **English** | [新刻江湖历览杜骗新书](https://www.shuge.org/view/du_pian_xin_shu/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/77368286faa49171) |
 | **Français** | [新刻江湖历览杜骗新书](https://www.shuge.org/view/du_pian_xin_shu/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/77368286faa49171) |
 
-| 40 | README |
+| 44 | README |
 | --- | --- |
 | **简体中文** | [Library of Congress · 2021668851](https://www.loc.gov/item/2021668851/) · [Cleveland Museum of Art · 1977.5 · CC0](https://www.clevelandart.org/art/1977.5) · [国立公文書館 · 二次利用](https://www.digital.archives.go.jp/secondary-use) |
 | **繁體中文** | [Library of Congress · 2021668851](https://www.loc.gov/item/2021668851/) · [Cleveland Museum of Art · 1977.5 · CC0](https://www.clevelandart.org/art/1977.5) · [国立公文書館 · 二次利用](https://www.digital.archives.go.jp/secondary-use) |
@@ -364,7 +400,7 @@
 | **English** | [Library of Congress · 2021668851](https://www.loc.gov/item/2021668851/) · [Cleveland Museum of Art · 1977.5 · CC0](https://www.clevelandart.org/art/1977.5) · [国立公文書館 · 二次利用](https://www.digital.archives.go.jp/secondary-use) |
 | **Français** | [Library of Congress · 2021668851](https://www.loc.gov/item/2021668851/) · [Cleveland Museum of Art · 1977.5 · CC0](https://www.clevelandart.org/art/1977.5) · [国立公文書館 · 二次利用](https://www.digital.archives.go.jp/secondary-use) |
 
-| 41 | README |
+| 45 | README |
 | --- | --- |
 | **简体中文** | 内容主题取自题名和来源关键词，20 个主题可交叉统计。1,971 套中 1,183 套至少有一家可辨的现藏机构，788 套待考。36 套有 71 条递藏事件。并列机构可能各藏不同版本，不代表先后转藏。空数组表示暂无可靠事件。成书和开放日期不算入藏时间。 |
 | **繁體中文** | 內容主題依題名和來源關鍵詞整理，20 個主題可交叉統計。1,971 套中 1,183 套至少有一家可辨的現藏機構，788 套待考。36 套有 71 條遞藏事件。並列機構可能各藏不同版本，不代表先後轉藏。空陣列表示暫無可靠事件。成書和開放日期不算入藏時間。 |
@@ -373,7 +409,7 @@
 | **English** | The 20 overlapping topics derive from titles and source keywords. Of 1,971 records, 1,183 identify at least one current holder and 788 are unresolved. There are 71 documented custody events for 36 records. Institutions may hold separate copies. Their order does not imply transfers. An empty array means no verified event. Creation and publication dates are distinct from acquisition dates. |
 | **Français** | Les 20 thèmes issus des titres et des mots-clés peuvent se recouper. Sur 1 971 notices, 1 183 identifient au moins une institution de conservation actuelle et 788 restent à préciser. Nous avons relevé 71 événements de provenance pour 36 notices. Les institutions peuvent détenir des exemplaires distincts. Leur ordre ne suppose aucun transfert. Un tableau vide indique une provenance sans événement vérifié. Les dates de création et de diffusion sont distinctes des dates d’acquisition. |
 
-| 42 | README |
+| 46 | README |
 | --- | --- |
 | **简体中文** | 第五轮版本复核 |
 | **繁體中文** | 第五輪版本複核 |
@@ -382,7 +418,7 @@
 | **English** | Fifth review of editions |
 | **Français** | Cinquième vérification des éditions |
 
-| 43 | README |
+| 47 | README |
 | --- | --- |
 | **简体中文** | [2026-12-28 09:06:31 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A06%3A31) · 38 PDF · 47 JPEG · 1 TIFF · `items.review_batch = 'versions'` · `items.review_evidence` |
 | **繁體中文** | [2026-12-28 09:06:31 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A06%3A31) · 38 PDF · 47 JPEG · 1 TIFF · `items.review_batch = 'versions'` · `items.review_evidence` |
@@ -391,7 +427,7 @@
 | **English** | [2026-12-28 09:06:31 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A06%3A31) · 38 PDF · 47 JPEG · 1 TIFF · `items.review_batch = 'versions'` · `items.review_evidence` |
 | **Français** | [2026-12-28 09:06:31 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A06%3A31) · 38 PDF · 47 JPEG · 1 TIFF · `items.review_batch = 'versions'` · `items.review_evidence` |
 
-| 44 | README |
+| 48 | README |
 | --- | --- |
 | **简体中文** | 逐件核对 895 件，31 套已有书目增补 86 件。累计开放 6,804 / 13,490 件（50.44%），仍有 6,686 件未开放。按书格原页单列的版本、图幅、卷次和容量核准，原页只列 PDF 时不据此开放独立图像。 |
 | **繁體中文** | 逐件核對 895 件，31 套既有書目增補 86 件。累計開放 6,804 / 13,490 件（50.44%），仍有 6,686 件未開放。按書格原頁單列的版本、圖幅、卷次和容量核准，原頁只列 PDF 時不據此開放獨立影像。 |
@@ -400,7 +436,7 @@
 | **English** | We checked 895 files individually and added 86 items to 31 existing records. Of 13,490 files, 6,804 (50.44%) are now open and 6,686 remain outside the collection. We checked editions, image dimensions, volume order and sizes against Shuge’s listings. A PDF listing alone does not establish that separate images were released. |
 | **Français** | Nous avons vérifié 895 fichiers et ajouté 86 pièces à 31 notices existantes. Sur 13 490 fichiers, 6 804 (50,44 %) sont accessibles et 6 686 restent hors collection. Nous avons vérifié les éditions, les dimensions, l’ordre des volumes et les tailles indiqués par Shuge. La mention d’un PDF ne suffit pas pour diffuser des images séparées. |
 
-| 45 | README |
+| 49 | README |
 | --- | --- |
 | **简体中文** | 分类 · 套数 · 补充前件数 · 新增件数 · 涉及套数 · 当前件数 · 最近新增日期 |
 | **繁體中文** | 分類 · 套數 · 補充前件數 · 新增件數 · 涉及套數 · 目前件數 · 最近新增日期 |
@@ -409,7 +445,7 @@
 | **English** | Category · Records · Previous items · Added items · Records affected · Current items · Last addition |
 | **Français** | Catégorie · Notices · Fichiers avant ajout · Ajouts · Notices concernées · Fichiers actuels · Dernier ajout |
 
-| 46 | README |
+| 50 | README |
 | --- | --- |
 | **简体中文** | 古籍 · 1200 · 2565 · 29 · 22 · 2594 · 2026-12-28 |
 | **繁體中文** | 古籍 · 1200 · 2565 · 29 · 22 · 2594 · 2026-12-28 |
@@ -418,7 +454,7 @@
 | **English** | Rare books · 1200 · 2565 · 29 · 22 · 2594 · 2026-12-28 |
 | **Français** | Livres anciens · 1200 · 2565 · 29 · 22 · 2594 · 2026-12-28 |
 
-| 47 | README |
+| 51 | README |
 | --- | --- |
 | **简体中文** | 稿钞本 · 50 · 345 · 0 · 0 · 345 · 2026-12-27 |
 | **繁體中文** | 稿鈔本 · 50 · 345 · 0 · 0 · 345 · 2026-12-27 |
@@ -427,7 +463,7 @@
 | **English** | Manuscripts · 50 · 345 · 0 · 0 · 345 · 2026-12-27 |
 | **Français** | Manuscrits · 50 · 345 · 0 · 0 · 345 · 2026-12-27 |
 
-| 48 | README |
+| 52 | README |
 | --- | --- |
 | **简体中文** | 绘画 · 437 · 2334 · 4 · 3 · 2338 · 2026-12-28 |
 | **繁體中文** | 繪畫 · 437 · 2334 · 4 · 3 · 2338 · 2026-12-28 |
@@ -436,7 +472,7 @@
 | **English** | Paintings · 437 · 2334 · 4 · 3 · 2338 · 2026-12-28 |
 | **Français** | Peintures · 437 · 2334 · 4 · 3 · 2338 · 2026-12-28 |
 
-| 49 | README |
+| 53 | README |
 | --- | --- |
 | **简体中文** | 书法 · 143 · 230 · 0 · 0 · 230 · 2026-12-28 |
 | **繁體中文** | 書法 · 143 · 230 · 0 · 0 · 230 · 2026-12-28 |
@@ -445,7 +481,7 @@
 | **English** | Calligraphy · 143 · 230 · 0 · 0 · 230 · 2026-12-28 |
 | **Français** | Calligraphies · 143 · 230 · 0 · 0 · 230 · 2026-12-28 |
 
-| 50 | README |
+| 54 | README |
 | --- | --- |
 | **简体中文** | 碑拓 · 50 · 704 · 50 · 5 · 754 · 2026-12-28 |
 | **繁體中文** | 碑拓 · 50 · 704 · 50 · 5 · 754 · 2026-12-28 |
@@ -454,7 +490,7 @@
 | **English** | Rubbings · 50 · 704 · 50 · 5 · 754 · 2026-12-28 |
 | **Français** | Estampages · 50 · 704 · 50 · 5 · 754 · 2026-12-28 |
 
-| 51 | README |
+| 55 | README |
 | --- | --- |
 | **简体中文** | 舆图 · 14 · 293 · 3 · 1 · 296 · 2026-12-28 |
 | **繁體中文** | 輿圖 · 14 · 293 · 3 · 1 · 296 · 2026-12-28 |
@@ -463,7 +499,7 @@
 | **English** | Maps · 14 · 293 · 3 · 1 · 296 · 2026-12-28 |
 | **Français** | Cartes · 14 · 293 · 3 · 1 · 296 · 2026-12-28 |
 
-| 52 | README |
+| 56 | README |
 | --- | --- |
 | **简体中文** | 影像 · 88 · 280 · 0 · 0 · 280 · 2026-12-27 |
 | **繁體中文** | 影像 · 88 · 280 · 0 · 0 · 280 · 2026-12-27 |
@@ -472,7 +508,7 @@
 | **English** | Photographs · 88 · 280 · 0 · 0 · 280 · 2026-12-27 |
 | **Français** | Photographies · 88 · 280 · 0 · 0 · 280 · 2026-12-27 |
 
-| 53 | README |
+| 57 | README |
 | --- | --- |
 | **简体中文** | 全站 · 1970 · 6718 · 86 · 31 · 6804 · 2026-12-28 |
 | **繁體中文** | 全站 · 1970 · 6718 · 86 · 31 · 6804 · 2026-12-28 |
@@ -481,7 +517,7 @@
 | **English** | Total · 1970 · 6718 · 86 · 31 · 6804 · 2026-12-28 |
 | **Français** | Total · 1970 · 6718 · 86 · 31 · 6804 · 2026-12-28 |
 
-| 54 | README |
+| 58 | README |
 | --- | --- |
 | **简体中文** | 书格原页及撰稿人 · 新增件数 · 站内书目 |
 | **繁體中文** | 書格原頁及撰稿人 · 新增件數 · 站內書目 |
@@ -490,7 +526,7 @@
 | **English** | Original Shuge page and author · Added items · Catalogue |
 | **Français** | Notice de Shuge et auteur · Fichiers ajoutés · Catalogue |
 
-| 55 | README |
+| 59 | README |
 | --- | --- |
 | **简体中文** | [万寿山五百罗汉图](https://old.shuge.org/ebook/wan-shou-shan-wu-bai-luo-han-tu/) · 未曾 · 39 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/a5510b5263a7e9e1) |
 | **繁體中文** | [万寿山五百罗汉图](https://old.shuge.org/ebook/wan-shou-shan-wu-bai-luo-han-tu/) · 未曾 · 39 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/a5510b5263a7e9e1) |
@@ -499,7 +535,7 @@
 | **English** | [万寿山五百罗汉图](https://old.shuge.org/ebook/wan-shou-shan-wu-bai-luo-han-tu/) · 未曾 · 39 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/a5510b5263a7e9e1) |
 | **Français** | [万寿山五百罗汉图](https://old.shuge.org/ebook/wan-shou-shan-wu-bai-luo-han-tu/) · 未曾 · 39 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/a5510b5263a7e9e1) |
 
-| 56 | README |
+| 60 | README |
 | --- | --- |
 | **简体中文** | [颜勤礼碑](https://old.shuge.org/ebook/yan-qinli-bei/) · 未曾 · 7 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d68f017bbf9f72ed) |
 | **繁體中文** | [颜勤礼碑](https://old.shuge.org/ebook/yan-qinli-bei/) · 未曾 · 7 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d68f017bbf9f72ed) |
@@ -508,7 +544,7 @@
 | **English** | [颜勤礼碑](https://old.shuge.org/ebook/yan-qinli-bei/) · 未曾 · 7 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d68f017bbf9f72ed) |
 | **Français** | [颜勤礼碑](https://old.shuge.org/ebook/yan-qinli-bei/) · 未曾 · 7 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d68f017bbf9f72ed) |
 
-| 57 | README |
+| 61 | README |
 | --- | --- |
 | **简体中文** | [说文解字系传](https://www.shuge.org/view/shuo_wen_jie_zi_ji_chuan/) · 未曾 · 4 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/a57d155395fc8247) |
 | **繁體中文** | [说文解字系传](https://www.shuge.org/view/shuo_wen_jie_zi_ji_chuan/) · 未曾 · 4 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/a57d155395fc8247) |
@@ -517,7 +553,7 @@
 | **English** | [说文解字系传](https://www.shuge.org/view/shuo_wen_jie_zi_ji_chuan/) · 未曾 · 4 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/a57d155395fc8247) |
 | **Français** | [说文解字系传](https://www.shuge.org/view/shuo_wen_jie_zi_ji_chuan/) · 未曾 · 4 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/a57d155395fc8247) |
 
-| 58 | README |
+| 62 | README |
 | --- | --- |
 | **简体中文** | [皇朝礼器图式](https://www.shuge.org/view/huang_chao_li_qi_tu_shi/) · 未曾 · 4 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/de25428e7179e88a) |
 | **繁體中文** | [皇朝礼器图式](https://www.shuge.org/view/huang_chao_li_qi_tu_shi/) · 未曾 · 4 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/de25428e7179e88a) |
@@ -526,7 +562,7 @@
 | **English** | [皇朝礼器图式](https://www.shuge.org/view/huang_chao_li_qi_tu_shi/) · 未曾 · 4 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/de25428e7179e88a) |
 | **Français** | [皇朝礼器图式](https://www.shuge.org/view/huang_chao_li_qi_tu_shi/) · 未曾 · 4 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/de25428e7179e88a) |
 
-| 59 | README |
+| 63 | README |
 | --- | --- |
 | **简体中文** | [地图综要](https://www.shuge.org/view/di_tu_zong_yao/) · 未曾 · 3 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/c1d356f4b00b5b6c) |
 | **繁體中文** | [地图综要](https://www.shuge.org/view/di_tu_zong_yao/) · 未曾 · 3 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/c1d356f4b00b5b6c) |
@@ -535,7 +571,7 @@
 | **English** | [地图综要](https://www.shuge.org/view/di_tu_zong_yao/) · 未曾 · 3 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/c1d356f4b00b5b6c) |
 | **Français** | [地图综要](https://www.shuge.org/view/di_tu_zong_yao/) · 未曾 · 3 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/c1d356f4b00b5b6c) |
 
-| 60 | README |
+| 64 | README |
 | --- | --- |
 | **简体中文** | [历代石刻墓志拓片.选辑](https://old.shuge.org/ebook/li-dai-shi-ke-mu-zhi-ta-pian/) · 未曾 · 2 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/455d5d23f5238ab0) |
 | **繁體中文** | [历代石刻墓志拓片.选辑](https://old.shuge.org/ebook/li-dai-shi-ke-mu-zhi-ta-pian/) · 未曾 · 2 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/455d5d23f5238ab0) |
@@ -544,7 +580,7 @@
 | **English** | [历代石刻墓志拓片.选辑](https://old.shuge.org/ebook/li-dai-shi-ke-mu-zhi-ta-pian/) · 未曾 · 2 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/455d5d23f5238ab0) |
 | **Français** | [历代石刻墓志拓片.选辑](https://old.shuge.org/ebook/li-dai-shi-ke-mu-zhi-ta-pian/) · 未曾 · 2 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/455d5d23f5238ab0) |
 
-| 61 | README |
+| 65 | README |
 | --- | --- |
 | **简体中文** | [二刻拍案惊奇](https://old.shuge.org/ebook/er-ke-pai-an-jing-qi/) · 未曾 · 2 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/1636357addc51323) |
 | **繁體中文** | [二刻拍案惊奇](https://old.shuge.org/ebook/er-ke-pai-an-jing-qi/) · 未曾 · 2 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/1636357addc51323) |
@@ -553,7 +589,7 @@
 | **English** | [二刻拍案惊奇](https://old.shuge.org/ebook/er-ke-pai-an-jing-qi/) · 未曾 · 2 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/1636357addc51323) |
 | **Français** | [二刻拍案惊奇](https://old.shuge.org/ebook/er-ke-pai-an-jing-qi/) · 未曾 · 2 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/1636357addc51323) |
 
-| 62 | README |
+| 66 | README |
 | --- | --- |
 | **简体中文** | [九马图卷](https://www.shuge.org/view/jiu_ma_tu_juan/) · 未曾 · 2 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/25fc750c3cc92e4d) |
 | **繁體中文** | [九马图卷](https://www.shuge.org/view/jiu_ma_tu_juan/) · 未曾 · 2 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/25fc750c3cc92e4d) |
@@ -562,7 +598,7 @@
 | **English** | [九马图卷](https://www.shuge.org/view/jiu_ma_tu_juan/) · 未曾 · 2 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/25fc750c3cc92e4d) |
 | **Français** | [九马图卷](https://www.shuge.org/view/jiu_ma_tu_juan/) · 未曾 · 2 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/25fc750c3cc92e4d) |
 
-| 63 | README |
+| 67 | README |
 | --- | --- |
 | **简体中文** | [重校韩夫人题红记](https://old.shuge.org/ebook/ti-hong-ji/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/fdea0d48f276b861) |
 | **繁體中文** | [重校韩夫人题红记](https://old.shuge.org/ebook/ti-hong-ji/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/fdea0d48f276b861) |
@@ -571,7 +607,7 @@
 | **English** | [重校韩夫人题红记](https://old.shuge.org/ebook/ti-hong-ji/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/fdea0d48f276b861) |
 | **Français** | [重校韩夫人题红记](https://old.shuge.org/ebook/ti-hong-ji/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/fdea0d48f276b861) |
 
-| 64 | README |
+| 68 | README |
 | --- | --- |
 | **简体中文** | [重订出像附释标注琵琶记](https://old.shuge.org/ebook/xin-ke-chong-ding-chu-xiang-fu-shi-biao-zhu-pi-pa-ji/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/ea1259eefc0ee5cc) |
 | **繁體中文** | [重订出像附释标注琵琶记](https://old.shuge.org/ebook/xin-ke-chong-ding-chu-xiang-fu-shi-biao-zhu-pi-pa-ji/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/ea1259eefc0ee5cc) |
@@ -580,7 +616,7 @@
 | **English** | [重订出像附释标注琵琶记](https://old.shuge.org/ebook/xin-ke-chong-ding-chu-xiang-fu-shi-biao-zhu-pi-pa-ji/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/ea1259eefc0ee5cc) |
 | **Français** | [重订出像附释标注琵琶记](https://old.shuge.org/ebook/xin-ke-chong-ding-chu-xiang-fu-shi-biao-zhu-pi-pa-ji/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/ea1259eefc0ee5cc) |
 
-| 65 | README |
+| 69 | README |
 | --- | --- |
 | **简体中文** | [喻世明言](https://old.shuge.org/ebook/yu-shi-ming-yan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/db882a3bf8e41d3e) |
 | **繁體中文** | [喻世明言](https://old.shuge.org/ebook/yu-shi-ming-yan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/db882a3bf8e41d3e) |
@@ -589,7 +625,7 @@
 | **English** | [喻世明言](https://old.shuge.org/ebook/yu-shi-ming-yan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/db882a3bf8e41d3e) |
 | **Français** | [喻世明言](https://old.shuge.org/ebook/yu-shi-ming-yan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/db882a3bf8e41d3e) |
 
-| 66 | README |
+| 70 | README |
 | --- | --- |
 | **简体中文** | [一个澳大利亚人在中国](https://old.shuge.org/ebook/an-australian-in-china/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/c17c5b82d3c42c69) |
 | **繁體中文** | [一个澳大利亚人在中国](https://old.shuge.org/ebook/an-australian-in-china/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/c17c5b82d3c42c69) |
@@ -598,7 +634,7 @@
 | **English** | [一个澳大利亚人在中国](https://old.shuge.org/ebook/an-australian-in-china/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/c17c5b82d3c42c69) |
 | **Français** | [一个澳大利亚人在中国](https://old.shuge.org/ebook/an-australian-in-china/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/c17c5b82d3c42c69) |
 
-| 67 | README |
+| 71 | README |
 | --- | --- |
 | **简体中文** | [石鼓砚拓本](https://old.shuge.org/ebook/shi-gu-yan-tuo-ben/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/92053dced3bcf34c) |
 | **繁體中文** | [石鼓砚拓本](https://old.shuge.org/ebook/shi-gu-yan-tuo-ben/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/92053dced3bcf34c) |
@@ -607,7 +643,7 @@
 | **English** | [石鼓砚拓本](https://old.shuge.org/ebook/shi-gu-yan-tuo-ben/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/92053dced3bcf34c) |
 | **Français** | [石鼓砚拓本](https://old.shuge.org/ebook/shi-gu-yan-tuo-ben/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/92053dced3bcf34c) |
 
-| 68 | README |
+| 72 | README |
 | --- | --- |
 | **简体中文** | [醒世恒言](https://old.shuge.org/ebook/xing-shi-heng-yan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d9c1dd6453bc0277) |
 | **繁體中文** | [醒世恒言](https://old.shuge.org/ebook/xing-shi-heng-yan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d9c1dd6453bc0277) |
@@ -616,7 +652,7 @@
 | **English** | [醒世恒言](https://old.shuge.org/ebook/xing-shi-heng-yan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d9c1dd6453bc0277) |
 | **Français** | [醒世恒言](https://old.shuge.org/ebook/xing-shi-heng-yan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d9c1dd6453bc0277) |
 
-| 69 | README |
+| 73 | README |
 | --- | --- |
 | **简体中文** | [镌像古本西游证道书](https://www.shuge.org/view/juan_xiang_gu_ben_xi_you_zheng_dao_shu/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/f61633f6920d39f1) |
 | **繁體中文** | [镌像古本西游证道书](https://www.shuge.org/view/juan_xiang_gu_ben_xi_you_zheng_dao_shu/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/f61633f6920d39f1) |
@@ -625,7 +661,7 @@
 | **English** | [镌像古本西游证道书](https://www.shuge.org/view/juan_xiang_gu_ben_xi_you_zheng_dao_shu/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/f61633f6920d39f1) |
 | **Français** | [镌像古本西游证道书](https://www.shuge.org/view/juan_xiang_gu_ben_xi_you_zheng_dao_shu/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/f61633f6920d39f1) |
 
-| 70 | README |
+| 74 | README |
 | --- | --- |
 | **简体中文** | [新撰醋葫芦小说](https://old.shuge.org/ebook/xin-zhuan-cu-hu-lu-xiao-shuo/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/641ad7118cd8c4ec) |
 | **繁體中文** | [新撰醋葫芦小说](https://old.shuge.org/ebook/xin-zhuan-cu-hu-lu-xiao-shuo/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/641ad7118cd8c4ec) |
@@ -634,7 +670,7 @@
 | **English** | [新撰醋葫芦小说](https://old.shuge.org/ebook/xin-zhuan-cu-hu-lu-xiao-shuo/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/641ad7118cd8c4ec) |
 | **Français** | [新撰醋葫芦小说](https://old.shuge.org/ebook/xin-zhuan-cu-hu-lu-xiao-shuo/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/641ad7118cd8c4ec) |
 
-| 71 | README |
+| 75 | README |
 | --- | --- |
 | **简体中文** | [今古奇观](https://old.shuge.org/ebook/jin-gu-qi-guan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9c2b3273aba2b58f) |
 | **繁體中文** | [今古奇观](https://old.shuge.org/ebook/jin-gu-qi-guan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9c2b3273aba2b58f) |
@@ -643,7 +679,7 @@
 | **English** | [今古奇观](https://old.shuge.org/ebook/jin-gu-qi-guan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9c2b3273aba2b58f) |
 | **Français** | [今古奇观](https://old.shuge.org/ebook/jin-gu-qi-guan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9c2b3273aba2b58f) |
 
-| 72 | README |
+| 76 | README |
 | --- | --- |
 | **简体中文** | [All men are brothers](https://old.shuge.org/ebook/all-men-are-brothers/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/b9d3dd7ba74ba997) |
 | **繁體中文** | [All men are brothers](https://old.shuge.org/ebook/all-men-are-brothers/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/b9d3dd7ba74ba997) |
@@ -652,7 +688,7 @@
 | **English** | [All men are brothers](https://old.shuge.org/ebook/all-men-are-brothers/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/b9d3dd7ba74ba997) |
 | **Français** | [All men are brothers](https://old.shuge.org/ebook/all-men-are-brothers/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/b9d3dd7ba74ba997) |
 
-| 73 | README |
+| 77 | README |
 | --- | --- |
 | **简体中文** | [樱华八十图](https://old.shuge.org/ebook/ying-hua-ba-shi-tu/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/683835f3be2b0b44) |
 | **繁體中文** | [樱华八十图](https://old.shuge.org/ebook/ying-hua-ba-shi-tu/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/683835f3be2b0b44) |
@@ -661,7 +697,7 @@
 | **English** | [樱华八十图](https://old.shuge.org/ebook/ying-hua-ba-shi-tu/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/683835f3be2b0b44) |
 | **Français** | [樱华八十图](https://old.shuge.org/ebook/ying-hua-ba-shi-tu/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/683835f3be2b0b44) |
 
-| 74 | README |
+| 78 | README |
 | --- | --- |
 | **简体中文** | [吴郡名贤图传赞](https://www.shuge.org/view/wu_jun_ming_xian_tu_zhuan_zan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/32a3845c1311591f) |
 | **繁體中文** | [吴郡名贤图传赞](https://www.shuge.org/view/wu_jun_ming_xian_tu_zhuan_zan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/32a3845c1311591f) |
@@ -670,7 +706,7 @@
 | **English** | [吴郡名贤图传赞](https://www.shuge.org/view/wu_jun_ming_xian_tu_zhuan_zan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/32a3845c1311591f) |
 | **Français** | [吴郡名贤图传赞](https://www.shuge.org/view/wu_jun_ming_xian_tu_zhuan_zan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/32a3845c1311591f) |
 
-| 75 | README |
+| 79 | README |
 | --- | --- |
 | **简体中文** | [神佛在中国](https://old.shuge.org/ebook/von-chinas-gottern/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/3815572016698b92) |
 | **繁體中文** | [神佛在中国](https://old.shuge.org/ebook/von-chinas-gottern/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/3815572016698b92) |
@@ -679,7 +715,7 @@
 | **English** | [神佛在中国](https://old.shuge.org/ebook/von-chinas-gottern/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/3815572016698b92) |
 | **Français** | [神佛在中国](https://old.shuge.org/ebook/von-chinas-gottern/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/3815572016698b92) |
 
-| 76 | README |
+| 80 | README |
 | --- | --- |
 | **简体中文** | [四种争奇](https://old.shuge.org/ebook/si-zhong-zheng-qi/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/10f97c16cb1331b2) |
 | **繁體中文** | [四种争奇](https://old.shuge.org/ebook/si-zhong-zheng-qi/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/10f97c16cb1331b2) |
@@ -688,7 +724,7 @@
 | **English** | [四种争奇](https://old.shuge.org/ebook/si-zhong-zheng-qi/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/10f97c16cb1331b2) |
 | **Français** | [四种争奇](https://old.shuge.org/ebook/si-zhong-zheng-qi/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/10f97c16cb1331b2) |
 
-| 77 | README |
+| 81 | README |
 | --- | --- |
 | **简体中文** | [狐媚丛谈](https://www.shuge.org/view/hu_mei_cong_tan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/b09ea0ac8cf782da) |
 | **繁體中文** | [狐媚丛谈](https://www.shuge.org/view/hu_mei_cong_tan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/b09ea0ac8cf782da) |
@@ -697,7 +733,7 @@
 | **English** | [狐媚丛谈](https://www.shuge.org/view/hu_mei_cong_tan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/b09ea0ac8cf782da) |
 | **Français** | [狐媚丛谈](https://www.shuge.org/view/hu_mei_cong_tan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/b09ea0ac8cf782da) |
 
-| 78 | README |
+| 82 | README |
 | --- | --- |
 | **简体中文** | [明宣宗行乐图卷](https://old.shuge.org/ebook/ming-xuan-zong-xing-le-tu-juan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d4e5895311c0c411) |
 | **繁體中文** | [明宣宗行乐图卷](https://old.shuge.org/ebook/ming-xuan-zong-xing-le-tu-juan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d4e5895311c0c411) |
@@ -706,7 +742,7 @@
 | **English** | [明宣宗行乐图卷](https://old.shuge.org/ebook/ming-xuan-zong-xing-le-tu-juan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d4e5895311c0c411) |
 | **Français** | [明宣宗行乐图卷](https://old.shuge.org/ebook/ming-xuan-zong-xing-le-tu-juan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d4e5895311c0c411) |
 
-| 79 | README |
+| 83 | README |
 | --- | --- |
 | **简体中文** | [新镌全像一见赏心编](https://old.shuge.org/ebook/yi-jian-shang-xin-bian/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/dfefc46a9aedf11e) |
 | **繁體中文** | [新镌全像一见赏心编](https://old.shuge.org/ebook/yi-jian-shang-xin-bian/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/dfefc46a9aedf11e) |
@@ -715,7 +751,7 @@
 | **English** | [新镌全像一见赏心编](https://old.shuge.org/ebook/yi-jian-shang-xin-bian/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/dfefc46a9aedf11e) |
 | **Français** | [新镌全像一见赏心编](https://old.shuge.org/ebook/yi-jian-shang-xin-bian/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/dfefc46a9aedf11e) |
 
-| 80 | README |
+| 84 | README |
 | --- | --- |
 | **简体中文** | [新镌批评绣像玉娇梨小传](https://old.shuge.org/ebook/yu-jiao-li/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/8134129743e0b879) |
 | **繁體中文** | [新镌批评绣像玉娇梨小传](https://old.shuge.org/ebook/yu-jiao-li/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/8134129743e0b879) |
@@ -724,7 +760,7 @@
 | **English** | [新镌批评绣像玉娇梨小传](https://old.shuge.org/ebook/yu-jiao-li/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/8134129743e0b879) |
 | **Français** | [新镌批评绣像玉娇梨小传](https://old.shuge.org/ebook/yu-jiao-li/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/8134129743e0b879) |
 
-| 81 | README |
+| 85 | README |
 | --- | --- |
 | **简体中文** | [贯华堂第六才子书](https://old.shuge.org/ebook/guan-hua-tang-di-liu-cai-zi-shu/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/0d553a3b7c0c22a9) |
 | **繁體中文** | [贯华堂第六才子书](https://old.shuge.org/ebook/guan-hua-tang-di-liu-cai-zi-shu/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/0d553a3b7c0c22a9) |
@@ -733,7 +769,7 @@
 | **English** | [贯华堂第六才子书](https://old.shuge.org/ebook/guan-hua-tang-di-liu-cai-zi-shu/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/0d553a3b7c0c22a9) |
 | **Français** | [贯华堂第六才子书](https://old.shuge.org/ebook/guan-hua-tang-di-liu-cai-zi-shu/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/0d553a3b7c0c22a9) |
 
-| 82 | README |
+| 86 | README |
 | --- | --- |
 | **简体中文** | [新编剿闯小说](https://old.shuge.org/ebook/xin-bian-jiao-chuang-xiao-shuo/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/57c6154360030599) |
 | **繁體中文** | [新编剿闯小说](https://old.shuge.org/ebook/xin-bian-jiao-chuang-xiao-shuo/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/57c6154360030599) |
@@ -742,7 +778,7 @@
 | **English** | [新编剿闯小说](https://old.shuge.org/ebook/xin-bian-jiao-chuang-xiao-shuo/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/57c6154360030599) |
 | **Français** | [新编剿闯小说](https://old.shuge.org/ebook/xin-bian-jiao-chuang-xiao-shuo/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/57c6154360030599) |
 
-| 83 | README |
+| 87 | README |
 | --- | --- |
 | **简体中文** | [摘锦奇音](https://old.shuge.org/ebook/zhai-jin-qi-yin/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/db69c8336b52df18) |
 | **繁體中文** | [摘锦奇音](https://old.shuge.org/ebook/zhai-jin-qi-yin/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/db69c8336b52df18) |
@@ -751,7 +787,7 @@
 | **English** | [摘锦奇音](https://old.shuge.org/ebook/zhai-jin-qi-yin/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/db69c8336b52df18) |
 | **Français** | [摘锦奇音](https://old.shuge.org/ebook/zhai-jin-qi-yin/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/db69c8336b52df18) |
 
-| 84 | README |
+| 88 | README |
 | --- | --- |
 | **简体中文** | [科罗曼德海岸植物图谱](https://old.shuge.org/ebook/plants-of-the-coast-of-coromande/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/cf9134d5cc09916c) |
 | **繁體中文** | [科罗曼德海岸植物图谱](https://old.shuge.org/ebook/plants-of-the-coast-of-coromande/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/cf9134d5cc09916c) |
@@ -760,7 +796,7 @@
 | **English** | [科罗曼德海岸植物图谱](https://old.shuge.org/ebook/plants-of-the-coast-of-coromande/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/cf9134d5cc09916c) |
 | **Français** | [科罗曼德海岸植物图谱](https://old.shuge.org/ebook/plants-of-the-coast-of-coromande/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/cf9134d5cc09916c) |
 
-| 85 | README |
+| 89 | README |
 | --- | --- |
 | **简体中文** | [南巡盛典](https://www.shuge.org/view/nan_xun_sheng_dian/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/e740f8939faea0b6) |
 | **繁體中文** | [南巡盛典](https://www.shuge.org/view/nan_xun_sheng_dian/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/e740f8939faea0b6) |
@@ -769,7 +805,7 @@
 | **English** | [南巡盛典](https://www.shuge.org/view/nan_xun_sheng_dian/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/e740f8939faea0b6) |
 | **Français** | [南巡盛典](https://www.shuge.org/view/nan_xun_sheng_dian/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/e740f8939faea0b6) |
 
-| 86 | README |
+| 90 | README |
 | --- | --- |
 | **简体中文** | 第四轮逐件复核 |
 | **繁體中文** | 第四輪逐件復核 |
@@ -778,7 +814,7 @@
 | **English** | Fourth review |
 | **Français** | Quatrième vérification |
 
-| 87 | README |
+| 91 | README |
 | --- | --- |
 | **简体中文** | 2026-12-28 复核 1,055 件，10 套已有书目新增 129 件（116 张 JPEG、13 份 PDF）。累计核准 6,718 / 13,490 件（49.80%），1,970 套不变，仍有 6,772 件未开放。待核版本剩 895 件，一份相同图解转入重复项。28 个 ZIP 只查到中央目录，2 个 MP4 只有相关馆藏线索，均未开放。 |
 | **繁體中文** | 2026-12-28 復核 1,055 件，10 套既有書目新增 129 件（116 張 JPEG、13 份 PDF）。累計核准 6,718 / 13,490 件（49.80%），1,970 套不變，仍有 6,772 件未開放。待核版本剩 895 件，一份相同圖解轉入重複項。28 個 ZIP 僅查核中央目錄，2 個 MP4 只有相關館藏線索，均未開放。 |
@@ -787,7 +823,7 @@
 | **English** | On 2026-12-28 we checked 1,055 files and added 129 items (116 JPEGs and 13 PDFs) to 10 existing records. The total is 6,718 of 13,490 files (49.80%) across the same 1,970 records. Of the 6,772 remaining files, 895 await edition checks. One duplicate diagram moved to identical copies. Only the central directories of 28 ZIPs were checked. Two MP4s had collection references only. All 30 remain excluded. |
 | **Français** | Le 2026-12-28, sur 1 055 fichiers examinés, 129 (116 JPEG et 13 PDF) ont complété 10 notices existantes. Le bilan atteint 6 718 fichiers sur 13 490 (49,80 %) pour les mêmes 1 970 notices. Parmi les 6 772 fichiers exclus, 895 attendent une vérification de l’édition. Un schéma a été reclassé comme doublon. Seuls les répertoires centraux des 28 ZIP ont été contrôlés. Les 2 MP4 ne disposent que de références à une collection. Ces 30 fichiers restent exclus. |
 
-| 88 | README |
+| 92 | README |
 | --- | --- |
 | **简体中文** | 以北京时间计，items.review_batch 的 initial、catalog、supplement 于 2026-12-27 开放，recheck 于 2026-12-28 开放。跨类书目分计，全站去重。补充已有书目的原件不增加套数。 |
 | **繁體中文** | 以北京時間計，items.review_batch 的 initial、catalog、supplement 於 2026-12-27 開放，recheck 於 2026-12-28 開放。跨類書目分計，全站去重。補充既有書目的原件不增加套數。 |
@@ -796,7 +832,7 @@
 | **English** | In Beijing time, items.review_batch values initial, catalog and supplement correspond to 2026-12-27, and recheck to 2026-12-28. Each category includes all its records. The total counts each record and item once. Adding files to existing records leaves the record count unchanged. |
 | **Français** | Les lots initial, catalog et supplement du champ items.review_batch ont été publiés le 2026-12-27 et le lot recheck le 2026-12-28, heure de Pékin. Les notices communes à plusieurs catégories figurent dans chacune, mais une seule fois dans le total. Les ajouts aux notices existantes ne modifient pas leur nombre. |
 
-| 89 | README |
+| 93 | README |
 | --- | --- |
 | **简体中文** | 分类 · 套数 · 补充前件数 · 新增件数 · 涉及套数 · 当前件数 · 最近新增日期 |
 | **繁體中文** | 分類 · 套數 · 補充前件數 · 新增件數 · 涉及套數 · 目前件數 · 最近新增日期 |
@@ -805,7 +841,7 @@
 | **English** | Category · Records · Previous items · Added items · Records affected · Current items · Last addition |
 | **Français** | Catégorie · Notices · Fichiers avant ajout · Ajouts · Notices concernées · Fichiers actuels · Dernier ajout |
 
-| 90 | README |
+| 94 | README |
 | --- | --- |
 | **简体中文** | 古籍 · 1200 · 2554 · 11 · 5 · 2565 · 2026-12-28 |
 | **繁體中文** | 古籍 · 1200 · 2554 · 11 · 5 · 2565 · 2026-12-28 |
@@ -814,7 +850,7 @@
 | **English** | Rare books · 1200 · 2554 · 11 · 5 · 2565 · 2026-12-28 |
 | **Français** | Livres anciens · 1200 · 2554 · 11 · 5 · 2565 · 2026-12-28 |
 
-| 91 | README |
+| 95 | README |
 | --- | --- |
 | **简体中文** | 稿钞本 · 50 · 345 · 0 · 0 · 345 · 2026-12-27 |
 | **繁體中文** | 稿鈔本 · 50 · 345 · 0 · 0 · 345 · 2026-12-27 |
@@ -823,7 +859,7 @@
 | **English** | Manuscripts · 50 · 345 · 0 · 0 · 345 · 2026-12-27 |
 | **Français** | Manuscrits · 50 · 345 · 0 · 0 · 345 · 2026-12-27 |
 
-| 92 | README |
+| 96 | README |
 | --- | --- |
 | **简体中文** | 绘画 · 437 · 2303 · 31 · 3 · 2334 · 2026-12-28 |
 | **繁體中文** | 繪畫 · 437 · 2303 · 31 · 3 · 2334 · 2026-12-28 |
@@ -832,7 +868,7 @@
 | **English** | Paintings · 437 · 2303 · 31 · 3 · 2334 · 2026-12-28 |
 | **Français** | Peintures · 437 · 2303 · 31 · 3 · 2334 · 2026-12-28 |
 
-| 93 | README |
+| 97 | README |
 | --- | --- |
 | **简体中文** | 书法 · 143 · 229 · 1 · 1 · 230 · 2026-12-28 |
 | **繁體中文** | 書法 · 143 · 229 · 1 · 1 · 230 · 2026-12-28 |
@@ -841,7 +877,7 @@
 | **English** | Calligraphy · 143 · 229 · 1 · 1 · 230 · 2026-12-28 |
 | **Français** | Calligraphies · 143 · 229 · 1 · 1 · 230 · 2026-12-28 |
 
-| 94 | README |
+| 98 | README |
 | --- | --- |
 | **简体中文** | 碑拓 · 50 · 618 · 86 · 1 · 704 · 2026-12-28 |
 | **繁體中文** | 碑拓 · 50 · 618 · 86 · 1 · 704 · 2026-12-28 |
@@ -850,7 +886,7 @@
 | **English** | Rubbings · 50 · 618 · 86 · 1 · 704 · 2026-12-28 |
 | **Français** | Estampages · 50 · 618 · 86 · 1 · 704 · 2026-12-28 |
 
-| 95 | README |
+| 99 | README |
 | --- | --- |
 | **简体中文** | 舆图 · 14 · 293 · 0 · 0 · 293 · 2026-12-27 |
 | **繁體中文** | 輿圖 · 14 · 293 · 0 · 0 · 293 · 2026-12-27 |
@@ -859,7 +895,7 @@
 | **English** | Maps · 14 · 293 · 0 · 0 · 293 · 2026-12-27 |
 | **Français** | Cartes · 14 · 293 · 0 · 0 · 293 · 2026-12-27 |
 
-| 96 | README |
+| 100 | README |
 | --- | --- |
 | **简体中文** | 影像 · 88 · 280 · 0 · 0 · 280 · 2026-12-27 |
 | **繁體中文** | 影像 · 88 · 280 · 0 · 0 · 280 · 2026-12-27 |
@@ -868,7 +904,7 @@
 | **English** | Photographs · 88 · 280 · 0 · 0 · 280 · 2026-12-27 |
 | **Français** | Photographies · 88 · 280 · 0 · 0 · 280 · 2026-12-27 |
 
-| 97 | README |
+| 101 | README |
 | --- | --- |
 | **简体中文** | 全站 · 1970 · 6589 · 129 · 10 · 6718 · 2026-12-28 |
 | **繁體中文** | 全站 · 1970 · 6589 · 129 · 10 · 6718 · 2026-12-28 |
@@ -877,7 +913,7 @@
 | **English** | Total · 1970 · 6589 · 129 · 10 · 6718 · 2026-12-28 |
 | **Français** | Total · 1970 · 6589 · 129 · 10 · 6718 · 2026-12-28 |
 
-| 98 | README |
+| 102 | README |
 | --- | --- |
 | **简体中文** | 书格原页及撰稿人 · 新增件数 · 站内书目 |
 | **繁體中文** | 書格原頁及撰稿人 · 新增件數 · 站內書目 |
@@ -886,7 +922,7 @@
 | **English** | Original Shuge page and author · Added items · Catalogue |
 | **Français** | Notice de Shuge et auteur · Fichiers ajoutés · Catalogue |
 
-| 99 | README |
+| 103 | README |
 | --- | --- |
 | **简体中文** | [澄秋馆藏器拓](https://www.shuge.org/view/cheng_qiu_guan_cang_qi_ta/) · 未曾 · 86 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/12a95c58fb8772de) |
 | **繁體中文** | [澄秋馆藏器拓](https://www.shuge.org/view/cheng_qiu_guan_cang_qi_ta/) · 未曾 · 86 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/12a95c58fb8772de) |
@@ -895,7 +931,7 @@
 | **English** | [澄秋馆藏器拓](https://www.shuge.org/view/cheng_qiu_guan_cang_qi_ta/) · 未曾 · 86 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/12a95c58fb8772de) |
 | **Français** | [澄秋馆藏器拓](https://www.shuge.org/view/cheng_qiu_guan_cang_qi_ta/) · 未曾 · 86 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/12a95c58fb8772de) |
 
-| 100 | README |
+| 104 | README |
 | --- | --- |
 | **简体中文** | [乾隆南巡驻跸图](https://old.shuge.org/ebook/qian-long-nan-xun-zhu-bi-tu/) · 未曾 · 23 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/6ab79554107903b0) |
 | **繁體中文** | [乾隆南巡驻跸图](https://old.shuge.org/ebook/qian-long-nan-xun-zhu-bi-tu/) · 未曾 · 23 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/6ab79554107903b0) |
@@ -904,7 +940,7 @@
 | **English** | [乾隆南巡驻跸图](https://old.shuge.org/ebook/qian-long-nan-xun-zhu-bi-tu/) · 未曾 · 23 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/6ab79554107903b0) |
 | **Français** | [乾隆南巡驻跸图](https://old.shuge.org/ebook/qian-long-nan-xun-zhu-bi-tu/) · 未曾 · 23 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/6ab79554107903b0) |
 
-| 101 | README |
+| 105 | README |
 | --- | --- |
 | **简体中文** | [耕织图系列](https://old.shuge.org/ebook/geng-zhi-tu/) · 未曾 · 7 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/f346c4167df5412d) |
 | **繁體中文** | [耕织图系列](https://old.shuge.org/ebook/geng-zhi-tu/) · 未曾 · 7 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/f346c4167df5412d) |
@@ -913,7 +949,7 @@
 | **English** | [耕织图系列](https://old.shuge.org/ebook/geng-zhi-tu/) · 未曾 · 7 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/f346c4167df5412d) |
 | **Français** | [耕织图系列](https://old.shuge.org/ebook/geng-zhi-tu/) · 未曾 · 7 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/f346c4167df5412d) |
 
-| 102 | README |
+| 106 | README |
 | --- | --- |
 | **简体中文** | [自杭州行宫游西湖道里图说](https://old.shuge.org/ebook/zi-hangzhou-you-xihu/) · 未曾 · 5 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/62e27865894fccd1) |
 | **繁體中文** | [自杭州行宫游西湖道里图说](https://old.shuge.org/ebook/zi-hangzhou-you-xihu/) · 未曾 · 5 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/62e27865894fccd1) |
@@ -922,7 +958,7 @@
 | **English** | [自杭州行宫游西湖道里图说](https://old.shuge.org/ebook/zi-hangzhou-you-xihu/) · 未曾 · 5 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/62e27865894fccd1) |
 | **Français** | [自杭州行宫游西湖道里图说](https://old.shuge.org/ebook/zi-hangzhou-you-xihu/) · 未曾 · 5 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/62e27865894fccd1) |
 
-| 103 | README |
+| 107 | README |
 | --- | --- |
 | **简体中文** | [北京老地图系列](https://old.shuge.org/ebook/map-of-beijing/) · 未曾 · 2 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2391358f080bbabc) |
 | **繁體中文** | [北京老地图系列](https://old.shuge.org/ebook/map-of-beijing/) · 未曾 · 2 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2391358f080bbabc) |
@@ -931,7 +967,7 @@
 | **English** | [北京老地图系列](https://old.shuge.org/ebook/map-of-beijing/) · 未曾 · 2 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2391358f080bbabc) |
 | **Français** | [北京老地图系列](https://old.shuge.org/ebook/map-of-beijing/) · 未曾 · 2 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2391358f080bbabc) |
 
-| 104 | README |
+| 108 | README |
 | --- | --- |
 | **简体中文** | [合乐图卷](https://old.shuge.org/ebook/he-yue-tu-juan/) · 未曾 · 2 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2cd56af755f7d489) |
 | **繁體中文** | [合乐图卷](https://old.shuge.org/ebook/he-yue-tu-juan/) · 未曾 · 2 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2cd56af755f7d489) |
@@ -940,7 +976,7 @@
 | **English** | [合乐图卷](https://old.shuge.org/ebook/he-yue-tu-juan/) · 未曾 · 2 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2cd56af755f7d489) |
 | **Français** | [合乐图卷](https://old.shuge.org/ebook/he-yue-tu-juan/) · 未曾 · 2 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2cd56af755f7d489) |
 
-| 105 | README |
+| 109 | README |
 | --- | --- |
 | **简体中文** | [中国自然历史绘画](https://old.shuge.org/ebook/natural-history-of-china/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d0454720aab81f04) |
 | **繁體中文** | [中国自然历史绘画](https://old.shuge.org/ebook/natural-history-of-china/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d0454720aab81f04) |
@@ -949,7 +985,7 @@
 | **English** | [中国自然历史绘画](https://old.shuge.org/ebook/natural-history-of-china/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d0454720aab81f04) |
 | **Français** | [中国自然历史绘画](https://old.shuge.org/ebook/natural-history-of-china/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d0454720aab81f04) |
 
-| 106 | README |
+| 110 | README |
 | --- | --- |
 | **简体中文** | [新镌全像孙庞斗志演义](https://old.shuge.org/ebook/sun-pang-dou-zhi-yan-yi/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9f2c49adc90c742f) |
 | **繁體中文** | [新镌全像孙庞斗志演义](https://old.shuge.org/ebook/sun-pang-dou-zhi-yan-yi/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9f2c49adc90c742f) |
@@ -958,7 +994,7 @@
 | **English** | [新镌全像孙庞斗志演义](https://old.shuge.org/ebook/sun-pang-dou-zhi-yan-yi/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9f2c49adc90c742f) |
 | **Français** | [新镌全像孙庞斗志演义](https://old.shuge.org/ebook/sun-pang-dou-zhi-yan-yi/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9f2c49adc90c742f) |
 
-| 107 | README |
+| 111 | README |
 | --- | --- |
 | **简体中文** | [西湖志纂](https://www.shuge.org/view/xi_hu_zhi_zuan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/03720c21f0661c73) |
 | **繁體中文** | [西湖志纂](https://www.shuge.org/view/xi_hu_zhi_zuan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/03720c21f0661c73) |
@@ -967,7 +1003,7 @@
 | **English** | [西湖志纂](https://www.shuge.org/view/xi_hu_zhi_zuan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/03720c21f0661c73) |
 | **Français** | [西湖志纂](https://www.shuge.org/view/xi_hu_zhi_zuan/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/03720c21f0661c73) |
 
-| 108 | README |
+| 112 | README |
 | --- | --- |
 | **简体中文** | [龙门二十品](https://old.shuge.org/ebook/longmen-er-shi-pin/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/960405a63d3c0859) |
 | **繁體中文** | [龙门二十品](https://old.shuge.org/ebook/longmen-er-shi-pin/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/960405a63d3c0859) |
@@ -976,16 +1012,16 @@
 | **English** | [龙门二十品](https://old.shuge.org/ebook/longmen-er-shi-pin/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/960405a63d3c0859) |
 | **Français** | [龙门二十品](https://old.shuge.org/ebook/longmen-er-shi-pin/) · 未曾 · 1 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/960405a63d3c0859) |
 
-| 109 | README |
+| 113 | README |
 | --- | --- |
-| **简体中文** | [未开放资源](https://culture.yoyopop.net/guji/shuge/?info=restricted) · 每件只计一个主因。未公布或受限 361 件，未分类 1,568 件，其他未开放 4,645 件。后者细分如下。 |
-| **繁體中文** | [未開放資源](https://culture.yoyopop.net/guji/shuge/?info=restricted) · 每件只計一個主因。未公布或受限 361 件，未分類 1,568 件，其他未開放 4,645 件。後者細分如下。 |
-| **日本語** | [未公開資料](https://culture.yoyopop.net/guji/shuge/?info=restricted) · 主な理由を各ファイルに一つ割り当てました。未発表または制限付き 361 件、未分類 1,568 件、その他 4,645 件の内訳は次のとおりです。 |
-| **한국어** | [미공개 자료](https://culture.yoyopop.net/guji/shuge/?info=restricted) · 파일마다 주된 사유를 하나씩 집계했습니다. 미발표 또는 제한 361건, 미분류 1,568건, 그 외 미공개 4,645건입니다. 마지막 그룹의 세부 사유는 다음과 같습니다. |
-| **English** | [Files outside the public collection](https://culture.yoyopop.net/guji/shuge/?info=restricted) · Each file has one primary reason. Of these, 361 are withheld or restricted, 1,568 unclassified and 4,645 fall into the seven groups below. |
-| **Français** | [Ressources non ouvertes](https://culture.yoyopop.net/guji/shuge/?info=restricted) · Un motif principal est attribué à chaque fichier. On compte 361 fichiers non publiés ou restreints, 1 568 non classés et 4 645 autres répartis comme suit. |
+| **简体中文** | [未开放资源](https://culture.yoyopop.net/guji/shuge/?info=restricted) · 每件只计一个主因。未公布或受限 361 件，未分类 1,567 件，其他未开放 4,615 件。后者细分如下。 |
+| **繁體中文** | [未開放資源](https://culture.yoyopop.net/guji/shuge/?info=restricted) · 每件只計一個主因。未公布或受限 361 件，未分類 1,567 件，其他未開放 4,615 件。後者細分如下。 |
+| **日本語** | [未公開資料](https://culture.yoyopop.net/guji/shuge/?info=restricted) · 主な理由を各ファイルに一つ割り当てました。未発表または制限付き 361 件、未分類 1,567 件、その他 4,615 件の内訳は次のとおりです。 |
+| **한국어** | [미공개 자료](https://culture.yoyopop.net/guji/shuge/?info=restricted) · 파일마다 주된 사유를 하나씩 집계했습니다. 미발표 또는 제한 361건, 미분류 1,567건, 그 외 미공개 4,615건입니다. 마지막 그룹의 세부 사유는 다음과 같습니다. |
+| **English** | [Files outside the public collection](https://culture.yoyopop.net/guji/shuge/?info=restricted) · Each file has one primary reason. Of these, 361 are withheld or restricted, 1,567 unclassified and 4,615 fall into the seven groups below. |
+| **Français** | [Ressources non ouvertes](https://culture.yoyopop.net/guji/shuge/?info=restricted) · Un motif principal est attribué à chaque fichier. On compte 361 fichiers non publiés ou restreints, 1 567 non classés et 4 615 autres répartis comme suit. |
 
-| 110 | README |
+| 114 | README |
 | --- | --- |
 | **简体中文** | 原因 · 件数 · 核对建议 |
 | **繁體中文** | 原因 · 件數 · 核對建議 |
@@ -994,16 +1030,16 @@
 | **English** | Reason · Files · Next check |
 | **Français** | Motif · Fichiers · Vérification proposée |
 
-| 111 | README |
+| 115 | README |
 | --- | --- |
-| **简体中文** | 已有相关公开书目，文件或版本未核准 · 710 · 优先对照版本、卷次、图序、尺寸和大小（158 PDF、552 张图像） |
-| **繁體中文** | 已有相關公開書目，檔案或版本未核准 · 710 · 優先對照版本、卷次、圖序、尺寸和大小（158 PDF、552 張影像） |
-| **日本語** | 関連書誌あり、版や資料の照合待ち · 710 · 版、巻、画像順、寸法、容量を優先照合（PDF 158 件、画像 552 件） |
-| **한국어** | 관련 서지가 있으나 파일 또는 판본 미승인 · 710 · 판본, 권차, 이미지 순서, 규격 및 용량 우선 대조(PDF 158건, 이미지 552건) |
-| **English** | Related record, file or edition pending · 710 · Prioritize edition, volume, image order, dimensions and size (158 PDFs and 552 images) |
-| **Français** | Notice associée, fichier ou édition en attente · 710 · Comparer en priorité édition, volume, ordre, dimensions et taille (158 PDF et 552 images) |
+| **简体中文** | 已有相关公开书目，文件或版本未核准 · 706 · 优先对照版本、卷次、图序、尺寸和大小（154 PDF、552 张图像） |
+| **繁體中文** | 已有相關公開書目，檔案或版本未核准 · 706 · 優先對照版本、卷次、圖序、尺寸和大小（154 PDF、552 張影像） |
+| **日本語** | 関連書誌あり、版や資料の照合待ち · 706 · 版、巻、画像順、寸法、容量を優先照合（PDF 154 件、画像 552 件） |
+| **한국어** | 관련 서지가 있으나 파일 또는 판본 미승인 · 706 · 판본, 권차, 이미지 순서, 규격 및 용량 우선 대조(PDF 154건, 이미지 552건) |
+| **English** | Related record, file or edition pending · 706 · Prioritize edition, volume, image order, dimensions and size (154 PDFs and 552 images) |
+| **Français** | Notice associée, fichier ou édition en attente · 706 · Comparer en priorité édition, volume, ordre, dimensions et taille (154 PDF et 552 images) |
 
-| 112 | README |
+| 116 | README |
 | --- | --- |
 | **简体中文** | 压缩包或视频 · 30 · 逐个核查 28 个 ZIP 的内容与 2 个 MP4 的来源和权利 |
 | **繁體中文** | 壓縮檔或影片 · 30 · 逐一核查 28 個 ZIP 的內容與 2 個 MP4 的來源和權利 |
@@ -1012,16 +1048,16 @@
 | **English** | Archives and video · 30 · Inspect 28 ZIP contents and check provenance and rights for 2 MP4s |
 | **Français** | Archives et vidéos · 30 · Examiner le contenu des 28 ZIP et vérifier la provenance et les droits des 2 MP4 |
 
-| 113 | README |
+| 117 | README |
 | --- | --- |
-| **简体中文** | 与未发布目录同名 · 1,375 · 比对版次和馆藏，确认是否同一版本及是否已公布 |
-| **繁體中文** | 與未發布目錄同名 · 1,375 · 比對版次和館藏，確認是否同一版本及是否已公布 |
-| **日本語** | 未発表目録と同名 · 1,375 · 版と所蔵先を照合し公開状況を確認 |
-| **한국어** | 미발표 목록과 같은 제목 · 1,375 · 판본과 소장처를 대조해 공개 여부 확인 |
-| **English** | Same title as an unpublished entry · 1,375 · Verify edition, holding institution and publication status |
-| **Français** | Titre identique à une notice inédite · 1 375 · Comparer éditions et collections puis vérifier la publication |
+| **简体中文** | 与未发布目录同名 · 1,349 · 比对版次和馆藏，确认是否同一版本及是否已公布 |
+| **繁體中文** | 與未發布目錄同名 · 1,349 · 比對版次和館藏，確認是否同一版本及是否已公布 |
+| **日本語** | 未発表目録と同名 · 1,349 · 版と所蔵先を照合し公開状況を確認 |
+| **한국어** | 미발표 목록과 같은 제목 · 1,349 · 판본과 소장처를 대조해 공개 여부 확인 |
+| **English** | Same title as an unpublished entry · 1,349 · Verify edition, holding institution and publication status |
+| **Français** | Titre identique à une notice inédite · 1 349 · Comparer éditions et collections puis vérifier la publication |
 
-| 114 | README |
+| 118 | README |
 | --- | --- |
 | **简体中文** | 伯克利拓片 · 1,415 · 逐幅核对馆藏号、公布证据和使用条件 |
 | **繁體中文** | 伯克利拓片 · 1,415 · 逐幅核對館藏號、公布證據和使用條件 |
@@ -1030,7 +1066,7 @@
 | **English** | Berkeley rubbings · 1,415 · Check each accession number, publication evidence and terms |
 | **Français** | Estampages de Berkeley · 1 415 · Vérifier cote, preuve de publication et conditions pour chaque image |
 
-| 115 | README |
+| 119 | README |
 | --- | --- |
 | **简体中文** | 黑白及手机衍生版 · 1,046 · 只在来源与权限明确时单列辅助版本 |
 | **繁體中文** | 黑白及手機衍生版 · 1,046 · 僅在來源與權限明確時單列輔助版本 |
@@ -1039,7 +1075,7 @@
 | **English** | Monochrome and mobile derivatives · 1,046 · Identify separately only when provenance and permissions are clear |
 | **Français** | Dérivés monochromes ou mobiles · 1 046 · Les distinguer si la provenance et les droits sont établis |
 
-| 116 | README |
+| 120 | README |
 | --- | --- |
 | **简体中文** | 重复原件 · 33 · 关联现有记录，避免重计 |
 | **繁體中文** | 重複原件 · 33 · 關聯現有記錄，避免重計 |
@@ -1048,7 +1084,7 @@
 | **English** | Identical copies · 33 · Link to existing records without double counting |
 | **Français** | Copies identiques · 33 · Relier aux notices existantes sans double compte |
 
-| 117 | README |
+| 121 | README |
 | --- | --- |
 | **简体中文** | 系统、索引及说明文件 · 36 · 保留为管理资料 |
 | **繁體中文** | 系統、索引及說明檔案 · 36 · 保留為管理資料 |
@@ -1057,7 +1093,7 @@
 | **English** | System, index and documentation files · 36 · Retain for administration |
 | **Français** | Fichiers système, index et documentation · 36 · Conserver à des fins administratives |
 
-| 118 | README |
+| 122 | README |
 | --- | --- |
 | **简体中文** | 候选数量不代表已获准开放。未开放部分只发布汇总，不提供逐件清单或下载链接。 |
 | **繁體中文** | 候選數量不代表已獲准開放。未開放部分只發布彙總，不提供逐件清單或下載連結。 |
@@ -1066,7 +1102,7 @@
 | **English** | Candidates still need approval. Only aggregate figures are provided for these files. Individual records and downloads are excluded. |
 | **Français** | Ces candidats restent à valider. Seuls des totaux sont publiés, sans liste individuelle ni lien de téléchargement. |
 
-| 119 | README |
+| 123 | README |
 | --- | --- |
 | **简体中文** | 使用 |
 | **繁體中文** | 使用 |
@@ -1075,7 +1111,7 @@
 | **English** | Getting started |
 | **Français** | Utilisation |
 
-| 120 | README |
+| 124 | README |
 | --- | --- |
 | **简体中文** | 资料可直接从 [books.jsonl](../../data/books.jsonl) 读取，每行一笔 UTF-8 JSON。Python 3.9 以上，仅使用标准库。以下指令在项目根目录执行，无须网络、账号或生产数据库。 |
 | **繁體中文** | 資料可直接從 [books.jsonl](../../data/books.jsonl) 讀取，每行一筆 UTF-8 JSON。Python 3.9 以上，僅使用標準函式庫。以下指令在專案根目錄執行，無須網路、帳號或生產資料庫。 |
@@ -1091,7 +1127,7 @@ python3 scripts/explorer.py
 python3 -m unittest discover -s tests
 ```
 
-| 122 | README |
+| 126 | README |
 | --- | --- |
 | **简体中文** | 也可执行 `make build`。双击 `dist/index.html` 即可离线搜寻、比较版本。只有主动点选来源或阅读链接才需联网。电子表格用户可开启 `dist/bibliography.csv`，导入时将标识符指定为文字，以保留开头的零。使用 SQLite 的读者可开启 `dist/guji.sqlite3`。 |
 | **繁體中文** | 也可執行 `make build`。雙擊 `dist/index.html` 即可離線搜尋、比較版本。只有主動點選來源或閱讀連結才需連網。試算表用戶可開啟 `dist/bibliography.csv`，匯入時將識別碼指定為文字，以保留開頭的零。使用 SQLite 的讀者可開啟 `dist/guji.sqlite3`。 |
@@ -1100,7 +1136,7 @@ python3 -m unittest discover -s tests
 | **English** | Alternatively run `make build`. Double-click `dist/index.html` to search and compare editions offline. Only source and reading links need a connection. Import `dist/bibliography.csv` with IDs set to text to keep leading zeros, or open `dist/guji.sqlite3` with SQLite. |
 | **Français** | Vous pouvez aussi lancer `make build`. Ouvrez `dist/index.html` par un double clic pour chercher et comparer les éditions hors ligne. Seuls les liens vers les sources ou la lecture nécessitent une connexion. Pour conserver les zéros initiaux, importez les identifiants de `dist/bibliography.csv` comme texte dans votre tableur. Avec SQLite, ouvrez `dist/guji.sqlite3`. |
 
-| 123 | README |
+| 127 | README |
 | --- | --- |
 | **简体中文** | 查询同书的不同制作地 |
 | **繁體中文** | 查詢同書的不同製作地 |
@@ -1116,7 +1152,7 @@ WHERE b.source_title='毛诗品物图考'
 ORDER BY p.country;
 ```
 
-| 125 | README |
+| 129 | README |
 | --- | --- |
 | **简体中文** | 以件为单位统计格式和容量 |
 | **繁體中文** | 以件為單位統計格式和容量 |
@@ -1130,7 +1166,7 @@ SELECT format, count(*) AS files, sum(bytes) AS total_bytes
 FROM items GROUP BY format;
 ```
 
-| 127 | README |
+| 131 | README |
 | --- | --- |
 | **简体中文** | 查核与勘误 |
 | **繁體中文** | 查核與勘誤 |
@@ -1139,7 +1175,7 @@ FROM items GROUP BY format;
 | **English** | Verification and corrections |
 | **Français** | Vérification et corrections |
 
-| 128 | README |
+| 132 | README |
 | --- | --- |
 | **简体中文** | 原始目录和详情采同日公开页面快照。已核对每条来源网址与题名，逐套对照阅读平台，逐件检查核准索引、大小、修改时间和文件格式签名。未对原件逐页验证，文件头检查不能证明整件完整或全书无缺。来源撤下或权利异动时，请以目前馆藏及阅读平台为准。 |
 | **繁體中文** | 原始目錄和詳情採同日公開頁面快照。已核對每條來源網址與題名，逐套對照閱讀平台，逐件檢查核准索引、大小、修改時間和檔案格式簽名。未對原件逐頁驗證，檔案頭檢查不能證明整件完整或全書無缺。來源撤下或權利異動時，請以目前館藏及閱讀平台為準。 |
@@ -1148,7 +1184,7 @@ FROM items GROUP BY format;
 | **English** | We captured the public listings and detail pages on the same day, checked every source URL and title, matched sets to the reader and checked each file against the approved index, size, modification time and format signature. We did not inspect every page. A matching header cannot establish file integrity or completeness of a volume. For withdrawals or rights changes consult the current holding institution and reader. |
 | **Français** | Les listes et fiches publiques ont été enregistrées le même jour. Nous avons vérifié chaque URL et titre, comparé chaque ensemble au site de lecture et contrôlé pour chaque fichier l’index autorisé, la taille, la date de modification et la signature du format. Nous n’avons pas examiné chaque page. Un en-tête conforme ne garantit ni l’intégrité du fichier ni la présence de tous les feuillets. En cas de retrait ou de modification des droits, consultez les informations actuelles du dépositaire et du site de lecture. |
 
-| 129 | README |
+| 133 | README |
 | --- | --- |
 | **简体中文** | 请用书目 ID、字段、修正值及可查来源提出勘误。不要在议题或提交中上传原件、账号资料、内网络径、下载凭证或未公开资料。 |
 | **繁體中文** | 請用書目 ID、欄位、修正值及可查來源提出勘誤。不要在議題或提交中上傳原件、帳號資料、內網路徑、下載憑證或未公開資料。 |
@@ -1157,7 +1193,7 @@ FROM items GROUP BY format;
 | **English** | Report the record ID, field, proposed value and verifiable source. Keep originals, account details, internal paths, download credentials and unpublished material out of issues and commits. |
 | **Français** | Indiquez l’identifiant de la notice, le champ, la valeur proposée et une source vérifiable. Ne joignez aux signalements et commits ni originaux, ni données de compte, ni chemins internes, ni secrets de téléchargement, ni documents inédits. |
 
-| 130 | README |
+| 134 | README |
 | --- | --- |
 | **简体中文** | 授权 |
 | **繁體中文** | 授權 |
@@ -1166,7 +1202,7 @@ FROM items GROUP BY format;
 | **English** | Licensing |
 | **Français** | Licences |
 
-| 131 | README |
+| 135 | README |
 | --- | --- |
 | **简体中文** | 数据整理采 [CC BY 4.0](../i18n/zh-Hans/RIGHTS.md)，代码及其文档采 [MIT](../../LICENSE)。数据集不包含影像、古籍原件或完整网页，不代表任何馆藏机构授权转载原件。项目由悠游泡泡整理，与书格各自独立运作。 |
 | **繁體中文** | 資料整理採 [CC BY 4.0](../../data/LICENSE.md)，程式碼及其文件採 [MIT](../../LICENSE)。資料集不包含影像、古籍原件或完整網頁，不代表任何館藏機構授權轉載原件。專案由悠遊泡泡整理，與書格各自獨立運作。 |
@@ -1175,7 +1211,7 @@ FROM items GROUP BY format;
 | **English** | [CC BY 4.0](../i18n/en/RIGHTS.md) covers the compilation. [MIT](../../LICENSE) covers code and its documentation. No images, originals or complete web pages are included. This release conveys no institutional permission to republish originals. YoyoPop maintains the project independently of Shuge. |
 | **Français** | La compilation relève de [CC BY 4.0](../i18n/fr/RIGHTS.md), le code et sa documentation de [MIT](../../LICENSE). Le jeu de données ne contient ni images, ni originaux, ni pages web intégrales. Il ne vaut pas autorisation de reproduire les originaux par les institutions qui les conservent. YoyoPop gère ce projet indépendamment de Shuge. |
 
-| 132 | README |
+| 136 | README |
 | --- | --- |
 | **简体中文** | 每周原件核对 |
 | **繁體中文** | 每週原件核對 |
@@ -1184,7 +1220,7 @@ FROM items GROUP BY format;
 | **English** | Weekly check of originals |
 | **Français** | Vérification hebdomadaire des originaux |
 
-| 133 | README |
+| 137 | README |
 | --- | --- |
 | **简体中文** | 每周一按北京时间核对已核准原件。snapshot.json 中的 nas_check 单独记录本次核对，不改变书目采集日期或首次开放日期。checked_on 为核对日期，verified 为文件大小和修改时间均符合核准记录的件数。changed 和 missing 分别列出发生变化和未找到的 items.id。核对不包括全文哈希或逐页鉴定。新增文件和替换版本须另行核准。 |
 | **繁體中文** | 每週一按北京時間核對已核准原件。snapshot.json 中的 nas_check 單獨記錄本次核對，不改變書目採集日期或首次開放日期。checked_on 為核對日期，verified 為檔案大小和修改時間均符合核准記錄的件數。changed 和 missing 分別列出發生變化和未找到的 items.id。核對不包括全文雜湊或逐頁鑑定。新增檔案和替換版本須另行核准。 |

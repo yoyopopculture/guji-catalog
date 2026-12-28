@@ -42,3 +42,7 @@ Reconcile evidence for each item with the live index and report only aggregates 
 ## REQ-622　Round seven · Earlier editions and attachments
 
 The earlier cotton illustrations record has three separate groups for black rubbings, blue rubbings and rubbings with woodblock prints. The painted edition remains separate. A Naturalist in Western China gains 13 images of Wilson’s papers.
+
+## REQ-623　Round eight · Library copies and supplements
+
+Six titles gain 31 PDFs totalling 9,720 pages. The 25 Tianjin Library files for Gu Yi Cong Shu exclude Ji Jiu Pian, already catalogued separately. Each of the 100 images in the separate illustration volume matches an image in the text volumes.

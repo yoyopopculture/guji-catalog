@@ -63,12 +63,12 @@ class TestCatalogue(unittest.TestCase):
         self.assertEqual(row[3], "未曾")
         self.assertIn("問經堂印譜", {r[1] for r in c.search(self.db, "九百三十五方印")})
         data = json.loads((c.ROOT / "snapshot.json").read_text(encoding="utf-8"))["coverage"]
-        self.assertEqual(sum(data["restricted"]["other"].values()), 4645)
+        self.assertEqual(sum(data["restricted"]["other"].values()), 4615)
         self.assertEqual(self.db.execute(
             "SELECT count(*), count(DISTINCT book_id), count(review_evidence) "
             "FROM items WHERE review_batch='recheck'"
         ).fetchone(), (129, 10, 129))
-        self.assertEqual(data["restricted"]["other"]["version_pending"], 710)
+        self.assertEqual(data["restricted"]["other"]["version_pending"], 706)
         self.assertEqual(self.db.execute(
             "SELECT count(*), count(DISTINCT book_id), count(review_evidence) "
             "FROM items WHERE review_batch='versions'"
@@ -87,6 +87,10 @@ class TestCatalogue(unittest.TestCase):
             "SELECT book_id,format,count(*),count(DISTINCT group_id),count(review_evidence) "
             "FROM items WHERE review_batch='attachments' GROUP BY book_id,format ORDER BY book_id"
         ).fetchall(), [("82c8872ac28c62d1", "pdf", 3, 3, 3), ("d8c2ec1bf47d02e4", "jpeg", 13, 1, 13)])
+        self.assertEqual(self.db.execute(
+            "SELECT count(*),count(DISTINCT book_id),count(DISTINCT group_id),count(review_evidence) "
+            "FROM items WHERE review_batch='holdings' AND format='pdf'"
+        ).fetchone(), (31, 6, 6, 31))
         data["restricted"]["other"]["duplicate"] += 1
         with self.assertRaisesRegex(ValueError, "inventory balance"):
             c.check_coverage(self.db, data)

@@ -42,3 +42,7 @@ Comparer les justificatifs de chaque ajout avec l’index public et conserver le
 ## REQ-622　Septième examen · Éditions anciennes et annexes
 
 Les trois versions des illustrations du coton sont distinctes de la version peinte. On distingue les estampages noirs, les estampages bleus et les estampages avec gravures sur bois. Treize images des documents de Wilson complètent A Naturalist in Western China.
+
+## REQ-623　Huitième examen · Exemplaires et annexes
+
+Six titres gagnent 31 PDF, soit 9 720 pages. Les 25 fichiers de Gu Yi Cong Shu de la bibliothèque de Tianjin excluent Ji Jiu Pian, déjà catalogué séparément. Les 100 images du recueil illustré correspondent chacune à une image du texte.

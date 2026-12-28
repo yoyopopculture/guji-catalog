@@ -21,8 +21,8 @@
 | Entrées du catalogue | 2,246 | 774 sur 65 pages du nouveau site et 1 472 sur 165 pages de l’ancien, doublons compris |
 | Notices distinctes | 2,015 | Dédoublonnage par URL canonique. Les 774 nouvelles et 1 464 anciennes notices en ont 223 en commun |
 | Ensembles rapprochés | 1,971 | Au moins un fichier autorisé par ensemble. Les 44 autres notices ne contiennent que des métadonnées publiques |
-| Groupes de description | 2,175 | Par édition et caractéristiques de production, avec 2 180 mentions de provenance ou de publication |
-| Fichiers numériques | 6,916 | 3 909 PDF, 2 871 JPEG, 100 TIFF et 36 PNG |
+| Groupes de description | 2,181 | Par édition et caractéristiques de production, avec 2 186 mentions de provenance ou de publication |
+| Fichiers numériques | 6,947 | 3 940 PDF, 2 871 JPEG, 100 TIFF et 36 PNG |
 
 Un même titre peut désigner plusieurs notices. [《史記》](https://www.shuge.org/view/song_ben_shi_ji/) remonte aux Han occidentaux, mais l’édition décrite fut imprimée sous les Song du Sud, durant l’ère Qingyuan. [《毛詩品物圖考》](https://www.shuge.org/view/mao_shi_pin_wu_tu_kao/) distingue la Chine des Qing du Japon d’Edo. [《天龍山石窟》](https://www.shuge.org/view/tian_long_shan_shi_ku/) sépare la datation des grottes, celle des prises de vue et l’année de publication de l’album.
 
@@ -33,6 +33,14 @@ Un même titre peut désigner plusieurs notices. [《史記》](https://www.shug
 Les 2 015 notices publiques distinctes de Shuge sont incluses. Parmi elles, 1 971 (97,82 %) ont au moins un fichier approuvé et 44 se limitent à la notice. Sur 13 490 fichiers recensés, le cumul est passé de 1 034 (7,66 %) à 4 620 (34,25 %), puis à 6 589 (48,84 %). Le dénominateur comprend les dérivés et les fichiers système. Il ne mesure pas si les œuvres sont complètes.
 
 La deuxième étape a ajouté 3 586 fichiers. Sur 310 notices en attente, 309 ont été retenues (1 692 fichiers), auxquelles s’ajoutent 1 197 notices de l’ancien catalogue (1 875 fichiers) et 19 compléments aux notices initiales. La troisième a ajouté 1 969 fichiers (1 909 JPEG, 54 PDF, 6 TIFF) à 62 notices existantes, sans augmenter leur nombre. Sur 8 870 fichiers en attente, il en reste 6 901. Seules les métadonnées des fichiers approuvés sont diffusées.
+
+### Huitième examen · Exemplaires et annexes
+
+Six titres gagnent 31 PDF, soit 9 720 pages. Les 25 fichiers de Gu Yi Cong Shu de la bibliothèque de Tianjin excluent Ji Jiu Pian, déjà catalogué séparément. Les 100 images du recueil illustré correspondent chacune à une image du texte.
+
+[鸡峰普济方](https://www.shuge.org/view/ji_feng_pu_ji_fang/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/aca5f3ef5da71633) · [书集传](https://www.shuge.org/view/shu_ji_zhuan/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/385947f51b3dca87) · [新定九宫大成南北词宫谱](https://www.shuge.org/view/xin_ding_jiu_gong_da_cheng/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/86f743bcf7756855) · [精镌合刻三国水浒全传](https://old.shuge.org/ebook/he-ke-san-guo-shui-hu/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2b2e3f9fed4a3a1d) · [古逸丛书](https://www.shuge.org/view/gu_yi_cong_shu/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/a0514e1a97d4aeaf) · [南北宋志传通俗演义题评](https://old.shuge.org/ebook/nan-bei-song-zhi-zhuan-tong-su-yan-yi/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9cc0db11516a6834)
+
+[2026-12-28 13:30:00 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T13%3A30%3A00) · 31 PDF · `items.review_batch = 'holdings'`
 
 ### Septième examen · Éditions anciennes et annexes
 
@@ -152,13 +160,13 @@ Les lots initial, catalog et supplement du champ items.review_batch ont été pu
 | [西湖志纂](https://www.shuge.org/view/xi_hu_zhi_zuan/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/03720c21f0661c73) |
 | [龙门二十品](https://old.shuge.org/ebook/longmen-er-shi-pin/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/960405a63d3c0859) |
 
-[Ressources non ouvertes](https://culture.yoyopop.net/guji/shuge/?info=restricted) · Un motif principal est attribué à chaque fichier. On compte 361 fichiers non publiés ou restreints, 1 568 non classés et 4 645 autres répartis comme suit.
+[Ressources non ouvertes](https://culture.yoyopop.net/guji/shuge/?info=restricted) · Un motif principal est attribué à chaque fichier. On compte 361 fichiers non publiés ou restreints, 1 567 non classés et 4 615 autres répartis comme suit.
 
 | Motif | Fichiers | Vérification proposée |
 | --- | ---: | --- |
-| Notice associée, fichier ou édition en attente | 710 | Comparer en priorité édition, volume, ordre, dimensions et taille (158 PDF et 552 images) |
+| Notice associée, fichier ou édition en attente | 706 | Comparer en priorité édition, volume, ordre, dimensions et taille (154 PDF et 552 images) |
 | Archives et vidéos | 30 | Examiner le contenu des 28 ZIP et vérifier la provenance et les droits des 2 MP4 |
-| Titre identique à une notice inédite | 1 375 | Comparer éditions et collections puis vérifier la publication |
+| Titre identique à une notice inédite | 1 349 | Comparer éditions et collections puis vérifier la publication |
 | Estampages de Berkeley | 1 415 | Vérifier cote, preuve de publication et conditions pour chaque image |
 | Dérivés monochromes ou mobiles | 1 046 | Les distinguer si la provenance et les droits sont établis |
 | Copies identiques | 33 | Relier aux notices existantes sans double compte |

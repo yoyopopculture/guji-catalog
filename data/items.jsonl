@@ -138,6 +138,7 @@
 {"id":"0500d45158acea5c","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":4925128,"item_period":"待考","review_batch":"supplement"}
 {"id":"050c655137cb84fb","book_id":"f85a9e65df8fc3a3","group_id":"78b2bb6cfc849ee9","format":"pdf","bytes":1199950174,"item_period":"南宋紹熙年間（約）","review_batch":"catalog"}
 {"id":"050d495dff4c422e","book_id":"f02316bfe860010b","group_id":"bc2b92c700f638fd","format":"pdf","bytes":868918296,"item_period":"清康熙四十九年","review_batch":"catalog"}
+{"id":"050e540798d84f1b","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":25980465,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第17種。68 頁。"}
 {"id":"053599ca068596ad","book_id":"8f9e3fb5931a0afe","group_id":"e9dbdd68f9cccd0e","format":"jpeg","bytes":1478710,"item_period":"1905至1909年","review_batch":"sources","review_evidence":"中国国家图书馆藏上卷，上海同生照相馆，1909 年。92 幅顺序和尺寸与书格上卷对应，缩略灰度逐幅一致。World Digital Library，美国国会图书馆 2021668851，未提示已知限制。"}
 {"id":"0550f86f0f60f05b","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10029706,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"055e269c855b6ced","book_id":"91ecf301a1cdf7da","group_id":"78aceeec4ad13b2e","format":"pdf","bytes":968114873,"item_period":"清代","review_batch":"catalog"}
@@ -490,11 +491,13 @@
 {"id":"13641e6da3f0756e","book_id":"f27f5bf99f56c9f9","group_id":"205278595b6c3901","format":"pdf","bytes":60075315,"item_period":"明代","review_batch":"catalog"}
 {"id":"1366443529b6d8d0","book_id":"2874c3c4c8335065","group_id":"85d3d92ea1b2b463","format":"jpeg","bytes":2509119,"item_period":"清代","review_batch":"supplement"}
 {"id":"136c44f858667126","book_id":"0950bb02f256ab4c","group_id":"367fd9c10201a19d","format":"pdf","bytes":426284317,"item_period":"明崇禎時期","review_batch":"catalog"}
+{"id":"137c7dea35ee4fb5","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":21982469,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第6種。82 頁。"}
 {"id":"13819a4d2d4997ca","book_id":"b98e3d2467ad2570","group_id":"1e092176c77830b9","format":"pdf","bytes":203862098,"item_period":"待考","review_batch":"initial"}
 {"id":"13866200b55d65cf","book_id":"d4d3953caf688879","group_id":"d613213c846fb2f9","format":"pdf","bytes":170213813,"item_period":"12世紀","review_batch":"catalog"}
 {"id":"1398da227ad6c83a","book_id":"42cddf040f693fd5","group_id":"9718f548bf3d5f9b","format":"pdf","bytes":887087354,"item_period":"清代","review_batch":"catalog"}
 {"id":"13b1865bedf735ad","book_id":"d2ae633cc8af73bf","group_id":"cacf601fb9468e2a","format":"jpeg","bytes":2823431,"item_period":"清代","review_batch":"supplement"}
 {"id":"13bc360e37fdc7c0","book_id":"d4d2210e5c6c9664","group_id":"ea42f77a65e33cb5","format":"pdf","bytes":1452776026,"item_period":"清光緒二十八年","review_batch":"catalog"}
+{"id":"13bceeefa529fde8","book_id":"2b2e3f9fed4a3a1d","group_id":"8587695de7af89c5","format":"pdf","bytes":27274605,"item_period":"明崇禎年間","review_batch":"holdings","review_evidence":"書格所附香港中文大學圖書館藏本。《英雄譜》初刻殘本。書格著錄雄飛館，原件書籤作熊飛館。24 頁。"}
 {"id":"13bcfd5ce5e7dbc3","book_id":"faccb037839ee800","group_id":"9295af15d81ed783","format":"pdf","bytes":270799170,"item_period":"明萬曆四十八年","review_batch":"catalog"}
 {"id":"13d9c0b36a5b2b70","book_id":"efd4a00502fd1e79","group_id":"d2d9a36933b8ea59","format":"jpeg","bytes":37126118,"item_period":"江戶時代 · 約1646年","review_batch":"catalog"}
 {"id":"13db7a41bd0394fd","book_id":"d4d3953caf688879","group_id":"d613213c846fb2f9","format":"tiff","bytes":1319481220,"item_period":"12世紀","review_batch":"catalog"}
@@ -545,6 +548,7 @@
 {"id":"15824f5b6bdd73d0","book_id":"6dda72cc91ecf04b","group_id":"ac90837b6b68c6a2","format":"tiff","bytes":588225204,"item_period":"宋代","review_batch":"catalog"}
 {"id":"159e6e647cce9917","book_id":"d4d3953caf688879","group_id":"d613213c846fb2f9","format":"pdf","bytes":221767045,"item_period":"12世紀","review_batch":"catalog"}
 {"id":"15b14d880486f9cc","book_id":"11278f452046fa78","group_id":"39c95b708ab49974","format":"pdf","bytes":1090046819,"item_period":"明代","review_batch":"catalog"}
+{"id":"15b8899933730d4e","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":58401146,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第3種。193 頁。"}
 {"id":"15bb99f141356cdf","book_id":"dd29666f826d0a15","group_id":"3fb523f99fa13a51","format":"pdf","bytes":361246483,"item_period":"清雍正二年（1724）","review_batch":"initial"}
 {"id":"15bbe64e9496d01a","book_id":"7b0b848013458d02","group_id":"a84bd8f0fa651b13","format":"pdf","bytes":39631918,"item_period":"待考","review_batch":"catalog"}
 {"id":"15be63af96566d77","book_id":"6ab79554107903b0","group_id":"78a20a31ed751985","format":"jpeg","bytes":12872674,"item_period":"清代","review_batch":"recheck","review_evidence":"書格另附 23 幀高清圖。逐幀題名與次序相符，寬 8,031 至 8,248 像素，合計約 309 MiB。"}
@@ -751,6 +755,7 @@
 {"id":"1dbe8bf56c230778","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":2039341,"item_period":"待考","review_batch":"supplement"}
 {"id":"1dc00bcc773d0775","book_id":"a0c43dd29137b003","group_id":"7ff58ef3a1650658","format":"pdf","bytes":314167991,"item_period":"明代","review_batch":"catalog"}
 {"id":"1dd172fcc028f2d1","book_id":"8805be7df4948a77","group_id":"def25bd62f1615bb","format":"pdf","bytes":101390978,"item_period":"清代","review_batch":"catalog"}
+{"id":"1dd2a7a47484930a","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":84924379,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第4種。216 頁。"}
 {"id":"1dd2d5e8f5d1601c","book_id":"efaf1b92c0b8f497","group_id":"5352b71ac3645c09","format":"pdf","bytes":120673058,"item_period":"清代","review_batch":"initial"}
 {"id":"1dd2d641f0cd6190","book_id":"7860dbfe9c289814","group_id":"a6d211328e951b9f","format":"pdf","bytes":314476136,"item_period":"1911年、1913年","review_batch":"catalog"}
 {"id":"1dda491d45b6a982","book_id":"71b7d32fc2c9d33d","group_id":"711a367933086c08","format":"pdf","bytes":353015767,"item_period":"清康熙三十九年","review_batch":"catalog"}
@@ -888,6 +893,7 @@
 {"id":"22f66a095ee4b0ba","book_id":"86f743bcf7756855","group_id":"e02faf85b02947e5","format":"pdf","bytes":1050045920,"item_period":"清乾隆十一年（1746）","review_batch":"catalog"}
 {"id":"23001f51ee77c88a","book_id":"d9589dd5f0793601","group_id":"4099b79372bcb219","format":"jpeg","bytes":90141105,"item_period":"南宋","review_batch":"catalog"}
 {"id":"23043536287488f6","book_id":"9b4710876bf70373","group_id":"86c63a2975157967","format":"pdf","bytes":712514924,"item_period":"清代","review_batch":"catalog"}
+{"id":"23211a235740d6ee","book_id":"385947f51b3dca87","group_id":"2e2758e73c78de23","format":"pdf","bytes":1258642666,"item_period":"明正統十二年（1447）","review_batch":"holdings","review_evidence":"書格所附日本內閣文庫藏本。司禮監刊本，兩件分收卷一至三及卷四至六。卷四至六。324 頁。"}
 {"id":"23216a100924356a","book_id":"2f2cc29c8b9b8bdb","group_id":"48ea7e2d8e8d8947","format":"pdf","bytes":195630719,"item_period":"清代","review_batch":"initial"}
 {"id":"2329a47ce4576026","book_id":"9efc595f15514ce3","group_id":"2715ad38ebe37821","format":"jpeg","bytes":4874800,"item_period":"清光緒三十一年","review_batch":"supplement"}
 {"id":"232fb05192edb534","book_id":"6548c987802cb0a9","group_id":"db41df3425543ab4","format":"pdf","bytes":11591411,"item_period":"約1863至1923年","review_batch":"initial"}
@@ -938,6 +944,7 @@
 {"id":"24e0beb9a8df685e","book_id":"bc55ca664a7539d5","group_id":"9208c4949590097a","format":"pdf","bytes":1238887031,"item_period":"明代","review_batch":"initial"}
 {"id":"24e2da537dd26091","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":9570238,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"24fa236174f0b68d","book_id":"878fd64ee2985aff","group_id":"42444a52512a83cf","format":"jpeg","bytes":1575231,"item_period":"約1860至1871年","review_batch":"supplement"}
+{"id":"25039215b1e26cc2","book_id":"86f743bcf7756855","group_id":"b67193842d302341","format":"pdf","bytes":1694985270,"item_period":"清乾隆十一年（1746）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。八十一卷、閏一卷，缺卷二十九。3546 頁。"}
 {"id":"25062cdd41fed803","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10667012,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"2522844c34e87122","book_id":"878fd64ee2985aff","group_id":"42444a52512a83cf","format":"jpeg","bytes":2819148,"item_period":"約1860至1871年","review_batch":"supplement"}
 {"id":"25259673d2cc2fa1","book_id":"10d494a2b4395796","group_id":"fd5d0954a345a48a","format":"pdf","bytes":870079910,"item_period":"明萬曆十一年","review_batch":"initial"}
@@ -1062,6 +1069,7 @@
 {"id":"299fe62f60f15b21","book_id":"422ed997a3c94663","group_id":"d06e00520b4091d0","format":"pdf","bytes":911895699,"item_period":"明萬曆四十五年（1617）","review_batch":"catalog"}
 {"id":"29a3f3dd62f30464","book_id":"12a95c58fb8772de","group_id":"a98bc66c27214148","format":"jpeg","bytes":608278,"item_period":"民國十五年（1926）","review_batch":"recheck","review_evidence":"書格明列上冊全形拓 JPG。001 至 086 圖序連續，逐幅像素尺寸均與上冊 PDF 的對應圖像相符。"}
 {"id":"29a731d3eab17ad2","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10686628,"item_period":"明萬曆三十一年","review_batch":"catalog"}
+{"id":"29b470a256435722","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":16854560,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第10種。39 頁。"}
 {"id":"29c236d279000dc8","book_id":"f1865c82f191ed6b","group_id":"6aba5e63c9fc52a9","format":"pdf","bytes":438333458,"item_period":"待考","review_batch":"catalog"}
 {"id":"29ca0af2a12b5da8","book_id":"fb95a0380f4a1741","group_id":"e10f1fa607aa6e0c","format":"jpeg","bytes":3903588,"item_period":"清代","review_batch":"catalog"}
 {"id":"29caf6d183542c52","book_id":"f02316bfe860010b","group_id":"bc2b92c700f638fd","format":"pdf","bytes":974131370,"item_period":"清康熙四十九年","review_batch":"catalog"}
@@ -1168,6 +1176,7 @@
 {"id":"2d578f7432b24718","book_id":"d68f017bbf9f72ed","group_id":"266d749db109d128","format":"jpeg","bytes":2933651,"item_period":"民國","review_batch":"versions","review_evidence":"书格明列哈佛大学图书馆藏民国拓片七幅，格式与幅序齐全，另有故宫藏本。"}
 {"id":"2d5c42e49b040554","book_id":"28ab309368ecfb7a","group_id":"6e4f88299701f561","format":"pdf","bytes":258342690,"item_period":"明萬曆時期","review_batch":"catalog"}
 {"id":"2d5f94a29fa5e533","book_id":"758cffe9b9a429dd","group_id":"449cf040689f1877","format":"pdf","bytes":101677219,"item_period":"待考","review_batch":"catalog"}
+{"id":"2d6a592890fb7c04","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":49337183,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第20種。133 頁。"}
 {"id":"2d6e9026190b1e82","book_id":"28b17a3113703847","group_id":"832d8ff2dedc8fd7","format":"pdf","bytes":18880640,"item_period":"清代","review_batch":"supplement"}
 {"id":"2d711b14fce2d7fa","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":436098097,"item_period":"清康熙十二至三十一年","review_batch":"catalog"}
 {"id":"2d733cf31806b5db","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":65754700,"item_period":"民國","review_batch":"supplement"}
@@ -1205,6 +1214,7 @@
 {"id":"2ef1cc833419d2ce","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10687997,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"2efd9713e8bed2bf","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":316997991,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"2effd3e0043621a9","book_id":"fe3e930881b40753","group_id":"39c8cd4e85db3f20","format":"pdf","bytes":38084524,"item_period":"清代","review_batch":"catalog"}
+{"id":"2f0bef25bfddb7d3","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":7778676,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第25種。22 頁。"}
 {"id":"2f0f724de68ffa52","book_id":"a5510b5263a7e9e1","group_id":"f544b77d79c72888","format":"jpeg","bytes":2770621,"item_period":"清乾隆二十二年","review_batch":"versions","review_evidence":"原页另列 TIFF 分裁的 37 幅 JPEG，按 01 至 37 核对幅序、尺寸和合计容量。"}
 {"id":"2f1489600877752d","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":333839569,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"2f1d6b7b11eceafb","book_id":"349ac2e99c1e34e1","group_id":"23d4e37ea92e4db1","format":"pdf","bytes":1221051560,"item_period":"元代","review_batch":"initial"}
@@ -1255,6 +1265,7 @@
 {"id":"311bf6c04f663d2a","book_id":"7af4175d76145db3","group_id":"ae550791719a1f96","format":"pdf","bytes":66969262,"item_period":"清代","review_batch":"catalog"}
 {"id":"31390abee64b0e32","book_id":"6a53892d38f06af4","group_id":"a9c33f9ed852eef0","format":"pdf","bytes":867241851,"item_period":"清乾隆年間","review_batch":"sources","review_evidence":"书格原页另附天津图书馆普清本。四十七卷、目录二卷，1822 页，核对藏本和书格整理标记。与吉林馆藏版本分列。"}
 {"id":"313e4ffda3ebab4c","book_id":"6548c987802cb0a9","group_id":"db41df3425543ab4","format":"pdf","bytes":45983909,"item_period":"約1863至1923年","review_batch":"initial"}
+{"id":"313f09fd85e36a6f","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":6928733,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第24種。17 頁。"}
 {"id":"314b1a696de91317","book_id":"6ecd857cb13bb629","group_id":"ace2f1b06b85b8ed","format":"pdf","bytes":72600575,"item_period":"民國十三年（1924）","review_batch":"initial"}
 {"id":"314b517afdcfa560","book_id":"1cfee780da7b7813","group_id":"5eec5605f0b3d55f","format":"pdf","bytes":128954769,"item_period":"大正五年（1916）","review_batch":"initial"}
 {"id":"3162ac08f0fc74a2","book_id":"f94c475a4893b02e","group_id":"08f92bb8aaaeaa0f","format":"pdf","bytes":43669795,"item_period":"待考","review_batch":"catalog"}
@@ -2485,6 +2496,7 @@
 {"id":"5dc816b71f0a8895","book_id":"3a90f12ad3de4be8","group_id":"454563b9bba7df59","format":"pdf","bytes":542201901,"item_period":"明崇禎10年","review_batch":"catalog"}
 {"id":"5dcf9f16f6239a2b","book_id":"c0d165fe3cf0f0dd","group_id":"ae003d9012fb306c","format":"pdf","bytes":973128239,"item_period":"清乾隆","review_batch":"catalog"}
 {"id":"5dd37bb110e12827","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":3047013,"item_period":"約1949至1988年","review_batch":"catalog"}
+{"id":"5dd53c65215db548","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":318404084,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第8種。672 頁。"}
 {"id":"5ddc1826d06d350f","book_id":"de25428e7179e88a","group_id":"7627bf0de913df07","format":"pdf","bytes":674326045,"item_period":"清代","review_batch":"versions","review_evidence":"书格另列加拿大阿尔伯塔大学博物馆藏清内府彩绘零本，68 页。"}
 {"id":"5dddd3021209bfc0","book_id":"30b2edc5129a5963","group_id":"94152d04ac2ec501","format":"jpeg","bytes":4040178,"item_period":"清代","review_batch":"supplement"}
 {"id":"5df853bd3d29bbfe","book_id":"fa169e39bddbc557","group_id":"8bae6399258ccc28","format":"jpeg","bytes":35358399,"item_period":"南宋（1244）","review_batch":"catalog"}
@@ -2570,6 +2582,7 @@
 {"id":"60ba59816452ec7e","book_id":"810632174540a208","group_id":"fc82388dc17a9379","format":"pdf","bytes":1085351247,"item_period":"明嘉靖九年","review_batch":"catalog"}
 {"id":"60c7ff3e5259ba1f","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":24874008,"item_period":"待考","review_batch":"supplement"}
 {"id":"60cd68b109cf0448","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":49421433,"item_period":"民國","review_batch":"supplement"}
+{"id":"60d29deba5b9e994","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":42981511,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第1種。102 頁。"}
 {"id":"60f1c2ffc7aa3aa7","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":30688677,"item_period":"民國","review_batch":"supplement"}
 {"id":"60f40c6e7e0122c9","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":16912117,"item_period":"待考","review_batch":"supplement"}
 {"id":"610b094fd831491e","book_id":"95243b3360e6b99e","group_id":"07da4570184ea66a","format":"pdf","bytes":286771094,"item_period":"清嘉慶23年","review_batch":"catalog"}
@@ -2590,6 +2603,7 @@
 {"id":"6183d35cbc800ea7","book_id":"d928686e5358e796","group_id":"4c7eb171e015ad03","format":"jpeg","bytes":61124273,"item_period":"宋代","review_batch":"supplement"}
 {"id":"618541ca6e7b2a1e","book_id":"6aae2b4667e5443c","group_id":"2112fc803acadaac","format":"pdf","bytes":18412120,"item_period":"明治十七年（1884）","review_batch":"catalog"}
 {"id":"619108112d2f2136","book_id":"6ab79554107903b0","group_id":"78a20a31ed751985","format":"jpeg","bytes":14295061,"item_period":"清代","review_batch":"recheck","review_evidence":"書格另附 23 幀高清圖。逐幀題名與次序相符，寬 8,031 至 8,248 像素，合計約 309 MiB。"}
+{"id":"619d115355031c3a","book_id":"385947f51b3dca87","group_id":"2e2758e73c78de23","format":"pdf","bytes":982426923,"item_period":"明正統十二年（1447）","review_batch":"holdings","review_evidence":"書格所附日本內閣文庫藏本。司禮監刊本，兩件分收卷一至三及卷四至六。卷一至三。237 頁。"}
 {"id":"61aa7232a718f2b1","book_id":"a0c43dd29137b003","group_id":"7ff58ef3a1650658","format":"pdf","bytes":127237417,"item_period":"明代","review_batch":"catalog"}
 {"id":"61b986d2f4ebde78","book_id":"a0514e1a97d4aeaf","group_id":"ff84ab1fa58077a9","format":"pdf","bytes":630248875,"item_period":"明治十七年（1884）","review_batch":"initial"}
 {"id":"61be7aeb0266edef","book_id":"dca1d5b642b0121f","group_id":"e5c0dbf0e9c91e5d","format":"pdf","bytes":1302289148,"item_period":"宋代","review_batch":"catalog"}
@@ -2700,6 +2714,7 @@
 {"id":"65cb741ddf5714c7","book_id":"7f7b1f8da158cd4c","group_id":"5ede0603e813f1c8","format":"pdf","bytes":43583912,"item_period":"明代","review_batch":"catalog"}
 {"id":"65dc8ecdd181dede","book_id":"753b24f3e0fe54c6","group_id":"34a5e6c35683a101","format":"jpeg","bytes":37760957,"item_period":"唐儀鳳元年（676）","review_batch":"catalog"}
 {"id":"65e768ce8c5e7083","book_id":"878fd64ee2985aff","group_id":"42444a52512a83cf","format":"pdf","bytes":298310725,"item_period":"約1860至1871年","review_batch":"catalog"}
+{"id":"65ed66d2e075db7c","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":138354339,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第12種。292 頁。"}
 {"id":"65f5cc824fea7382","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":11414044,"item_period":"待考","review_batch":"supplement"}
 {"id":"660151368543d59a","book_id":"71773b7a86c095d7","group_id":"d2f656b61a5da060","format":"pdf","bytes":591129562,"item_period":"約1938至1942年","review_batch":"catalog"}
 {"id":"66022c11f519f7bf","book_id":"1f1b7062bd3c2668","group_id":"0ecebbca8522f813","format":"jpeg","bytes":2837695,"item_period":"宋代","review_batch":"supplement"}
@@ -2800,6 +2815,7 @@
 {"id":"6958f26ed224f457","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":53381567,"item_period":"民國","review_batch":"supplement"}
 {"id":"695a0679d1f34d31","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":13202133,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"69777944d40f59eb","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":1982696,"item_period":"約1949至1988年","review_batch":"supplement"}
+{"id":"697833f311e307f2","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":18450796,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第19種。50 頁。"}
 {"id":"698230a77c470273","book_id":"156f87998eebd27d","group_id":"ec330f5321080564","format":"pdf","bytes":957896247,"item_period":"民國二十四年（1935）","review_batch":"initial"}
 {"id":"698a53baa2d93e69","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":13962466,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"6997eff88eb56bb9","book_id":"ed4de0955893a515","group_id":"895636b729b2331e","format":"pdf","bytes":1266032916,"item_period":"清雍正十三年（1735）","review_batch":"catalog"}
@@ -3252,6 +3268,7 @@
 {"id":"7a090b23638b36eb","book_id":"8e2c09ec822a6ed9","group_id":"a8137d4455662d50","format":"jpeg","bytes":11011300,"item_period":"清代","review_batch":"supplement"}
 {"id":"7a105c4f8c73eb60","book_id":"c2315499b0dc2ac5","group_id":"886030f2345bd826","format":"pdf","bytes":736046772,"item_period":"民國18年","review_batch":"catalog"}
 {"id":"7a111d2b124699d7","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":32488873,"item_period":"民國","review_batch":"supplement"}
+{"id":"7a123a4b826d4f06","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":35133055,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第26種。76 頁。"}
 {"id":"7a12a959c4483f7f","book_id":"1961c71d8635a2ee","group_id":"1234c9b74be51c9f","format":"pdf","bytes":330638891,"item_period":"1830年","review_batch":"catalog"}
 {"id":"7a2fe778fc5a2401","book_id":"516a8bd9714b5ddf","group_id":"282eaaf8a46858a6","format":"pdf","bytes":404725257,"item_period":"明代","review_batch":"catalog"}
 {"id":"7a40462d0f080d07","book_id":"9af217f0b1d80b11","group_id":"ff1e0af3a0f274fd","format":"pdf","bytes":1050435468,"item_period":"待考","review_batch":"catalog"}
@@ -3503,6 +3520,7 @@
 {"id":"84448eafa6aa8532","book_id":"46f2e5c94a2142d7","group_id":"6b72de599240044c","format":"pdf","bytes":67691603,"item_period":"江戶時代 · 後期","review_batch":"catalog"}
 {"id":"844a2483a6fb1ac4","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":13502623,"item_period":"待考","review_batch":"supplement"}
 {"id":"844fc81404a25d4f","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10809662,"item_period":"明萬曆三十一年","review_batch":"catalog"}
+{"id":"84584483c55c13c2","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":23502708,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第16種。59 頁。"}
 {"id":"845a40e2081580af","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":96234210,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"846f34a5579e9386","book_id":"61fcca677337b34a","group_id":"b90ff64efd0e6f30","format":"pdf","bytes":154522522,"item_period":"民國5年","review_batch":"catalog"}
 {"id":"848dc951903969af","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":10018868,"item_period":"待考","review_batch":"supplement"}
@@ -3548,6 +3566,7 @@
 {"id":"8603d5dc0b3b5e62","book_id":"a0c43dd29137b003","group_id":"7ff58ef3a1650658","format":"pdf","bytes":83316627,"item_period":"明代","review_batch":"catalog"}
 {"id":"860846290d0ceb52","book_id":"6786fd654ea8bed7","group_id":"c9e7d46bc3141f85","format":"pdf","bytes":396985674,"item_period":"清嘉慶九年","review_batch":"catalog"}
 {"id":"8617b629e57f20ff","book_id":"be5de9fa7b07f722","group_id":"30ddc560addd514e","format":"jpeg","bytes":2069692,"item_period":"北宋大觀二年","review_batch":"supplement"}
+{"id":"86202564a6fc5877","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":59531005,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第2種。180 頁。"}
 {"id":"86216035ef7f9dd4","book_id":"78b6ac1fc8c85f74","group_id":"15ee67b1457ad260","format":"pdf","bytes":57218684,"item_period":"待考","review_batch":"catalog"}
 {"id":"863507665f228604","book_id":"175893b6bb640451","group_id":"6573ab203b4e8e48","format":"pdf","bytes":58818933,"item_period":"南宋紹興十八年","review_batch":"catalog"}
 {"id":"863e5fedb3f91add","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":12002397,"item_period":"約1949至1988年","review_batch":"supplement"}
@@ -3934,6 +3953,7 @@
 {"id":"941a97aa702d9130","book_id":"71e69c692c663f1b","group_id":"7fef43a1ae8b96e7","format":"pdf","bytes":462092849,"item_period":"明嘉靖三十三年","review_batch":"catalog"}
 {"id":"942b17ad151d230f","book_id":"09611fdd096e8f8a","group_id":"6770073eefbbad75","format":"pdf","bytes":893462011,"item_period":"明代","review_batch":"catalog"}
 {"id":"94377826d61c519f","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":10422287,"item_period":"約1949至1988年","review_batch":"supplement"}
+{"id":"94402c9e4e1185cd","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":97651388,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第15種。320 頁。"}
 {"id":"944180b86bdb7266","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":8536413,"item_period":"待考","review_batch":"supplement"}
 {"id":"94474865b1f9ee82","book_id":"096c8941a790aa18","group_id":"ac80246338e832f7","format":"pdf","bytes":10416414,"item_period":"約1943至1946年","review_batch":"catalog"}
 {"id":"944aa5f12640ede2","book_id":"755f6b3164c66365","group_id":"bf3eaaf36ce4daae","format":"pdf","bytes":91398526,"item_period":"江戶時代 · 19世紀","review_batch":"catalog"}
@@ -4449,6 +4469,7 @@
 {"id":"a5c4cd70f8f59937","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":24917441,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"a5dce468e5d77679","book_id":"d05a36a05f4c27a3","group_id":"7dfe7d31aa031ef2","format":"jpeg","bytes":13162738,"item_period":"民國","review_batch":"catalog"}
 {"id":"a5e9dbaa13182122","book_id":"9d07c34a07f34261","group_id":"f21e07e49cc275cf","format":"pdf","bytes":591926200,"item_period":"清代","review_batch":"catalog"}
+{"id":"a5ec5de2251215c7","book_id":"aca5f3ef5da71633","group_id":"3cd539063b4f29c7","format":"pdf","bytes":253251095,"item_period":"南宋","review_batch":"holdings","review_evidence":"書格所附靜嘉堂文庫藏本。南宋刊本，存二十五卷，首目一卷，二十四冊，灰度影印。891 頁。"}
 {"id":"a5f0345a681e0ed8","book_id":"79f1b9109c9d2cce","group_id":"a013558732c56234","format":"jpeg","bytes":40209731,"item_period":"明代","review_batch":"catalog"}
 {"id":"a5f2156db90d62b5","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10719763,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"a60088470876ca70","book_id":"fc25e7c7e82209d7","group_id":"b1009264b745029a","format":"pdf","bytes":279528932,"item_period":"明代","review_batch":"catalog"}
@@ -4796,6 +4817,7 @@
 {"id":"b24be58e9cc7eab7","book_id":"a494306caae84001","group_id":"af97eb2ddc62be90","format":"pdf","bytes":201039516,"item_period":"明天啓四年","review_batch":"catalog"}
 {"id":"b251a31f55f38c04","book_id":"d928686e5358e796","group_id":"4c7eb171e015ad03","format":"jpeg","bytes":28554032,"item_period":"宋代","review_batch":"supplement"}
 {"id":"b25272f4f760ac01","book_id":"33d726adcb87d9bc","group_id":"8d156a0d836721eb","format":"pdf","bytes":186745119,"item_period":"清代","review_batch":"catalog"}
+{"id":"b25286dd6d72d1c9","book_id":"9cc0db11516a6834","group_id":"da27a772e30ea12a","format":"pdf","bytes":235655494,"item_period":"明萬曆年間","review_batch":"holdings","review_evidence":"書格所附日本內閣文庫藏本。金陵唐氏世德堂刊本，獨立插圖冊一百幅，圖像與兩部正文逐幅相符。100 頁。"}
 {"id":"b25a9dbcdee934d5","book_id":"8cd6e2b697990f51","group_id":"76f6776449b20081","format":"pdf","bytes":1193224896,"item_period":"明崇禎時期","review_batch":"catalog"}
 {"id":"b2655c4e04756e22","book_id":"a0c43dd29137b003","group_id":"7ff58ef3a1650658","format":"pdf","bytes":584563512,"item_period":"明代","review_batch":"catalog"}
 {"id":"b2678a8b4139d5db","book_id":"e53b89b19d2324bb","group_id":"21fc8c3a8342b25c","format":"pdf","bytes":318573288,"item_period":"1886年","review_batch":"catalog"}
@@ -4873,6 +4895,7 @@
 {"id":"b4c75ad56e5b3a62","book_id":"04c0fc71cd5c134d","group_id":"2cd26d305d8caefe","format":"pdf","bytes":989211034,"item_period":"清乾隆十三年（1748）","review_batch":"catalog"}
 {"id":"b4cda720ae4bd29a","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":6116701,"item_period":"待考","review_batch":"supplement"}
 {"id":"b4d497ce2fda0a80","book_id":"d928686e5358e796","group_id":"4c7eb171e015ad03","format":"jpeg","bytes":63360858,"item_period":"宋代","review_batch":"supplement"}
+{"id":"b4dbb8e685c697f2","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":84576451,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第9種。222 頁。"}
 {"id":"b4e695c48ae399f7","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":66633462,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"b4f099fea1268607","book_id":"d0454720aab81f04","group_id":"afca30dc9b83682e","format":"pdf","bytes":65120239,"item_period":"待考","review_batch":"supplement"}
 {"id":"b4f3a1c07788494e","book_id":"2b8da2ea63f2aae5","group_id":"79196dd2885aa650","format":"jpeg","bytes":29472936,"item_period":"民國","review_batch":"supplement"}
@@ -5057,6 +5080,7 @@
 {"id":"bbef241f6dccccdb","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":11092480,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"bbf3ff09495c335e","book_id":"1f1b7062bd3c2668","group_id":"0ecebbca8522f813","format":"jpeg","bytes":2846670,"item_period":"宋代","review_batch":"supplement"}
 {"id":"bbf549b0ee0a1cd2","book_id":"56c8a244f798e087","group_id":"5cdfd9439c793596","format":"pdf","bytes":1257081207,"item_period":"民國","review_batch":"catalog"}
+{"id":"bbf81ab3343fef62","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":17730989,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第21種。49 頁。"}
 {"id":"bbf81e42989591fb","book_id":"fd458d5035ddfb48","group_id":"ca36ac6b358f3dee","format":"pdf","bytes":46982749,"item_period":"南宋","review_batch":"catalog"}
 {"id":"bc064aa8b6ee8a12","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":18069907,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"bc18741a9874bc89","book_id":"eaf332db2bd32549","group_id":"bd562e3318570754","format":"jpeg","bytes":90300652,"item_period":"清代","review_batch":"catalog"}
@@ -5337,6 +5361,7 @@
 {"id":"c65b81e43e2c3cc8","book_id":"fe3e930881b40753","group_id":"39c8cd4e85db3f20","format":"pdf","bytes":40017993,"item_period":"清代","review_batch":"catalog"}
 {"id":"c65eb50804a2f803","book_id":"d53a02585962b047","group_id":"4c64241ecd598da1","format":"pdf","bytes":189573081,"item_period":"待考","review_batch":"catalog"}
 {"id":"c681f8ef28bc9a4b","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10177525,"item_period":"明萬曆三十一年","review_batch":"catalog"}
+{"id":"c68b9df0974f694b","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":89705238,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第13種。190 頁。"}
 {"id":"c69d692a4435207d","book_id":"8da60090c4634d16","group_id":"2f27dade3e53d91c","format":"pdf","bytes":167909406,"item_period":"明代","review_batch":"catalog"}
 {"id":"c69dad3d2e0adf1a","book_id":"5cbf01d8e0b421e2","group_id":"b801c8a68b1f9f04","format":"jpeg","bytes":22387472,"item_period":"清代","review_batch":"supplement"}
 {"id":"c6a1b8f97c217975","book_id":"c1681b2997c82456","group_id":"ba8aa1c46895b8e3","format":"pdf","bytes":577514697,"item_period":"江戶時代","review_batch":"initial"}
@@ -5774,6 +5799,7 @@
 {"id":"d69bb3f02f145b82","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":1072792030,"item_period":"清康熙十二至三十一年","review_batch":"catalog"}
 {"id":"d69bbeb6f48beb9d","book_id":"a0c43dd29137b003","group_id":"7ff58ef3a1650658","format":"pdf","bytes":302775739,"item_period":"明代","review_batch":"catalog"}
 {"id":"d69fafbbbbe64623","book_id":"4b75533070cbee6b","group_id":"7d014280c9c88445","format":"pdf","bytes":1158459805,"item_period":"明萬曆二十八年（1610）","review_batch":"initial"}
+{"id":"d6a3db3574c90322","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":24199666,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第18種。56 頁。"}
 {"id":"d6a792d5dc73b5da","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":7072415,"item_period":"待考","review_batch":"supplement"}
 {"id":"d6ba20cdecb6a263","book_id":"8e2c09ec822a6ed9","group_id":"a8137d4455662d50","format":"jpeg","bytes":10493989,"item_period":"清代","review_batch":"supplement"}
 {"id":"d6c9c890a393870e","book_id":"5f076de5b40f9e51","group_id":"2a4f3a3412750e21","format":"pdf","bytes":50410400,"item_period":"清代","review_batch":"catalog"}
@@ -5891,6 +5917,7 @@
 {"id":"da341e9b4175c996","book_id":"12a95c58fb8772de","group_id":"a98bc66c27214148","format":"jpeg","bytes":41785264,"item_period":"民國十五年（1926）","review_batch":"recheck","review_evidence":"書格明列上冊全形拓 JPG。001 至 086 圖序連續，逐幅像素尺寸均與上冊 PDF 的對應圖像相符。"}
 {"id":"da385741eb43db9c","book_id":"43d3328a5e58d67a","group_id":"ab2e685d768d320b","format":"pdf","bytes":1026833151,"item_period":"清康熙五年","review_batch":"initial"}
 {"id":"da392b370d8de08e","book_id":"a0c43dd29137b003","group_id":"7ff58ef3a1650658","format":"pdf","bytes":426135464,"item_period":"明代","review_batch":"catalog"}
+{"id":"da3ea65e061b5f9e","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":196826878,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第7種。460 頁。"}
 {"id":"da3fcdf3db067e33","book_id":"8ff14727f4723dc7","group_id":"0ac3b81249a07efa","format":"pdf","bytes":141394466,"item_period":"室町初期","review_batch":"initial"}
 {"id":"da4e7bba7e3cd206","book_id":"096c8941a790aa18","group_id":"ac80246338e832f7","format":"pdf","bytes":254238225,"item_period":"約1943至1946年","review_batch":"catalog"}
 {"id":"da58214bac91eda3","book_id":"d78850378a2cd671","group_id":"8c6dcf227339b762","format":"pdf","bytes":91358795,"item_period":"南宋","review_batch":"catalog"}
@@ -5904,6 +5931,7 @@
 {"id":"da896da299b05607","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":10160134,"item_period":"約1949至1988年","review_batch":"catalog"}
 {"id":"da899e5e92255c8c","book_id":"8e2c09ec822a6ed9","group_id":"a8137d4455662d50","format":"jpeg","bytes":10728694,"item_period":"清代","review_batch":"supplement"}
 {"id":"da9ba854bcb4ff20","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":11608313,"item_period":"明萬曆三十一年","review_batch":"catalog"}
+{"id":"da9d1541f6472a30","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":99097150,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第14種。225 頁。"}
 {"id":"daaa7ce813ea97b2","book_id":"28b17a3113703847","group_id":"832d8ff2dedc8fd7","format":"pdf","bytes":204127362,"item_period":"清代","review_batch":"supplement"}
 {"id":"dab84a51da0b4cc6","book_id":"f9ed2151b9fc11ee","group_id":"a2992b6649190d08","format":"jpeg","bytes":5749379,"item_period":"元至治元年（1321）","review_batch":"initial"}
 {"id":"dabffbd7afe1e079","book_id":"d2ae633cc8af73bf","group_id":"cacf601fb9468e2a","format":"jpeg","bytes":2967740,"item_period":"清代","review_batch":"supplement"}
@@ -6149,6 +6177,7 @@
 {"id":"e3a67c6eba39a5ab","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":13840792,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"e3b4d48539a11c5a","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":299460783,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"e3c3f1e7c93a1f41","book_id":"9d07c34a07f34261","group_id":"f21e07e49cc275cf","format":"pdf","bytes":217857518,"item_period":"清代","review_batch":"catalog"}
+{"id":"e3c4ce78fe85d9a2","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":48950027,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第11種。144 頁。"}
 {"id":"e3c669b9795a373b","book_id":"8ba1257577fb2a58","group_id":"bd38a38b72ef8a9c","format":"pdf","bytes":118992219,"item_period":"明代","review_batch":"catalog"}
 {"id":"e3d0460335f69a2d","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":14725288,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"e3e0633335915c4b","book_id":"1f1b7062bd3c2668","group_id":"0ecebbca8522f813","format":"jpeg","bytes":2600281,"item_period":"宋代","review_batch":"supplement"}
@@ -6363,6 +6392,7 @@
 {"id":"eb5bc67d3521e83a","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":10702206,"item_period":"約1949至1988年","review_batch":"supplement"}
 {"id":"eb6315a7f03b2714","book_id":"64fa2e4f47a9c6fb","group_id":"51342b3b4e28a3c6","format":"pdf","bytes":980286469,"item_period":"南宋","review_batch":"catalog"}
 {"id":"eb64739f4bb28413","book_id":"f85a9e65df8fc3a3","group_id":"78b2bb6cfc849ee9","format":"pdf","bytes":1427043707,"item_period":"南宋紹熙年間（約）","review_batch":"catalog"}
+{"id":"eb694186b2c2f6c9","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":8997848,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第5種。30 頁。"}
 {"id":"eb717894b59d74d6","book_id":"5e12ad4984f4eed0","group_id":"1be242695f20d826","format":"pdf","bytes":1096386526,"item_period":"明萬曆十九年","review_batch":"catalog"}
 {"id":"eb76de4103ccb860","book_id":"9efc595f15514ce3","group_id":"2715ad38ebe37821","format":"jpeg","bytes":504752,"item_period":"清光緒三十一年","review_batch":"supplement"}
 {"id":"eb787907fc270957","book_id":"9b54149e4eefcea4","group_id":"795bca5d6f9d5712","format":"pdf","bytes":976442127,"item_period":"清康熙十二至三十一年","review_batch":"catalog"}
@@ -6744,6 +6774,7 @@
 {"id":"f9578b17f5d87920","book_id":"990e1137573c58ee","group_id":"870bae8ff333a5c7","format":"jpeg","bytes":10109939,"item_period":"明萬曆三十一年","review_batch":"catalog"}
 {"id":"f97065f407e7a23e","book_id":"e4c2d3e75ce84cca","group_id":"cb94aed0df46b174","format":"pdf","bytes":78733186,"item_period":"清乾隆53年","review_batch":"catalog"}
 {"id":"f972b39f1543a8c9","book_id":"a45340e22c7470e9","group_id":"e48917cf75a78f10","format":"pdf","bytes":9330467,"item_period":"待考","review_batch":"catalog"}
+{"id":"f97692d0fe71fa77","book_id":"a0514e1a97d4aeaf","group_id":"3c3321a6ac59ba1e","format":"pdf","bytes":302863440,"item_period":"明治十七年（1884）","review_batch":"holdings","review_evidence":"書格所附天津圖書館藏本。東京使署刊本，第一至二十一、二十三至二十六種。第二十二種另見《急就篇》。第23種。701 頁。"}
 {"id":"f97a42552ceed0ba","book_id":"b43ad1877798bd75","group_id":"4f337557d3ccef8d","format":"pdf","bytes":917449195,"item_period":"南宋","review_batch":"catalog"}
 {"id":"f9847a970dde7794","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":12847208,"item_period":"待考","review_batch":"supplement"}
 {"id":"f9859d69f103c8a8","book_id":"a5510b5263a7e9e1","group_id":"f544b77d79c72888","format":"jpeg","bytes":1737093,"item_period":"清乾隆二十二年","review_batch":"versions","review_evidence":"原页另列 TIFF 分裁的 37 幅 JPEG，按 01 至 37 核对幅序、尺寸和合计容量。"}

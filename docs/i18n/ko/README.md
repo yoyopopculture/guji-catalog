@@ -21,8 +21,8 @@
 | 목록 항목 | 2,246 | 새 목록 65쪽 774건과 옛 목록 165쪽 1,472건. 중복 포함 |
 | 개별 서지 | 2,015 | 대표 URL로 중복 제거. 새 목록 774건과 옛 목록 1,464건 중 223건이 공통 |
 | 원본 대조 완료 | 1,971 | 각 세트에 공개 승인 원본이 최소 1점. 나머지 44건은 공개 서지만 제공 |
-| 기술 그룹 | 2,175 | 판본과 제작 정보에 따라 묶음. 제작지 또는 출판 기록 2,180건 포함 |
-| 디지털 원본 | 6,916 | PDF 3,909점, JPEG 2,871점, TIFF 100점, PNG 36점 |
+| 기술 그룹 | 2,181 | 판본과 제작 정보에 따라 묶음. 제작지 또는 출판 기록 2,186건 포함 |
+| 디지털 원본 | 6,947 | PDF 3,940점, JPEG 2,871점, TIFF 100점, PNG 36점 |
 
 제목이 같아도 다른 서지일 수 있습니다. [《史記》](https://www.shuge.org/view/song_ben_shi_ji/) 의 저술 시기는 전한이지만 수록 판본은 남송 경원 연간에 간행되었습니다. [《毛詩品物圖考》](https://www.shuge.org/view/mao_shi_pin_wu_tu_kao/) 는 중국 청대와 일본 에도 시대의 두 그룹으로 나뉩니다. [《天龍山石窟》](https://www.shuge.org/view/tian_long_shan_shi_ku/) 는 석굴의 조성 시기와 촬영 시기, 사진집 발행 연도를 구분합니다.
 
@@ -33,6 +33,14 @@
 중복을 제거한 서격의 공개 서지 2,015건을 모두 수록했습니다. 1,971건(97.82%)에 승인된 자료가 연결되며 44건은 서지만 있습니다. 조사한 파일 13,490건 중 누적 승인 수는 1,034건(7.66%), 4,620건(34.25%), 6,589건(48.84%)입니다. 분모에는 파생본과 시스템 파일도 포함되므로 완질 여부를 나타내지 않습니다.
 
 2차에서 3,586건을 추가했습니다. 보류된 310종 중 309종(1,692건), 옛 목록 1,197종(1,875건), 최초 수록분 보완 19건입니다. 3차에서는 기존 62종에 1,969건(JPEG 1,909건, PDF 54건, TIFF 6건)을 추가해 연결된 종수는 그대로입니다. 보류된 8,870건 중 6,901건이 남았습니다. 승인된 자료의 메타데이터만 배포합니다.
+
+### 제8차 검토 · 소장본과 부록
+
+6개 서목에 PDF 31건, 총 9,720쪽을 추가했습니다. 톈진도서관의 『고일총서』 25건에서 이미 별도로 등록한 『급취편』은 제외했습니다. 별책 삽화 100점은 각각 본문의 그림과 일치합니다.
+
+[鸡峰普济方](https://www.shuge.org/view/ji_feng_pu_ji_fang/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/aca5f3ef5da71633) · [书集传](https://www.shuge.org/view/shu_ji_zhuan/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/385947f51b3dca87) · [新定九宫大成南北词宫谱](https://www.shuge.org/view/xin_ding_jiu_gong_da_cheng/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/86f743bcf7756855) · [精镌合刻三国水浒全传](https://old.shuge.org/ebook/he-ke-san-guo-shui-hu/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2b2e3f9fed4a3a1d) · [古逸丛书](https://www.shuge.org/view/gu_yi_cong_shu/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/a0514e1a97d4aeaf) · [南北宋志传通俗演义题评](https://old.shuge.org/ebook/nan-bei-song-zhi-zhuan-tong-su-yan-yi/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9cc0db11516a6834)
+
+[2026-12-28 13:30:00 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T13%3A30%3A00) · 31 PDF · `items.review_batch = 'holdings'`
 
 ### 제7차 검토 · 구판과 부록
 
@@ -152,13 +160,13 @@
 | [西湖志纂](https://www.shuge.org/view/xi_hu_zhi_zuan/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/03720c21f0661c73) |
 | [龙门二十品](https://old.shuge.org/ebook/longmen-er-shi-pin/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/960405a63d3c0859) |
 
-[미공개 자료](https://culture.yoyopop.net/guji/shuge/?info=restricted) · 파일마다 주된 사유를 하나씩 집계했습니다. 미발표 또는 제한 361건, 미분류 1,568건, 그 외 미공개 4,645건입니다. 마지막 그룹의 세부 사유는 다음과 같습니다.
+[미공개 자료](https://culture.yoyopop.net/guji/shuge/?info=restricted) · 파일마다 주된 사유를 하나씩 집계했습니다. 미발표 또는 제한 361건, 미분류 1,567건, 그 외 미공개 4,615건입니다. 마지막 그룹의 세부 사유는 다음과 같습니다.
 
 | 사유 | 파일 수 | 검토 사항 |
 | --- | ---: | --- |
-| 관련 서지가 있으나 파일 또는 판본 미승인 | 710 | 판본, 권차, 이미지 순서, 규격 및 용량 우선 대조(PDF 158건, 이미지 552건) |
+| 관련 서지가 있으나 파일 또는 판본 미승인 | 706 | 판본, 권차, 이미지 순서, 규격 및 용량 우선 대조(PDF 154건, 이미지 552건) |
 | 압축 파일과 영상 | 30 | ZIP 28건의 내용 및 MP4 2건의 출처와 권리 확인 |
-| 미발표 목록과 같은 제목 | 1,375 | 판본과 소장처를 대조해 공개 여부 확인 |
+| 미발표 목록과 같은 제목 | 1,349 | 판본과 소장처를 대조해 공개 여부 확인 |
 | 버클리 탁본 | 1,415 | 이미지별 소장 번호, 공개 근거와 이용 조건 확인 |
 | 흑백 및 모바일 파생본 | 1,046 | 출처와 허가가 명확한 경우에만 보조본으로 별도 표시 |
 | 동일 사본 | 33 | 기존 기록에 연결하여 중복 집계 방지 |

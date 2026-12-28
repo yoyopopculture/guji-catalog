@@ -21,13 +21,13 @@ books.category、era、subjects 为类型、分类分期和主题。新版依标
 
 work_label、work_period 描述成书、创作或所摄对象的年代。item_label、item_period 描述本版制作、拓印或拍摄年代。dating_note 记录判读依据。影像的出版年见 production.event，不以出版年替代拍摄年。不要把作者生卒、序跋、馆藏登记或上网日期直接当成作品年。
 
-1,971 套中，359 套可列作品或对象分期，1,766 套至少一件可列本件年代，两者兼有 323 套，两栏均待考 168 套。共有 6,210 件原件可列本件分期。「可列分期」涵盖约年、时段及年号，不代表精确年份。
+1,971 套中，359 套可列作品或对象分期，1,766 套至少一件可列本件年代，两者兼有 323 套，两栏均待考 168 套。共有 6,241 件原件可列本件分期。「可列分期」涵盖约年、时段及年号，不代表精确年份。
 
 ## 对照方式
 
 1. 汇总书格新版 65 页、旧版 165 页的公开条目。旧站指向 new.shuge.org 的链接改用 www.shuge.org 核对。另核实《东都事略》与《宣大山西三镇图说》两条重定向，原链接保留于 listings。相同规范网址合并索引，仅同名不合并。
 2. 对照 2,015 个详情页的 canonical 和题名。仅提取简短著录字段，去除 HTML、部分注释与多余空白，保留异题。编目快照与页面可能有时间差。
-3. 书格详情快照采集于 2026-12-27。原有 6,900 件已核验，新增 16 件经只读检查，未逐页鉴定内容。资料库保留元数据与出处，不分发原件或未核准明细。
+3. 书格详情快照采集于 2026-12-27。原有 6,916 件已核验，新增 31 件经只读检查，未逐页鉴定内容。资料库保留元数据与出处，不分发原件或未核准明细。
 4. 原件 ID 由 book_id 和公开附件 ID 组合后取短摘要。著录组由 book_id 及组内公开附件 ID 排序组合后取短摘要。分组改变时 ID 可能改变。多版共用一条书目，著录组不等于独立的物理版本。
 5. 对无核准对照的 44 笔来源不生成阅读网址、原件或推定年代。此状态并不表示来源未公开，也不表示与另一条已收书目无关。
 
@@ -41,7 +41,7 @@ work_label、work_period 描述成书、创作或所摄对象的年代。item_la
 | same_title | 同题名但规范网址不同 | 77 |
 | work_unknown | 作品或对象年代待考 | 1,612 |
 | item_unknown | 至少一件本件年代待考 | 240 |
-| multiple_groups | 同一书目有多组版本著录 | 134 |
+| multiple_groups | 同一书目有多组版本著录 | 140 |
 
 bibliography 按书目汇总，review 收录带标记或仅有来源的记录，item_origins 将原件与对应制作著录连接。一组多笔制作记载时，item_origins 会重复出现同一原件，容量和件数请直接查 items。
 
@@ -51,17 +51,19 @@ bibliography 按书目汇总，review 收录带标记或仅有来源的记录，
 
 description 是悠游泡泡按书格公开详情离线自动编写的中文检索提要，含原介绍出现的词语、相关题名、形制线索和本库对照情况。词语出现不等于主题判定，数字可能涉及其他版本。source_keywords 来自网页关键词及分类标签，source_features 记录数量、装帧或材料线索（1,134 条有记录）。原文和图片请查 source_url。
 
-2,015 条均有提要、检索词和原页撰稿人 source_byline。书格撰稿人与古籍责任人 responsibility 分开记录。 七轮首次核准批次依次是 initial、catalog、supplement、recheck、versions、sources 和 attachments。第四轮核对题名、版本、分幅顺序、像素、容量及相关 PDF 的图像结构，items.review_evidence 记录各补件的核准依据。按 book_id 关联 books 的 source_title、source_byline 和 source_url，引用原页撰稿人未曾及悠游泡泡整理版本。新增同版附件后 group_id 可能变化，跨版本请用原件 id 对照。
+2,015 条均有提要、检索词和原页撰稿人 source_byline。书格撰稿人与古籍责任人 responsibility 分开记录。 八轮首次核准批次依次是 initial、catalog、supplement、recheck、versions、sources、attachments 和 holdings。第四轮核对题名、版本、分幅顺序、像素、容量及相关 PDF 的图像结构，items.review_evidence 记录各补件的核准依据。按 book_id 关联 books 的 source_title、source_byline 和 source_url，引用原页撰稿人未曾及悠游泡泡整理版本。新增同版附件后 group_id 可能变化，跨版本请用原件 id 对照。
 
 ```sql
 SELECT review_batch, COUNT(*) AS files, COUNT(DISTINCT book_id) AS records
 FROM items GROUP BY review_batch
-ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 WHEN 'supplement' THEN 3 WHEN 'recheck' THEN 4 WHEN 'versions' THEN 5 WHEN 'sources' THEN 6 ELSE 7 END;
+ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 WHEN 'supplement' THEN 3 WHEN 'recheck' THEN 4 WHEN 'versions' THEN 5 WHEN 'sources' THEN 6 WHEN 'attachments' THEN 7 ELSE 8 END;
 ```
 
 [2026-12-28 09:06:31 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A06%3A31) · 38 PDF · 47 JPEG · 1 TIFF · `items.review_batch = 'versions'` · `items.review_evidence`
 
 [2026-12-28 09:30:06 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A30%3A06) · 3 PDF · 93 JPEG · `items.review_batch = 'sources'` · `items.review_evidence`
+[2026-12-28 13:30:00 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T13%3A30%3A00) · 31 PDF · `items.review_batch = 'holdings'`
+
 [2026-12-28 11:34:00 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T11%3A34%3A00) · 3 PDF · 13 JPEG · `items.review_batch = 'attachments'`
 
 

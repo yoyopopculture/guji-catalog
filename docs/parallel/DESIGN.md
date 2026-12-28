@@ -161,3 +161,21 @@ git ls-remote https://gitee.com/YoyoPop/guji-catalog.git HEAD refs/heads/main
 | **한국어** | 구판 『어제면화도』의 묵탁본, 남탁본, 석각 탁본과 목판화를 결합한 판본을 각각 분류하고 회화본과 구분했습니다. 『한 박물학자의 중국 서부 여행』에 윌슨 관련 문서 이미지 13장을 추가했습니다. |
 | **English** | The earlier cotton illustrations record has three separate groups for black rubbings, blue rubbings and rubbings with woodblock prints. The painted edition remains separate. A Naturalist in Western China gains 13 images of Wilson’s papers. |
 | **Français** | Les trois versions des illustrations du coton sont distinctes de la version peinte. On distingue les estampages noirs, les estampages bleus et les estampages avec gravures sur bois. Treize images des documents de Wilson complètent A Naturalist in Western China. |
+
+| 19 | DESIGN |
+| --- | --- |
+| **简体中文** | REQ-623　第八轮馆藏附本核对 |
+| **繁體中文** | REQ-623　第八輪館藏附本核對 |
+| **日本語** | REQ-623　第8回　所蔵本と付録の照合 |
+| **한국어** | REQ-623　제8차 검토 · 소장본과 부록 |
+| **English** | REQ-623　Round eight · Library copies and supplements |
+| **Français** | REQ-623　Huitième examen · Exemplaires et annexes |
+
+| 20 | DESIGN |
+| --- | --- |
+| **简体中文** | 6 套书新增 31 件 PDF，共 9,720 页。天津图书馆藏《古逸丛书》补入 25 件，《急就篇》已另立书目。附图册的 100 幅插图逐幅对应正文。 |
+| **繁體中文** | 6 套書新增 31 件 PDF，共 9,720 頁。天津圖書館藏《古逸叢書》補入 25 件，《急就篇》已另立書目。附圖冊的 100 幅插圖逐幅對應正文。 |
+| **日本語** | 6 書目に PDF 31 件、計 9,720 ページを追加しました。天津図書館所蔵『古逸叢書』25 件には別途登録済みの『急就篇』を含めません。別冊挿絵 100 図は本文の画像と個別に照合しました。 |
+| **한국어** | 6개 서목에 PDF 31건, 총 9,720쪽을 추가했습니다. 톈진도서관의 『고일총서』 25건에서 이미 별도로 등록한 『급취편』은 제외했습니다. 별책 삽화 100점은 각각 본문의 그림과 일치합니다. |
+| **English** | Six titles gain 31 PDFs totalling 9,720 pages. The 25 Tianjin Library files for Gu Yi Cong Shu exclude Ji Jiu Pian, already catalogued separately. Each of the 100 images in the separate illustration volume matches an image in the text volumes. |
+| **Français** | Six titres gagnent 31 PDF, soit 9 720 pages. Les 25 fichiers de Gu Yi Cong Shu de la bibliothèque de Tianjin excluent Ji Jiu Pian, déjà catalogué séparément. Les 100 images du recueil illustré correspondent chacune à une image du texte. |

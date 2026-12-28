@@ -21,8 +21,8 @@ Start with a catalogue record to compare when and where different editions were 
 | Listings | 2,246 | 774 across 65 new pages and 1,472 across 165 old pages, including repeated entries |
 | Distinct records | 2,015 | By canonical URL. Of 774 new and 1,464 old records, 223 occur in both |
 | Matched sets | 1,971 | At least one approved item per set. The other 44 records have public metadata only |
-| Description groups | 2,175 | Grouped by edition and production details, with 2,180 statements of origin or publication |
-| Digital items | 6,916 | 3,909 PDFs, 2,871 JPEGs, 100 TIFFs and 36 PNGs |
+| Description groups | 2,181 | Grouped by edition and production details, with 2,186 statements of origin or publication |
+| Digital items | 6,947 | 3,940 PDFs, 2,871 JPEGs, 100 TIFFs and 36 PNGs |
 
 A shared title does not establish identity. [《史記》](https://www.shuge.org/view/song_ben_shi_ji/) dates to the Western Han, while the recorded printing dates to the Qingyuan era of the Southern Song. [《毛詩品物圖考》](https://www.shuge.org/view/mao_shi_pin_wu_tu_kao/) has separate groups for Qing China and Edo Japan. [《天龍山石窟》](https://www.shuge.org/view/tian_long_shan_shi_ku/) distinguishes the age of the caves, the photographic exposure and the album publication year.
 
@@ -33,6 +33,14 @@ A shared title does not establish identity. [《史記》](https://www.shuge.org
 All 2,015 distinct public Shuge records are included. Of these, 1,971 (97.82%) have at least one approved item and 44 have metadata only. Of 13,490 inventoried files, cumulative approvals rose from 1,034 (7.66%) to 4,620 (34.25%) and then 6,589 (48.84%). Derivatives and system files count toward the denominator, so the percentage cannot measure completeness of works.
 
 Round two added 3,586 items. It cleared 309 of 310 pending records (1,692 items), added 1,197 from the old catalogue (1,875 items) and supplemented initial records with 19 items. Round three added 1,969 items (1,909 JPEG, 54 PDF, 6 TIFF) to 62 existing records. The number of matched records stayed constant. Of 8,870 pending files, 6,901 remain. The dataset distributes metadata for approved files only.
+
+### Round eight · Library copies and supplements
+
+Six titles gain 31 PDFs totalling 9,720 pages. The 25 Tianjin Library files for Gu Yi Cong Shu exclude Ji Jiu Pian, already catalogued separately. Each of the 100 images in the separate illustration volume matches an image in the text volumes.
+
+[鸡峰普济方](https://www.shuge.org/view/ji_feng_pu_ji_fang/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/aca5f3ef5da71633) · [书集传](https://www.shuge.org/view/shu_ji_zhuan/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/385947f51b3dca87) · [新定九宫大成南北词宫谱](https://www.shuge.org/view/xin_ding_jiu_gong_da_cheng/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/86f743bcf7756855) · [精镌合刻三国水浒全传](https://old.shuge.org/ebook/he-ke-san-guo-shui-hu/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/2b2e3f9fed4a3a1d) · [古逸丛书](https://www.shuge.org/view/gu_yi_cong_shu/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/a0514e1a97d4aeaf) · [南北宋志传通俗演义题评](https://old.shuge.org/ebook/nan-bei-song-zhi-zhuan-tong-su-yan-yi/) · 未曾 · [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9cc0db11516a6834)
+
+[2026-12-28 13:30:00 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T13%3A30%3A00) · 31 PDF · `items.review_batch = 'holdings'`
 
 ### Round seven · Earlier editions and attachments
 
@@ -152,13 +160,13 @@ In Beijing time, items.review_batch values initial, catalog and supplement corre
 | [西湖志纂](https://www.shuge.org/view/xi_hu_zhi_zuan/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/03720c21f0661c73) |
 | [龙门二十品](https://old.shuge.org/ebook/longmen-er-shi-pin/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/960405a63d3c0859) |
 
-[Files outside the public collection](https://culture.yoyopop.net/guji/shuge/?info=restricted) · Each file has one primary reason. Of these, 361 are withheld or restricted, 1,568 unclassified and 4,645 fall into the seven groups below.
+[Files outside the public collection](https://culture.yoyopop.net/guji/shuge/?info=restricted) · Each file has one primary reason. Of these, 361 are withheld or restricted, 1,567 unclassified and 4,615 fall into the seven groups below.
 
 | Reason | Files | Next check |
 | --- | ---: | --- |
-| Related record, file or edition pending | 710 | Prioritize edition, volume, image order, dimensions and size (158 PDFs and 552 images) |
+| Related record, file or edition pending | 706 | Prioritize edition, volume, image order, dimensions and size (154 PDFs and 552 images) |
 | Archives and video | 30 | Inspect 28 ZIP contents and check provenance and rights for 2 MP4s |
-| Same title as an unpublished entry | 1,375 | Verify edition, holding institution and publication status |
+| Same title as an unpublished entry | 1,349 | Verify edition, holding institution and publication status |
 | Berkeley rubbings | 1,415 | Check each accession number, publication evidence and terms |
 | Monochrome and mobile derivatives | 1,046 | Identify separately only when provenance and permissions are clear |
 | Identical copies | 33 | Link to existing records without double counting |
