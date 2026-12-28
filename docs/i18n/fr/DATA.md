@@ -21,13 +21,13 @@ books.category, era et subjects indiquent le type, la période de classement et 
 
 work_label et work_period décrivent la période de composition, de création ou du sujet photographié. item_label et item_period datent la production de l’édition, l’estampage ou la prise de vue. dating_note précise les indices. Voir production.event pour la publication des photos, distincte de la prise de vue. Les dates de vie de l’auteur, d’une préface, d’une postface, d’une entrée en collection ou d’une mise en ligne ne suffisent pas à dater l’œuvre.
 
-Sur 1 970 ensembles, 359 ont une période pour l’œuvre ou le sujet, 1 764 au moins un fichier daté, 322 les deux et 169 aucun des deux. Une période est disponible pour 6 032 fichiers. Elle peut être une date approximative, un intervalle ou une ère de règne.
+Sur 1 970 ensembles, 359 ont une période pour l’œuvre ou le sujet, 1 766 au moins un fichier daté, 323 les deux et 167 aucun des deux. Une période est disponible pour 6 114 fichiers. Elle peut être une date approximative, un intervalle ou une ère de règne.
 
 ## Méthode de rapprochement
 
 1. Réunir les entrées des 65 pages actuelles et des 165 anciennes. Vérifier les anciens liens new.shuge.org sur www.shuge.org et les redirections de 《東都事略》 et 《宣大山西三鎮圖說》. Garder les liens d’origine dans listings. Regrouper uniquement les URL canoniques identiques.
 2. Comparer les liens canonical et les titres de 2 015 fiches. Extraire les champs courts, retirer le HTML, certaines notes et les espaces superflus, en conservant les variantes de titre. Un décalage entre les captures est possible.
-3. Les pages de Shuge datent du 2026-12-27. Les 6 589 fichiers vérifiés ont été conservés et 129 ajouts examinés en lecture seule, sans contrôle exhaustif de chaque page. Le catalogue contient métadonnées et sources, sans originaux ni liste des fichiers exclus.
+3. Les pages de Shuge datent du 2026-12-27. Les 6 718 fichiers vérifiés ont été conservés et 86 ajouts examinés en lecture seule, sans contrôle exhaustif de chaque page. Le catalogue contient métadonnées et sources, sans originaux ni liste des fichiers exclus.
 4. L’identifiant d’un fichier est une empreinte courte de book_id et de l’identifiant public de la pièce jointe. Celui du groupe combine book_id et les identifiants publics triés. Un regroupement peut le modifier. Plusieurs éditions peuvent partager une notice. Un groupe ne correspond pas nécessairement à une édition matérielle distincte.
 5. Ne créer ni lien de lecture, ni fichier, ni datation déduite pour les 45 sources sans correspondance autorisée. Elles peuvent être publiques et liées à d’autres notices.
 
@@ -51,10 +51,12 @@ Pour renouveler la vérification, placez les captures HTML obtenues légalement 
 
 YoyoPop génère hors ligne des résumés de recherche en chinois (description) à partir des pages publiques de Shuge. Ils signalent termes, titres associés, indices matériels et correspondances. Une mention ne détermine pas le sujet et les quantités peuvent concerner une autre édition. source_keywords regroupe mots-clés et catégories. source_features indique quantité, reliure ou matériaux pour 1 134 notices. Consulter source_url pour le texte intégral et les images.
 
-Les 2 015 notices ont un résumé, des mots-clés et une signature source_byline distincte des auteurs de l’œuvre (responsibility). Les quatre étapes de première validation sont initial, catalog, supplement et recheck. Pour la dernière, items.review_evidence précise les contrôles de titre, édition, ordre, dimensions, taille et structure des images PDF. Relier book_id à books.id pour source_title, source_byline et source_url. Citer la signature 未曾 et la révision de YoyoPop. Un ajout peut changer group_id. Utiliser id pour suivre un fichier.
+Les 2 015 notices ont un résumé, des mots-clés et une signature source_byline distincte des auteurs de l’œuvre (responsibility). Les cinq étapes de première validation sont initial, catalog, supplement, recheck et versions. Pour la quatrième étape, items.review_evidence précise les contrôles de titre, édition, ordre, dimensions, taille et structure des images PDF. Relier book_id à books.id pour source_title, source_byline et source_url. Citer la signature 未曾 et la révision de YoyoPop. Un ajout peut changer group_id. Utiliser id pour suivre un fichier.
 
 ```sql
 SELECT review_batch, COUNT(*) AS files, COUNT(DISTINCT book_id) AS records
 FROM items GROUP BY review_batch
 ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 WHEN 'supplement' THEN 3 ELSE 4 END;
 ```
+
+[2026-12-28 09:06:31 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A06%3A31) · 38 PDF · 47 JPEG · 1 TIFF · `items.review_batch = 'versions'` · `items.review_evidence`

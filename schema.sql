@@ -27,10 +27,10 @@ CREATE TABLE items(
  id TEXT PRIMARY KEY NOT NULL, book_id TEXT NOT NULL REFERENCES books, group_id TEXT NOT NULL,
  format TEXT NOT NULL CHECK(format IN ('pdf','jpeg','png','tiff')),
  bytes INTEGER NOT NULL CHECK(bytes>0), item_period TEXT NOT NULL,
- review_batch TEXT NOT NULL CHECK(review_batch IN ('initial','catalog','supplement','recheck')),
+ review_batch TEXT NOT NULL CHECK(review_batch IN ('initial','catalog','supplement','recheck','versions')),
  review_evidence TEXT,
- CHECK((review_batch='recheck' AND review_evidence IS NOT NULL AND length(trim(review_evidence))>0)
-    OR (review_batch<>'recheck' AND review_evidence IS NULL))
+ CHECK((review_batch IN ('recheck','versions') AND review_evidence IS NOT NULL AND length(trim(review_evidence))>0)
+    OR (review_batch NOT IN ('recheck','versions') AND review_evidence IS NULL))
 );
 CREATE INDEX by_title ON books(title);
 CREATE INDEX by_original_title ON books(source_title);

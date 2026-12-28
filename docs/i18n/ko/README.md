@@ -21,8 +21,8 @@
 | 목록 항목 | 2,246 | 새 목록 65쪽 774건과 옛 목록 165쪽 1,472건. 중복 포함 |
 | 개별 서지 | 2,015 | 대표 URL로 중복 제거. 새 목록 774건과 옛 목록 1,464건 중 223건이 공통 |
 | 원본 대조 완료 | 1,970 | 각 세트에 공개 승인 원본이 최소 1점. 나머지 45건은 공개 서지만 제공 |
-| 기술 그룹 | 2,153 | 판본과 제작 정보에 따라 묶음. 제작지 또는 출판 기록 2,158건 포함 |
-| 디지털 원본 | 6,718 | PDF 3,865점, JPEG 2,718점, TIFF 99점, PNG 36점 |
+| 기술 그룹 | 2,166 | 판본과 제작 정보에 따라 묶음. 제작지 또는 출판 기록 2,171건 포함 |
+| 디지털 원본 | 6,804 | PDF 3,903점, JPEG 2,765점, TIFF 100점, PNG 36점 |
 
 제목이 같아도 다른 서지일 수 있습니다. [《史記》](https://www.shuge.org/view/song_ben_shi_ji/) 의 저술 시기는 전한이지만 수록 판본은 남송 경원 연간에 간행되었습니다. [《毛詩品物圖考》](https://www.shuge.org/view/mao_shi_pin_wu_tu_kao/) 는 중국 청대와 일본 에도 시대의 두 그룹으로 나뉩니다. [《天龍山石窟》](https://www.shuge.org/view/tian_long_shan_shi_ku/) 는 석굴의 조성 시기와 촬영 시기, 사진집 발행 연도를 구분합니다.
 
@@ -33,6 +33,57 @@
 중복을 제거한 서격의 공개 서지 2,015건을 모두 수록했습니다. 1,970건(97.77%)에 승인된 자료가 연결되며 45건은 서지만 있습니다. 조사한 파일 13,490건 중 누적 승인 수는 1,034건(7.66%), 4,620건(34.25%), 6,589건(48.84%)입니다. 분모에는 파생본과 시스템 파일도 포함되므로 완질 여부를 나타내지 않습니다.
 
 2차에서 3,586건을 추가했습니다. 보류된 310종 중 309종(1,692건), 옛 목록 1,197종(1,875건), 최초 수록분 보완 19건입니다. 3차에서는 기존 62종에 1,969건(JPEG 1,909건, PDF 54건, TIFF 6건)을 추가해 연결된 종수는 그대로입니다. 보류된 8,870건 중 6,901건이 남았습니다. 승인된 자료의 메타데이터만 배포합니다.
+
+### 5차 판본 대조
+
+[2026-12-28 09:06:31 (UTC+8)](https://culture.yoyopop.net/guji/shuge/?info=additions&batch=2026-12-28T09%3A06%3A31) · 38 PDF · 47 JPEG · 1 TIFF · `items.review_batch = 'versions'` · `items.review_evidence`
+
+895건을 개별 대조하여 기존 서지 31건에 86점을 추가했습니다. 전체 13,490점 중 6,804점(50.44%)을 공개했고 6,686점은 미공개입니다. 서격 원문에 명시된 판본, 이미지 규격, 권차와 용량을 확인했습니다. PDF만 표시된 경우 개별 이미지 공개 근거로 삼지 않았습니다.
+
+| 분류 | 서지 수 | 추가 전 자료 수 | 추가 자료 수 | 관련 서지 수 | 현재 자료 수 | 최근 추가일 |
+|---|---:|---:|---:|---:|---:|---|
+| 고서 | 1200 | 2565 | 29 | 22 | 2594 | 2026-12-28 |
+| 원고·필사본 | 50 | 345 | 0 | 0 | 345 | 2026-12-27 |
+| 회화 | 437 | 2334 | 4 | 3 | 2338 | 2026-12-28 |
+| 서예 | 143 | 230 | 0 | 0 | 230 | 2026-12-28 |
+| 탁본 | 50 | 704 | 50 | 5 | 754 | 2026-12-28 |
+| 지도 | 14 | 293 | 3 | 1 | 296 | 2026-12-28 |
+| 사진 | 88 | 280 | 0 | 0 | 280 | 2026-12-27 |
+| 전체 | 1970 | 6718 | 86 | 31 | 6804 | 2026-12-28 |
+
+| 書格 원문 및 작성자 | 추가 건수 | 서지 |
+|---|---:|---|
+| [万寿山五百罗汉图](https://old.shuge.org/ebook/wan-shou-shan-wu-bai-luo-han-tu/) · 未曾 | 39 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/a5510b5263a7e9e1) |
+| [颜勤礼碑](https://old.shuge.org/ebook/yan-qinli-bei/) · 未曾 | 7 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d68f017bbf9f72ed) |
+| [说文解字系传](https://www.shuge.org/view/shuo_wen_jie_zi_ji_chuan/) · 未曾 | 4 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/a57d155395fc8247) |
+| [皇朝礼器图式](https://www.shuge.org/view/huang_chao_li_qi_tu_shi/) · 未曾 | 4 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/de25428e7179e88a) |
+| [地图综要](https://www.shuge.org/view/di_tu_zong_yao/) · 未曾 | 3 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/c1d356f4b00b5b6c) |
+| [历代石刻墓志拓片.选辑](https://old.shuge.org/ebook/li-dai-shi-ke-mu-zhi-ta-pian/) · 未曾 | 2 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/455d5d23f5238ab0) |
+| [二刻拍案惊奇](https://old.shuge.org/ebook/er-ke-pai-an-jing-qi/) · 未曾 | 2 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/1636357addc51323) |
+| [九马图卷](https://www.shuge.org/view/jiu_ma_tu_juan/) · 未曾 | 2 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/25fc750c3cc92e4d) |
+| [重校韩夫人题红记](https://old.shuge.org/ebook/ti-hong-ji/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/fdea0d48f276b861) |
+| [重订出像附释标注琵琶记](https://old.shuge.org/ebook/xin-ke-chong-ding-chu-xiang-fu-shi-biao-zhu-pi-pa-ji/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/ea1259eefc0ee5cc) |
+| [喻世明言](https://old.shuge.org/ebook/yu-shi-ming-yan/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/db882a3bf8e41d3e) |
+| [一个澳大利亚人在中国](https://old.shuge.org/ebook/an-australian-in-china/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/c17c5b82d3c42c69) |
+| [石鼓砚拓本](https://old.shuge.org/ebook/shi-gu-yan-tuo-ben/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/92053dced3bcf34c) |
+| [醒世恒言](https://old.shuge.org/ebook/xing-shi-heng-yan/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d9c1dd6453bc0277) |
+| [镌像古本西游证道书](https://www.shuge.org/view/juan_xiang_gu_ben_xi_you_zheng_dao_shu/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/f61633f6920d39f1) |
+| [新撰醋葫芦小说](https://old.shuge.org/ebook/xin-zhuan-cu-hu-lu-xiao-shuo/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/641ad7118cd8c4ec) |
+| [今古奇观](https://old.shuge.org/ebook/jin-gu-qi-guan/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/9c2b3273aba2b58f) |
+| [All men are brothers](https://old.shuge.org/ebook/all-men-are-brothers/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/b9d3dd7ba74ba997) |
+| [樱华八十图](https://old.shuge.org/ebook/ying-hua-ba-shi-tu/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/683835f3be2b0b44) |
+| [吴郡名贤图传赞](https://www.shuge.org/view/wu_jun_ming_xian_tu_zhuan_zan/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/32a3845c1311591f) |
+| [神佛在中国](https://old.shuge.org/ebook/von-chinas-gottern/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/3815572016698b92) |
+| [四种争奇](https://old.shuge.org/ebook/si-zhong-zheng-qi/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/10f97c16cb1331b2) |
+| [狐媚丛谈](https://www.shuge.org/view/hu_mei_cong_tan/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/b09ea0ac8cf782da) |
+| [明宣宗行乐图卷](https://old.shuge.org/ebook/ming-xuan-zong-xing-le-tu-juan/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/d4e5895311c0c411) |
+| [新镌全像一见赏心编](https://old.shuge.org/ebook/yi-jian-shang-xin-bian/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/dfefc46a9aedf11e) |
+| [新镌批评绣像玉娇梨小传](https://old.shuge.org/ebook/yu-jiao-li/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/8134129743e0b879) |
+| [贯华堂第六才子书](https://old.shuge.org/ebook/guan-hua-tang-di-liu-cai-zi-shu/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/0d553a3b7c0c22a9) |
+| [新编剿闯小说](https://old.shuge.org/ebook/xin-bian-jiao-chuang-xiao-shuo/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/57c6154360030599) |
+| [摘锦奇音](https://old.shuge.org/ebook/zhai-jin-qi-yin/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/db69c8336b52df18) |
+| [科罗曼德海岸植物图谱](https://old.shuge.org/ebook/plants-of-the-coast-of-coromande/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/cf9134d5cc09916c) |
+| [南巡盛典](https://www.shuge.org/view/nan_xun_sheng_dian/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/e740f8939faea0b6) |
 
 ### 4차 개별 검토
 
@@ -64,11 +115,11 @@
 | [西湖志纂](https://www.shuge.org/view/xi_hu_zhi_zuan/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/03720c21f0661c73) |
 | [龙门二十品](https://old.shuge.org/ebook/longmen-er-shi-pin/) · 未曾 | 1 | [YoyoPop ↗](https://culture.yoyopop.net/guji/shuge/books/960405a63d3c0859) |
 
-[미공개 자료](https://culture.yoyopop.net/guji/shuge/?info=restricted) · 파일마다 주된 사유를 하나씩 집계했습니다. 미발표 또는 제한 361건, 미분류 1,581건, 그 외 미공개 4,830건입니다. 마지막 그룹의 세부 사유는 다음과 같습니다.
+[미공개 자료](https://culture.yoyopop.net/guji/shuge/?info=restricted) · 파일마다 주된 사유를 하나씩 집계했습니다. 미발표 또는 제한 361건, 미분류 1,581건, 그 외 미공개 4,744건입니다. 마지막 그룹의 세부 사유는 다음과 같습니다.
 
 | 사유 | 파일 수 | 검토 사항 |
 | --- | ---: | --- |
-| 관련 서지가 있으나 파일 또는 판본 미승인 | 895 | 판본, 권차, 이미지 순서, 규격 및 용량 우선 대조(PDF 202건, 이미지 693건) |
+| 관련 서지가 있으나 파일 또는 판본 미승인 | 809 | 판본, 권차, 이미지 순서, 규격 및 용량 우선 대조(PDF 164건, 이미지 645건) |
 | 압축 파일과 영상 | 30 | ZIP 28건의 내용 및 MP4 2건의 출처와 권리 확인 |
 | 미발표 목록과 같은 제목 | 1,375 | 판본과 소장처를 대조해 공개 여부 확인 |
 | 버클리 탁본 | 1,415 | 이미지별 소장 번호, 공개 근거와 이용 조건 확인 |
