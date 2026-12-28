@@ -6,6 +6,14 @@
 <!-- content -->
 # YoyoPop · Guji Catalog
 
+## Public metadata across the library
+
+| Titles | Readable titles | Locally catalogued, readable | Catalogue only | Item records | Readable items | Local items | Additions to Shuge titles | Withdrawn items |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 4,518 | 4,245 | 2,274 | 273 | 11,822 | 11,813 | 4,354 | 521 | 9 |
+
+Access labels describe the reading site. Item counts include withdrawn editions. The 44 additional Shuge listings without a match are outside the site total. No originals, images or storage locations are included.
+
 Start with a catalogue record to compare when and where different editions were produced, examine the evidence and open the digital copies. The catalogue draws on both Shuge sites and covers rare books, manuscripts, paintings, calligraphy, rubbings, maps and photographs.
 
 [Current Shuge collection](https://www.shuge.org/collections/) · [Earlier Shuge catalogue](https://old.shuge.org/ebooks/) · [Read on YoyoPop](https://culture.yoyopop.net/guji/shuge/) · [Data dictionary and checks](DATA.md) · [Data licence](RIGHTS.md)
@@ -87,7 +95,7 @@ Of 229 files checked individually, 96 join five existing records. For 133, the e
 
 [Library of Congress · 2021668851](https://www.loc.gov/item/2021668851/) · [Cleveland Museum of Art · 1977.5 · CC0](https://www.clevelandart.org/art/1977.5) · [国立公文書館 · 二次利用](https://www.digital.archives.go.jp/secondary-use)
 
-The 20 overlapping topics derive from titles and source keywords. Of 1,971 records, 1,323 identify at least one current holder and 648 are unresolved. There are 71 documented custody events for 36 records. Institutions may hold separate copies. Their order does not imply transfers. An empty array means no verified event. Creation and publication dates are distinct from acquisition dates.
+The 20 overlapping topics derive from titles and source keywords. Of 4,245 records, 3,166 identify at least one current holder and 1,079 are unresolved. There are 71 documented custody events for 36 records. Institutions may hold separate copies. Their order does not imply transfers. An empty array means no verified event. Creation and publication dates are distinct from acquisition dates.
 
 ### Fifth review of editions
 

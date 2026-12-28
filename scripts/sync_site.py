@@ -1,7 +1,7 @@
-"""Apply one verified public site projection to the existing Shuge source cohort."""
+"""Apply one verified public site projection to the full metadata catalogue."""
 
 import argparse
-from collections import defaultdict
+from collections import Counter, defaultdict
 import hashlib
 import json
 from pathlib import Path
@@ -57,17 +57,27 @@ def load_site(raw):
     check_stats(site["totals"], site["kinds"])
     require(isinstance(site["books"], list), "books array")
     for book in site["books"]:
-        require(set(book) == {"id", *SHARED, "description", "rights_note", "files"}, "book fields")
+        require(set(book) == {"id", "source", *SHARED, "description", "rights_note", "files"}, "book fields")
         text = {k: v for k, v in book.items() if k != "files"}
         require(all(isinstance(v, str) for v in text.values()), "book text")
         safe(text)
         require(set(book["category"].split("、")) <= set(KINDS), "category")
-        require(isinstance(book["files"], list) and book["files"] and book["access"] in ACCESS | {"mixed"}, "book access")
+        require(isinstance(book["files"], list) and book["access"] in ACCESS | {"mixed"}, "book access")
+        source = book["source"]
+        require(source in ("shuge", "compiled", "reference"), "book source")
+        require((source == "reference") == (book["access"] == "catalog_only"), "reference access")
+        require(book["files"] or source == "reference", "empty book")
         for item in book["files"]:
-            require(set(item) == {"id", "item_period", "access", "rights_note", "origins"}, "item fields")
+            require(set(item) == {"id", "item_period", "access", "rights_note", "origins", "source", "format", "bytes"}, "item fields")
             safe({k: v for k, v in item.items() if k != "origins"})
             require(item["access"] in ACCESS and item["item_period"] and
                     isinstance(item["rights_note"], str), "item access or dates")
+            require(re.fullmatch("[a-f0-9]{16}", item["id"]) and item["bytes"] > 0, "item identity")
+            if source == "shuge":
+                require(item["source"] in ("shuge", "addition"), "item source")
+            else:
+                require(item["source"] == "compiled", "compiled item")
+            require(item["source"] == "shuge" or item["access"] != "download", "metadata only")
             require(isinstance(item["origins"], list) and item["origins"], "empty origin")
             for origin in item["origins"]:
                 require("scope" in origin and set(origin) <= ORIGIN, "origin fields")
@@ -75,6 +85,13 @@ def load_site(raw):
                 require(all(isinstance(v, str) for v in origin.values()), "origin text")
             if item["access"] != "catalog_only":
                 require(book["access"] in ("mixed", item["access"]), "book and item access conflict")
+    books = site["books"]
+    totals = site["totals"]
+    files = [item for b in books for item in b["files"]]
+    require(len(books) == len({b["id"] for b in books}) == totals["catalogued"], "book coverage")
+    require(len(files) == len({f["id"] for f in files}), "duplicate item")
+    require(sum(f["access"] != "catalog_only" for f in files) == totals["files"], "file coverage")
+    require(sum(b["access"] != "catalog_only" for b in books) == totals["readable"], "reading coverage")
     return site
 
 
@@ -92,6 +109,10 @@ def summary(row, readable):
 
 
 def project(books, items, site):
+    # Keep the original bibliographic evidence. Rebuild all additions from the
+    # current projection so corrections and withdrawals cannot leave stale rows.
+    books = [b for b in books if b["status"] in ("matched", "source_only")]
+    items = [i for i in items if i["review_batch"] not in ("compiled", "addition")]
     by_id = {r["id"]: r for r in books if r["status"] == "matched"}
     files = {r["id"]: r for r in items}
     for row in books:
@@ -100,21 +121,37 @@ def project(books, items, site):
     production = []
     for book in site["books"]:
         key = book["id"]
-        require(key in by_id, "unexpected or duplicate book")
-        row = by_id.pop(key)
+        if book["source"] == "shuge":
+            require(key in by_id, "unexpected or duplicate book")
+            row = by_id.pop(key)
+        else:
+            row = dict(id=key, status=book["source"], source_title=book["title"],
+                       source_byline="悠遊泡泡", source_keywords=book["topics"] or book["category"],
+                       description=book["description"], item_label="本件", flags="")
+            books.append(row)
+        row["item_count"] = len(book["files"])
         row.update({k: book[k] for k in SHARED})
         row.update(site_description=book["description"], site_rights_note=book["rights_note"])
         groups = defaultdict(lambda: defaultdict(list))
         readable = 0
         for f in book["files"]:
-            require(f["id"] in files, "unexpected or duplicate item")
-            item = files.pop(f["id"])
-            require(item["book_id"] == key, "item reassigned")
+            if f["source"] == "shuge":
+                require(f["id"] in files, "unexpected or duplicate item")
+                item = files.pop(f["id"])
+                require(item["book_id"] == key, "item reassigned")
+                require((item["format"], item["bytes"]) == (f["format"], f["bytes"]), "source file mismatch")
+            else:
+                # Separate items unless there is reviewed evidence for a shared group.
+                gid = hashlib.sha256(("group:" + key + ":" + f["id"]).encode()).hexdigest()[:16]
+                item = dict(id=f["id"], book_id=key, group_id=gid, format=f["format"],
+                            bytes=f["bytes"], review_batch=f["source"])
+                items.append(item)
             item.update({k: f[k] for k in ("access", "rights_note", "item_period")})
             readable += f["access"] != "catalog_only"
             origins = json.dumps(f["origins"], sort_keys=True, ensure_ascii=False)
             groups[item["group_id"]][origins].append(item)
-        row["description"] = summary(row, readable)
+        if book["source"] == "shuge":
+            row["description"] = summary(row, readable)
         for group, partitions in groups.items():
             for origins, part in partitions.items():
                 gid = group
@@ -168,8 +205,10 @@ def sync(raw, root=ROOT):
             prefix, number = manifest["version"].rsplit(".", 1)
             manifest["version"] = f"{prefix}.{int(number)+1}"
         manifest["site_version"] = site["version"]
+        if "nas_check" in manifest and "nas_check_scope" not in manifest:
+            manifest["nas_check_scope"] = "shuge"
         manifest["coverage"] = dict(inventory_files=site["totals"]["scanned"],
-                                    batches=manifest["coverage"]["batches"],
+                                    batches=dict(Counter(i["review_batch"] for i in updates["items"])),
                                     totals=site["totals"], kinds=site["kinds"])
         db = build(verify=False, root=stage)
         manifest["counts"] = totals(db)

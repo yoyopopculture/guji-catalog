@@ -6,6 +6,14 @@
 <!-- content -->
 # Guji Catalog · Catalogue des livres anciens de YoyoPop
 
+## Métadonnées publiques du site
+
+| Titres | Lisibles | Catalogués localement et lisibles | Notices seules | Fiches de fichiers | Consultables | Fonds local | Ajouts à Shuge | Retirés |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 4,518 | 4,245 | 2,274 | 273 | 11,822 | 11,813 | 4,354 | 521 | 9 |
+
+Les droits d’accès concernent le site de lecture. Les fiches incluent les éditions retirées. Les 44 notices Shuge sans correspondance sont hors total. Aucun original, aucune image ni aucun chemin de stockage ne sont fournis.
+
 À partir d’une notice, comparez les dates et pays de production des éditions, consultez les sources et ouvrez les exemplaires numérisés. Le catalogue réunit les notices publiques des deux sites de Shuge sur les livres anciens, manuscrits, peintures, calligraphies, estampages, cartes et photographies.
 
 [Collection actuelle de Shuge](https://www.shuge.org/collections/) · [Ancien catalogue de Shuge](https://old.shuge.org/ebooks/) · [Lire sur YoyoPop](https://culture.yoyopop.net/guji/shuge/) · [Dictionnaire et contrôles](DATA.md) · [Licence des données](RIGHTS.md)
@@ -87,7 +95,7 @@ Sur 229 fichiers vérifiés, 96 rejoignent cinq notices. Pour 133 autres, l’é
 
 [Library of Congress · 2021668851](https://www.loc.gov/item/2021668851/) · [Cleveland Museum of Art · 1977.5 · CC0](https://www.clevelandart.org/art/1977.5) · [国立公文書館 · 二次利用](https://www.digital.archives.go.jp/secondary-use)
 
-Les 20 thèmes issus des titres et des mots-clés peuvent se recouper. Sur 1 971 notices, 1 323 identifient au moins une institution de conservation actuelle et 648 restent à préciser. Nous avons relevé 71 événements de provenance pour 36 notices. Les institutions peuvent détenir des exemplaires distincts. Leur ordre ne suppose aucun transfert. Un tableau vide indique une provenance sans événement vérifié. Les dates de création et de diffusion sont distinctes des dates d’acquisition.
+Les 20 thèmes issus des titres et des mots-clés peuvent se recouper. Sur 4 245 notices, 3 166 identifient au moins une institution de conservation actuelle et 1,079 restent à préciser. Nous avons relevé 71 événements de provenance pour 36 notices. Les institutions peuvent détenir des exemplaires distincts. Leur ordre ne suppose aucun transfert. Un tableau vide indique une provenance sans événement vérifié. Les dates de création et de diffusion sont distinctes des dates d’acquisition.
 
 ### Cinquième vérification des éditions
 

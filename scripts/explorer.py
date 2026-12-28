@@ -24,9 +24,9 @@ def render(db):
         g["formats"].append([r["format"], r["n"]])
     for r in db.execute("SELECT * FROM production ORDER BY group_id,sequence"):
         records[r["book_id"]]["groups"][r["group_id"]]["places"].append(dict(r))
-    for r in db.execute("SELECT id,book_id,group_id,item_period,access,rights_note FROM items ORDER BY id"):
+    for r in db.execute("SELECT id,book_id,group_id,item_period,access,rights_note,review_batch,format,bytes FROM items ORDER BY id"):
         records[r["book_id"]]["groups"][r["group_id"]]["items"].append(
-            [r["id"], r["item_period"], r["access"], r["rights_note"]]
+            [r["id"], r["item_period"], r["access"], r["rights_note"], r["review_batch"], r["format"], r["bytes"]]
         )
     stats = [dict(r) for r in db.execute("SELECT * FROM site_stats ORDER BY rowid")]
     raw = json.dumps(

@@ -20,9 +20,9 @@ class TestCatalogue(unittest.TestCase):
 
     def test_source_overlap(self):
         a = c.totals(self.db)
-        self.assertEqual(a["new_records"] + a["old_records"] - a["books"],
+        self.assertEqual(a["new_records"] + a["old_records"] - a["matched"] - a["source_only"],
                          self.db.execute("select count(*) from (select book_id from listings group by book_id having count(distinct series)=2)").fetchone()[0])
-        self.assertEqual(a["matched"] + a["source_only"], a["books"])
+        self.assertEqual(a["matched"] + a["compiled"] + a["reference"], a["catalogued"])
         self.assertEqual(
             self.db.execute(
                 "SELECT count(*) FROM books WHERE status='source_only' AND reader_url IS NOT NULL"
@@ -65,7 +65,7 @@ class TestCatalogue(unittest.TestCase):
         self.assertEqual(row[3], "未曾")
         self.assertIn("問經堂印譜", {r[1] for r in c.search(self.db, "九百三十五方印")})
         data = json.loads((c.ROOT / "snapshot.json").read_text(encoding="utf-8"))["coverage"]
-        self.assertEqual(sum(data["batches"].values()), 6947)
+        self.assertEqual(sum(n for k, n in data["batches"].items() if k not in ("compiled", "addition")), 6947)
         self.assertEqual(self.db.execute(
             "SELECT count(*), count(DISTINCT book_id), count(review_evidence) "
             "FROM items WHERE review_batch='recheck'"
@@ -82,7 +82,7 @@ class TestCatalogue(unittest.TestCase):
             "FROM items WHERE review_batch='sources'"
         ).fetchone(), (96, 5, 96))
         records = sync.load_site((c.ROOT / "data/site.json").read_bytes())["books"]
-        expected = {r["id"]: (r["topics"], r["custodians"], r["custody_history"]) for r in records}
+        expected = {r["id"]: (r["topics"], r["custodians"], r["custody_history"]) for r in records if r["source"] == "shuge"}
         self.assertEqual(len(expected), 1971)
         self.assertTrue(all(all(fields) for fields in expected.values()))
         actual = self.db.execute(
@@ -109,8 +109,27 @@ class TestCatalogue(unittest.TestCase):
             row = site["totals"] if kind == "全站去重" else site["kinds"][kind]
             self.assertEqual((sets, readable, files, remaining), tuple(row[k] for k in sync.METRICS))
             self.assertEqual(version, site["version"])
-        self.assertEqual(len(site["books"]), 1971)
-        self.assertEqual(sum(len(b["files"]) for b in site["books"]), 6947)
+        counts = c.totals(self.db)
+        self.assertEqual(len(site["books"]), counts["catalogued"])
+        self.assertEqual(counts["catalogued"] + counts["source_only"], counts["books"])
+        self.assertEqual(counts["catalogued"], site["totals"]["catalogued"])
+        self.assertEqual(counts["readable_items"], site["totals"]["files"])
+        self.assertEqual(counts["readable_books"], site["totals"]["readable"])
+        self.assertGreater(counts["compiled"], 0)
+        self.assertGreater(counts["reference"], 0)
+        self.assertGreater(counts["items"], 6947)
+        self.assertEqual({(b["id"], f["id"], f["format"], f["bytes"]) for b in site["books"] for f in b["files"]},
+                         set(self.db.execute("SELECT book_id,id,format,bytes FROM items")))
+        for batch in ("addition", "compiled"):
+            row = self.db.execute(
+                "SELECT b.title, i.id FROM items i JOIN books b ON b.id=i.book_id WHERE i.review_batch=? LIMIT 1",
+                (batch,)).fetchone()
+            self.assertEqual(c.search(self.db, row[1])[0][1], row[0])
+            self.assertFalse(self.db.execute(
+                "SELECT 1 FROM items WHERE review_batch=? AND access='download'", (batch,)).fetchone())
+        self.assertFalse(self.db.execute(
+            "SELECT 1 FROM books WHERE status IN ('compiled','reference') AND (source_url IS NOT NULL OR reader_url IS NOT NULL)"
+        ).fetchone())
         rows = self.db.execute("SELECT id,item_period,access,rights_note FROM items").fetchall()
         self.assertEqual(set(rows), {(f["id"], f["item_period"], f["access"], f["rights_note"])
                                     for b in site["books"] for f in b["files"]})
@@ -141,7 +160,8 @@ class TestCatalogue(unittest.TestCase):
             sync.check_stats(site["totals"], site["kinds"])
 
     def test_source_boundary(self):
-        first = json.loads((c.ROOT / "data/site.json").read_bytes())["books"][0]
+        first = next(b for b in json.loads((c.ROOT / "data/site.json").read_bytes())["books"]
+                     if b["source"] == "shuge")
         with self.assertRaisesRegex(ValueError, "unexpected or duplicate book"):
             sync.project([], [], {"books": [first]})
         book = {"id": first["id"], "status": "matched"}
@@ -210,4 +230,4 @@ class TestCatalogue(unittest.TestCase):
         self.assertEqual(sum(b["item_count"] for b in records), c.totals(self.db)["items"])
         self.assertNotIn("%%SNAPSHOT%%", content)
         self.assertNotIn("%%STATS%%", content)
-        self.assertEqual(sum(len(g["items"]) for b in records for g in b["groups"].values()), 6947)
+        self.assertEqual(sum(len(g["items"]) for b in records for g in b["groups"].values()), c.totals(self.db)["items"])

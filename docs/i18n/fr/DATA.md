@@ -10,14 +10,14 @@ L’instantané est au format JSON Lines en UTF-8. Les champs vides de la source
 
 ## Quatre jeux de données
 
-- **books** — Une notice par URL canonique. id reprend les 16 premiers chiffres hexadécimaux du SHA-256 de l’URL en UTF-8, à seule fin d’identification. source_url et source_title conservent le lien et le titre d’origine. title reprend le titre local ou, à défaut, celui de la source. matched signale un rapprochement effectué, source_only une source seule. Seules les notices matched ont un reader_url. item_count compte les fichiers rapprochés.
+- **books** Une notice par titre. Les identifiants Shuge dérivent des URL canoniques. matched indique une correspondance et source_only son absence. Les notices locales (compiled) et bibliographiques (reference) sans URL Shuge se relient par id.
 - **listings** — book_id renvoie à books.id. series vaut new ou old selon le catalogue. page donne le numéro de page lors de la capture, susceptible de changer. listing_title et entry_url conservent le titre et le lien affichés, doublons et redirections compris. Citer books.source_url.
 - **items** — id identifie le fichier dans ce jeu de données. book_id et group_id désignent la notice et le groupe de description. format, bytes et item_period précisent le format, la taille en octets et la période de production ou de prise de vue. Les emplacements restent privés. Les identifiants ne servent pas de sommes de contrôle du contenu.
 - **production** — group_id et sequence forment la clé primaire composée. Un groupe appartient à une notice et peut contenir plusieurs mentions. scope vaut domestic (en Chine), foreign (à l’étranger) ou unknown (indéterminé). country désigne le pays ou pouvoir politique de l’époque, period la formulation d’origine, edition_date la datation établie séparément, event l’événement tel que la publication, evidence les indices et réserves. Ne pas déduire le lieu de production de l’origine de l’auteur, du lieu de conservation ou de la langue.
 
 ## Notices communes et accès par fichier
 
-La `version` de `data/site.json` correspond à `site_version` dans `snapshot.json`. Les statistiques du site figurent dans `totals` et `kinds`, exportés dans `site_stats`. Seuls les fichiers rapprochés du catalogue Shuge initial sont détaillés. Pour reconstruire les tables, exécutez `python3 scripts/sync_site.py data/site.json` puis `make build`.
+La `version` de `data/site.json` correspond à `site_version` dans `snapshot.json`. Les statistiques du site figurent dans `totals` et `kinds`, exportés dans `site_stats`. Dans items.review_batch, compiled indique les fichiers catalogués localement et addition les ajouts aux titres Shuge. Les huit lots initiaux restent identifiables. Pour reconstruire les tables, exécutez `python3 scripts/sync_site.py data/site.json` puis `make build`.
 
 `books.site_description` et `books.site_rights_note` reprennent la description et les droits indiqués sur le site. Le champ `access` de la notice résume les versions consultables. `mixed` indique des droits variables. Vérifiez `items.access` et `items.rights_note` pour chaque fichier. `download` autorise le téléchargement, `read_only` la consultation seule et `catalog_only` limite l’accès à la notice. Vérifiez les conditions de réutilisation séparément.
 
@@ -27,7 +27,7 @@ books.category, era et subjects indiquent le type, la période de classement et 
 
 work_label et work_period décrivent la période de composition, de création ou du sujet photographié. item_label et item_period datent la production de l’édition, l’estampage ou la prise de vue. dating_note précise les indices. Voir production.event pour la publication des photos, distincte de la prise de vue. Les dates de vie de l’auteur, d’une préface, d’une postface, d’une entrée en collection ou d’une mise en ligne ne suffisent pas à dater l’œuvre.
 
-Sur 1 971 ensembles, 411 ont une période pour l’œuvre ou le sujet, 1 843 au moins un fichier daté, 371 les deux et 88 aucun des deux. Une période est disponible pour 6 305 fichiers. Elle peut être une date approximative, un intervalle ou une ère de règne.
+Sur 4 245 ensembles, 737 ont une période pour l’œuvre ou le sujet, 3 231 au moins un fichier daté, 619 les deux et 896 aucun des deux. Une période est disponible pour 8 459 fichiers. Elle peut être une date approximative, un intervalle ou une ère de règne.
 
 ## Méthode de rapprochement
 
@@ -45,9 +45,9 @@ Sur 1 971 ensembles, 411 ont une période pour l’œuvre ou le sujet, 1 843
 | spacing | Titres identiques après normalisation des espaces | 1 |
 | redirect | Redirection vérifiée | 2 |
 | same_title | Même titre mais URL canoniques distinctes | 77 |
-| work_unknown | Période de l’œuvre ou du sujet incertaine | 1,560 |
-| item_unknown | Au moins un fichier sans date établie | 166 |
-| multiple_groups | Plusieurs groupes d’éditions pour la même notice | 152 |
+| work_unknown | Période de l’œuvre ou du sujet incertaine | 3,508 |
+| item_unknown | Au moins un fichier sans date établie | 1,077 |
+| multiple_groups | Plusieurs groupes d’éditions pour la même notice | 406 |
 
 bibliography récapitule les notices. review regroupe les notices signalées ou sans autre donnée que la source. item_origins relie fichiers et mentions de production. Plusieurs mentions par groupe répètent le même fichier. Calculer les tailles et quantités directement dans items.
 
@@ -75,4 +75,4 @@ ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 WHEN 'sup
 
 `books.topics` · `books.custodians` · `books.custody_history` (JSON · date, text) · `books.custody_note` · `books.source_url` · `books.reference_url`
 
-Les 20 thèmes issus des titres et des mots-clés peuvent se recouper. Sur 1 971 notices, 1 323 identifient au moins une institution de conservation actuelle et 648 restent à préciser. Nous avons relevé 71 événements de provenance pour 36 notices. Les institutions peuvent détenir des exemplaires distincts. Leur ordre ne suppose aucun transfert. Un tableau vide indique une provenance sans événement vérifié. Les dates de création et de diffusion sont distinctes des dates d’acquisition.
+Les 20 thèmes issus des titres et des mots-clés peuvent se recouper. Sur 4 245 notices, 3 166 identifient au moins une institution de conservation actuelle et 1,079 restent à préciser. Nous avons relevé 71 événements de provenance pour 36 notices. Les institutions peuvent détenir des exemplaires distincts. Leur ordre ne suppose aucun transfert. Un tableau vide indique une provenance sans événement vérifié. Les dates de création et de diffusion sont distinctes des dates d’acquisition.

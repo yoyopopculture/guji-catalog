@@ -1,7 +1,7 @@
 PRAGMA foreign_keys=ON;
 CREATE TABLE books(
  id TEXT PRIMARY KEY NOT NULL, title TEXT NOT NULL, source_title TEXT NOT NULL,
- source_url TEXT NOT NULL UNIQUE, status TEXT NOT NULL CHECK(status IN ('source_only','matched')),
+ source_url TEXT UNIQUE, status TEXT NOT NULL CHECK(status IN ('source_only','matched','compiled','reference')),
  reader_url TEXT UNIQUE, item_count INTEGER NOT NULL CHECK(item_count>=0),
  category TEXT, era TEXT, subjects TEXT, topics TEXT, custodians TEXT, custody_history TEXT, custody_note TEXT, reference_url TEXT, responsibility TEXT, imprint TEXT, holding TEXT,
  rights_note TEXT, legacy_statement TEXT, work_label TEXT, work_period TEXT, item_label TEXT,
@@ -11,7 +11,9 @@ CREATE TABLE books(
  source_features TEXT, description TEXT NOT NULL CHECK(length(trim(description))>0),
  access TEXT NOT NULL CHECK(access IN ('download','read_only','mixed','catalog_only')),
  site_description TEXT, site_rights_note TEXT,
- CHECK((status='source_only' AND access='catalog_only' AND item_count=0 AND reader_url IS NULL)
+ CHECK((status='compiled' AND access='read_only' AND item_count>0 AND source_url IS NULL AND reader_url IS NULL)
+    OR (status='reference' AND access='catalog_only' AND source_url IS NULL AND reader_url IS NULL)
+    OR (status='source_only' AND access='catalog_only' AND item_count=0 AND reader_url IS NULL)
     OR (status='matched' AND topics IS NOT NULL AND custodians IS NOT NULL AND custody_history IS NOT NULL AND item_count>0 AND reader_url IS NOT NULL AND work_period IS NOT NULL
         AND item_period IS NOT NULL AND category IS NOT NULL))
 );
@@ -27,9 +29,9 @@ CREATE TABLE production(
 );
 CREATE TABLE items(
  id TEXT PRIMARY KEY NOT NULL, book_id TEXT NOT NULL REFERENCES books, group_id TEXT NOT NULL,
- format TEXT NOT NULL CHECK(format IN ('pdf','jpeg','png','tiff')),
+ format TEXT NOT NULL CHECK(format IN ('pdf','jpeg','png','tiff','zip')),
  bytes INTEGER NOT NULL CHECK(bytes>0), item_period TEXT NOT NULL,
- review_batch TEXT NOT NULL CHECK(review_batch IN ('initial','catalog','supplement','recheck','versions','sources','attachments','holdings')),
+ review_batch TEXT NOT NULL CHECK(review_batch IN ('initial','catalog','supplement','recheck','versions','sources','attachments','holdings','compiled','addition')),
  review_evidence TEXT,
  access TEXT NOT NULL CHECK(access IN ('download','read_only','catalog_only')), rights_note TEXT NOT NULL,
  CHECK((review_batch IN ('recheck','versions','sources','attachments','holdings') AND review_evidence IS NOT NULL AND length(trim(review_evidence))>0)

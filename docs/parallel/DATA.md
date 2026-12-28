@@ -33,12 +33,12 @@
 
 | 04 | DATA |
 | --- | --- |
-| **简体中文** | **books**　每个规范来源网址一笔。id 为网址 UTF-8 的 SHA-256 前 16 个十六进制字符，仅作识别。source_url、source_title 保留原站链接和题名。title 为站内显示题名，无站内资料时沿用来源题名。matched 表示曾与原件对照，source_only 只提供来源。reader_url 只用于前者。item_count 为本次对照件数。 |
-| **繁體中文** | **books**　每個規範來源網址一筆。id 為網址 UTF-8 的 SHA-256 前 16 個十六進位字元，僅作識別。source_url、source_title 保留原站連結和題名。title 為站內顯示題名，無站內資料時沿用來源題名。matched 表示曾與原件對照，source_only 只提供來源。reader_url 只用於前者。item_count 為本次對照件數。 |
-| **日本語** | **books** — 正規URLごとに1件。id はURLのUTF-8バイト列のSHA-256の先頭16桁の十六進表記で、識別専用です。source_url、source_title は元のリンクと題名です。title はサイト内の表示名、なければ元の題名です。matched は資料との照合済み、source_only は出典のみ。reader_url は前者のみ、item_count は照合点数です。 |
-| **한국어** | **books** — 대표 URL당 한 건입니다. id 는 URL의 UTF-8 바이트에 대한 SHA-256의 앞 16자리 16진수로 식별에만 씁니다. source_url 과 source_title 은 원래 링크와 제목입니다. title 은 사이트 표시명이며 없으면 출처 제목을 씁니다. matched 는 원본과 대조한 기록이며 source_only 는 출처만 있습니다. reader_url 은 전자에만 있으며 item_count 는 대조한 원본 수입니다. |
-| **English** | **books** — One row per canonical source URL. id is the first 16 hexadecimal characters of the SHA-256 of its UTF-8 bytes, for identification only. source_url and source_title retain the link and title. title uses the local display title or falls back to the source. matched records a historical item match, source_only gives only the source. Only matched records have reader_url. item_count counts matched items. |
-| **Français** | **books** — Une notice par URL canonique. id reprend les 16 premiers chiffres hexadécimaux du SHA-256 de l’URL en UTF-8, à seule fin d’identification. source_url et source_title conservent le lien et le titre d’origine. title reprend le titre local ou, à défaut, celui de la source. matched signale un rapprochement effectué, source_only une source seule. Seules les notices matched ont un reader_url. item_count compte les fichiers rapprochés. |
+| **简体中文** | **books** 每套一条。书格沿用来源网址标识，matched 为已对照，source_only 仅存原目。compiled 为本站自编，reference 为仅查目。后两者无书格网址，按 id 关联。 |
+| **繁體中文** | **books** 每套一筆。書格沿用來源網址識別碼，matched 為已對照，source_only 僅存原目。compiled 為本站自編，reference 為僅查目。後兩者無書格網址，按 id 關聯。 |
+| **日本語** | **books** 書誌ごとに1件。書格の識別子は正規URLに基づき、matched は照合済み、source_only は未照合です。独自目録 compiled と書誌のみの reference に書格URLはなく、id で関連付けます。 |
+| **한국어** | **books** 서지당 한 건입니다. 슈거 ID는 대표 URL에서 만들며 matched는 대조 완료, source_only는 미대조입니다. 자체 편목 compiled와 서지만 있는 reference는 슈거 URL 없이 id로 연결합니다. |
+| **English** | **books** One row per title. Shuge IDs derive from canonical URLs. matched denotes a match and source_only an unmatched listing. Locally catalogued titles (compiled) and catalogue-only records (reference) have no Shuge URL. Join on id. |
+| **Français** | **books** Une notice par titre. Les identifiants Shuge dérivent des URL canoniques. matched indique une correspondance et source_only son absence. Les notices locales (compiled) et bibliographiques (reference) sans URL Shuge se relient par id. |
 
 | 05 | DATA |
 | --- | --- |
@@ -78,12 +78,12 @@
 
 | 09 | DATA |
 | --- | --- |
-| **简体中文** | `data/site.json` 的 `version` 与 `snapshot.json` 的 `site_version` 相同。全站汇总见 `totals` 和 `kinds`，另导出为 `site_stats`。分件明细只涵盖原有书格对照范围。用 `python3 scripts/sync_site.py data/site.json` 重建对照，再执行 `make build`。 |
-| **繁體中文** | `data/site.json` 的 `version` 與 `snapshot.json` 的 `site_version` 相同。全站彙總見 `totals` 和 `kinds`，另匯出為 `site_stats`。分件明細只涵蓋原有書格對照範圍。用 `python3 scripts/sync_site.py data/site.json` 重建對照，再執行 `make build`。 |
-| **日本語** | `data/site.json` の `version` は `snapshot.json` の `site_version` と同じです。サイト全体の集計は `totals` と `kinds` にあり、`site_stats` として出力します。明細は当初の書格照合分のみです。`python3 scripts/sync_site.py data/site.json` で再生成し、`make build` を実行します。 |
-| **한국어** | `data/site.json`의 `version`은 `snapshot.json`의 `site_version`과 같습니다. 사이트 전체 통계는 `totals`와 `kinds`에 있으며 `site_stats`로 내보냅니다. 개별 파일은 처음 대조한 슈거 목록만 포함합니다. `python3 scripts/sync_site.py data/site.json`으로 다시 생성한 뒤 `make build`를 실행하세요. |
-| **English** | The `version` in `data/site.json` equals `site_version` in `snapshot.json`. Site counts appear in `totals` and `kinds` and export as `site_stats`. Item details cover the original Shuge matches. Run `python3 scripts/sync_site.py data/site.json` to regenerate the tables, then `make build`. |
-| **Français** | La `version` de `data/site.json` correspond à `site_version` dans `snapshot.json`. Les statistiques du site figurent dans `totals` et `kinds`, exportés dans `site_stats`. Seuls les fichiers rapprochés du catalogue Shuge initial sont détaillés. Pour reconstruire les tables, exécutez `python3 scripts/sync_site.py data/site.json` puis `make build`. |
+| **简体中文** | `data/site.json` 的 `version` 与 `snapshot.json` 的 `site_version` 相同。全站汇总见 `totals` 和 `kinds`，另导出为 `site_stats`。items.review_batch 中 compiled 为本站自编分件，addition 为既有书目的增补分件。其余八批保留书格对照记录。用 `python3 scripts/sync_site.py data/site.json` 重建对照，再执行 `make build`。 |
+| **繁體中文** | `data/site.json` 的 `version` 與 `snapshot.json` 的 `site_version` 相同。全站彙總見 `totals` 和 `kinds`，另匯出為 `site_stats`。items.review_batch 的 compiled 為本站自編分件，addition 為既有書目的增補分件。其餘八批保留書格對照記錄。用 `python3 scripts/sync_site.py data/site.json` 重建對照，再執行 `make build`。 |
+| **日本語** | `data/site.json` の `version` は `snapshot.json` の `site_version` と同じです。サイト全体の集計は `totals` と `kinds` にあり、`site_stats` として出力します。items.review_batch の compiled は独自資料、addition は書格の既存書誌に追加した資料です。従来の8回分も区別できます。`python3 scripts/sync_site.py data/site.json` で再生成し、`make build` を実行します。 |
+| **한국어** | `data/site.json`의 `version`은 `snapshot.json`의 `site_version`과 같습니다. 사이트 전체 통계는 `totals`와 `kinds`에 있으며 `site_stats`로 내보냅니다. items.review_batch의 compiled는 자체 편목 자료, addition은 기존 슈거 서지에 추가한 자료입니다. 기존 여덟 차례의 대조 기록도 유지합니다. `python3 scripts/sync_site.py data/site.json`으로 다시 생성한 뒤 `make build`를 실행하세요. |
+| **English** | The `version` in `data/site.json` equals `site_version` in `snapshot.json`. Site counts appear in `totals` and `kinds` and export as `site_stats`. In items.review_batch, compiled identifies locally catalogued items and addition identifies new items for existing Shuge titles. The eight original batches retain their provenance. Run `python3 scripts/sync_site.py data/site.json` to regenerate the tables, then `make build`. |
+| **Français** | La `version` de `data/site.json` correspond à `site_version` dans `snapshot.json`. Les statistiques du site figurent dans `totals` et `kinds`, exportés dans `site_stats`. Dans items.review_batch, compiled indique les fichiers catalogués localement et addition les ajouts aux titres Shuge. Les huit lots initiaux restent identifiables. Pour reconstruire les tables, exécutez `python3 scripts/sync_site.py data/site.json` puis `make build`. |
 
 | 10 | DATA |
 | --- | --- |
@@ -123,12 +123,12 @@
 
 | 14 | DATA |
 | --- | --- |
-| **简体中文** | 1,971 套中，411 套可列作品或对象分期，1,843 套至少一件可列本件年代，两者兼有 371 套，两栏均待考 88 套。共有 6,305 件原件可列本件分期。「可列分期」涵盖约年、时段及年号，不代表精确年份。 |
-| **繁體中文** | 1,971 套中，411 套可列作品或對象分期，1,843 套至少一件可列本件年代，兩者兼有 371 套，兩欄均待考 88 套。共有 6,305 件原件可列本件分期。「可列分期」涵蓋約年、時段及年號，不代表精確年份。 |
-| **日本語** | 1,971組中、作品・被写体の年代があるもの411組、最低1点の資料年代があるもの1,843組、両方あるもの371組、両方未確定のもの88組です。資料6,305点に年代があります。概年、期間、年号も含み、年を確定したとは限りません。 |
-| **한국어** | 1,971세트 중 작품이나 피사체의 연대가 있는 것은 411세트, 원본 한 점 이상에 연대가 있는 것은 1,843세트, 둘 다 있는 것은 371세트, 둘 다 미확정인 것은 88세트입니다. 원본 6,305점에 연대가 있습니다. 추정 연도, 기간, 연호도 포함하므로 정확한 연도만 뜻하지 않습니다. |
-| **English** | Of 1,971 sets, 411 have a period for the work or subject, 1,843 have at least one dated item, 371 have both and 88 have neither. Periods are available for 6,305 items and may be approximate dates, intervals or reign eras. |
-| **Français** | Sur 1 971 ensembles, 411 ont une période pour l’œuvre ou le sujet, 1 843 au moins un fichier daté, 371 les deux et 88 aucun des deux. Une période est disponible pour 6 305 fichiers. Elle peut être une date approximative, un intervalle ou une ère de règne. |
+| **简体中文** | 4,245 套中，737 套可列作品或对象分期，3,231 套至少一件可列本件年代，两者兼有 619 套，两栏均待考 896 套。共有 8,459 件原件可列本件分期。「可列分期」涵盖约年、时段及年号，不代表精确年份。 |
+| **繁體中文** | 4,245 套中，737 套可列作品或對象分期，3,231 套至少一件可列本件年代，兩者兼有 619 套，兩欄均待考 896 套。共有 8,459 件原件可列本件分期。「可列分期」涵蓋約年、時段及年號，不代表精確年份。 |
+| **日本語** | 4,245組中、作品・被写体の年代があるもの737組、最低1点の資料年代があるもの3,231組、両方あるもの619組、両方未確定のもの896組です。資料8,459点に年代があります。概年、期間、年号も含み、年を確定したとは限りません。 |
+| **한국어** | 4,245세트 중 작품이나 피사체의 연대가 있는 것은 737세트, 원본 한 점 이상에 연대가 있는 것은 3,231세트, 둘 다 있는 것은 619세트, 둘 다 미확정인 것은 896세트입니다. 원본 8,459점에 연대가 있습니다. 추정 연도, 기간, 연호도 포함하므로 정확한 연도만 뜻하지 않습니다. |
+| **English** | Of 4,245 sets, 737 have a period for the work or subject, 3,231 have at least one dated item, 619 have both and 896 have neither. Periods are available for 8,459 items and may be approximate dates, intervals or reign eras. |
+| **Français** | Sur 4 245 ensembles, 737 ont une période pour l’œuvre ou le sujet, 3 231 au moins un fichier daté, 619 les deux et 896 aucun des deux. Une période est disponible pour 8 459 fichiers. Elle peut être une date approximative, un intervalle ou une ère de règne. |
 
 | 15 | DATA |
 | --- | --- |
@@ -240,30 +240,30 @@
 
 | 27 | DATA |
 | --- | --- |
-| **简体中文** | work_unknown · 作品或对象年代待考 · 1,560 |
-| **繁體中文** | work_unknown · 作品或對象年代待考 · 1,560 |
-| **日本語** | work_unknown · 作品または被写体の年代未確定 · 1,560 |
-| **한국어** | work_unknown · 작품이나 피사체의 연대 미확정 · 1,560 |
-| **English** | work_unknown · Work or subject date unresolved · 1,560 |
-| **Français** | work_unknown · Période de l’œuvre ou du sujet incertaine · 1,560 |
+| **简体中文** | work_unknown · 作品或对象年代待考 · 3,508 |
+| **繁體中文** | work_unknown · 作品或對象年代待考 · 3,508 |
+| **日本語** | work_unknown · 作品または被写体の年代未確定 · 3,508 |
+| **한국어** | work_unknown · 작품이나 피사체의 연대 미확정 · 3,508 |
+| **English** | work_unknown · Work or subject date unresolved · 3,508 |
+| **Français** | work_unknown · Période de l’œuvre ou du sujet incertaine · 3,508 |
 
 | 28 | DATA |
 | --- | --- |
-| **简体中文** | item_unknown · 至少一件本件年代待考 · 166 |
-| **繁體中文** | item_unknown · 至少一件本件年代待考 · 166 |
-| **日本語** | item_unknown · 少なくとも1点の資料年代が未確定 · 166 |
-| **한국어** | item_unknown · 원본 한 점 이상의 연대 미확정 · 166 |
-| **English** | item_unknown · At least one item lacks a date · 166 |
-| **Français** | item_unknown · Au moins un fichier sans date établie · 166 |
+| **简体中文** | item_unknown · 至少一件本件年代待考 · 1,077 |
+| **繁體中文** | item_unknown · 至少一件本件年代待考 · 1,077 |
+| **日本語** | item_unknown · 少なくとも1点の資料年代が未確定 · 1,077 |
+| **한국어** | item_unknown · 원본 한 점 이상의 연대 미확정 · 1,077 |
+| **English** | item_unknown · At least one item lacks a date · 1,077 |
+| **Français** | item_unknown · Au moins un fichier sans date établie · 1,077 |
 
 | 29 | DATA |
 | --- | --- |
-| **简体中文** | multiple_groups · 同一书目有多组版本著录 · 152 |
-| **繁體中文** | multiple_groups · 同一書目有多組版本著錄 · 152 |
-| **日本語** | multiple_groups · 一書誌に複数の版の記述グループがある · 152 |
-| **한국어** | multiple_groups · 서지 하나에 여러 판본 기술 그룹이 있음 · 152 |
-| **English** | multiple_groups · Multiple edition groups for a single record · 152 |
-| **Français** | multiple_groups · Plusieurs groupes d’éditions pour la même notice · 152 |
+| **简体中文** | multiple_groups · 同一书目有多组版本著录 · 406 |
+| **繁體中文** | multiple_groups · 同一書目有多組版本著錄 · 406 |
+| **日本語** | multiple_groups · 一書誌に複数の版の記述グループがある · 406 |
+| **한국어** | multiple_groups · 서지 하나에 여러 판본 기술 그룹이 있음 · 406 |
+| **English** | multiple_groups · Multiple edition groups for a single record · 406 |
+| **Français** | multiple_groups · Plusieurs groupes d’éditions pour la même notice · 406 |
 
 | 30 | DATA |
 | --- | --- |
@@ -354,9 +354,9 @@ ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 WHEN 'sup
 
 | 40 | DATA |
 | --- | --- |
-| **简体中文** | 内容主题取自题名和来源关键词，20 个主题可交叉统计。1,971 套中 1,323 套至少有一家可辨的现藏机构，648 套待考。36 套有 71 条递藏事件。并列机构可能各藏不同版本，不代表先后转藏。空数组表示暂无可靠事件。成书和开放日期不算入藏时间。 |
-| **繁體中文** | 內容主題依題名和來源關鍵詞整理，20 個主題可交叉統計。1,971 套中 1,323 套至少有一家可辨的現藏機構，648 套待考。36 套有 71 條遞藏事件。並列機構可能各藏不同版本，不代表先後轉藏。空陣列表示暫無可靠事件。成書和開放日期不算入藏時間。 |
-| **日本語** | 題名と出典の索引語に基づく 20 主題は重複可能です。1,971 件中 1,323 件で少なくとも一つの現所蔵機関を特定し、648 件は未詳です。36 件に 71 件の来歴を記録しました。複数の機関は別の伝本を含み、移管順を示しません。空の配列は来歴未確認を示します。成立・公開日は収蔵日と区別します。 |
-| **한국어** | 제목과 출처 키워드에 따른 20개 주제는 중복될 수 있습니다. 1,971건 중 1,323건에서 현재 소장처를 하나 이상 확인했고 648건은 미상입니다. 36건에 소장 이력 71건을 기록했습니다. 여러 소장처는 서로 다른 판본을 가리킬 수 있어 이관 순서를 뜻하지 않습니다. 빈 배열은 확인된 이력이 없음을 뜻합니다. 제작일과 공개일은 입수일과 구분합니다. |
-| **English** | The 20 overlapping topics derive from titles and source keywords. Of 1,971 records, 1,323 identify at least one current holder and 648 are unresolved. There are 71 documented custody events for 36 records. Institutions may hold separate copies. Their order does not imply transfers. An empty array means no verified event. Creation and publication dates are distinct from acquisition dates. |
-| **Français** | Les 20 thèmes issus des titres et des mots-clés peuvent se recouper. Sur 1 971 notices, 1 323 identifient au moins une institution de conservation actuelle et 648 restent à préciser. Nous avons relevé 71 événements de provenance pour 36 notices. Les institutions peuvent détenir des exemplaires distincts. Leur ordre ne suppose aucun transfert. Un tableau vide indique une provenance sans événement vérifié. Les dates de création et de diffusion sont distinctes des dates d’acquisition. |
+| **简体中文** | 内容主题取自题名和来源关键词，20 个主题可交叉统计。4,245 套中 3,166 套至少有一家可辨的现藏机构，1,079 套待考。36 套有 71 条递藏事件。并列机构可能各藏不同版本，不代表先后转藏。空数组表示暂无可靠事件。成书和开放日期不算入藏时间。 |
+| **繁體中文** | 內容主題依題名和來源關鍵詞整理，20 個主題可交叉統計。4,245 套中 3,166 套至少有一家可辨的現藏機構，1,079 套待考。36 套有 71 條遞藏事件。並列機構可能各藏不同版本，不代表先後轉藏。空陣列表示暫無可靠事件。成書和開放日期不算入藏時間。 |
+| **日本語** | 題名と出典の索引語に基づく 20 主題は重複可能です。4,245 件中 3,166 件で少なくとも一つの現所蔵機関を特定し、1,079 件は未詳です。36 件に 71 件の来歴を記録しました。複数の機関は別の伝本を含み、移管順を示しません。空の配列は来歴未確認を示します。成立・公開日は収蔵日と区別します。 |
+| **한국어** | 제목과 출처 키워드에 따른 20개 주제는 중복될 수 있습니다. 4,245건 중 3,166건에서 현재 소장처를 하나 이상 확인했고 1,079건은 미상입니다. 36건에 소장 이력 71건을 기록했습니다. 여러 소장처는 서로 다른 판본을 가리킬 수 있어 이관 순서를 뜻하지 않습니다. 빈 배열은 확인된 이력이 없음을 뜻합니다. 제작일과 공개일은 입수일과 구분합니다. |
+| **English** | The 20 overlapping topics derive from titles and source keywords. Of 4,245 records, 3,166 identify at least one current holder and 1,079 are unresolved. There are 71 documented custody events for 36 records. Institutions may hold separate copies. Their order does not imply transfers. An empty array means no verified event. Creation and publication dates are distinct from acquisition dates. |
+| **Français** | Les 20 thèmes issus des titres et des mots-clés peuvent se recouper. Sur 4 245 notices, 3 166 identifient au moins une institution de conservation actuelle et 1,079 restent à préciser. Nous avons relevé 71 événements de provenance pour 36 notices. Les institutions peuvent détenir des exemplaires distincts. Leur ordre ne suppose aucun transfert. Un tableau vide indique une provenance sans événement vérifié. Les dates de création et de diffusion sont distinctes des dates d’acquisition. |

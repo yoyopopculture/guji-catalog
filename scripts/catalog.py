@@ -33,7 +33,8 @@ def safe(row):
             continue
         require(isinstance(v, str), "non-text " + key)
         if key in ("id", "book_id", "group_id"):
-            require(re.fullmatch("[a-f0-9]{16}", v), "invalid ID")
+            require(re.fullmatch("[a-f0-9]{16}", v) or
+                    (key != "group_id" and re.fullmatch("ref-[a-z0-9-]{1,48}", v)), "invalid ID")
         if key.endswith("_url"):
             continue
         require(
@@ -61,7 +62,7 @@ def insert(db, table, row):
                 "https://www.shuge.org/view/gu_jin_xiao_shuo/",
                 "https://www.shuge.org/view/yu_xuan_tang_song_shi_chun/",
             }, "collection source")
-        if row["status"] == "matched":
+        if row["status"] in ("matched", "compiled"):
             events = json.loads(row.get("custody_history", "null"))
             require(isinstance(events, list), "history")
             for event in events:
@@ -69,20 +70,24 @@ def insert(db, table, row):
                         and all(isinstance(x, str) and x.strip() for x in event.values()), "event")
                 safe(event)
             require(row.get("topics") and row.get("custodians"), "collection fields")
-        u = row["source_url"]
-        require(
-            re.fullmatch(
-                r"https://(?:www\.shuge\.org/view|old\.shuge\.org/ebook)/[A-Za-z0-9_%.-]+/",
-                u,
+        if row["status"] in ("compiled", "reference"):
+            require(not any(row.get(k) for k in ("source_url", "reference_url", "reader_url")), "unexpected URL")
+            require(row["id"].startswith("ref-") == (row["status"] == "reference"), "book namespace")
+        else:
+            u = row["source_url"]
+            require(
+                re.fullmatch(
+                    r"https://(?:www\.shuge\.org/view|old\.shuge\.org/ebook)/[A-Za-z0-9_%.-]+/",
+                    u,
+                )
+                and uid(u) == row["id"],
+                "source mismatch",
             )
-            and uid(u) == row["id"],
-            "source mismatch",
-        )
-        require(
-            row.get("reader_url")
-            == (READER + row["id"] if row["status"] == "matched" else None),
-            "reader mismatch",
-        )
+            require(
+                row.get("reader_url")
+                == (READER + row["id"] if row["status"] == "matched" else None),
+                "reader mismatch",
+            )
     if table == "listings":
         u = row["entry_url"].replace("https://new.shuge.org/", "https://www.shuge.org/")
         require(
@@ -107,7 +112,7 @@ def validate(db):
             "item count",
         ),
         (
-            "SELECT id FROM books EXCEPT SELECT book_id FROM listings",
+            "SELECT id FROM books WHERE status IN ('matched','source_only') EXCEPT SELECT book_id FROM listings",
             "no source listing",
         ),
         (
@@ -179,12 +184,15 @@ def totals(db):
     }
     for key, sql in {
         "matched": "SELECT count(*) FROM books WHERE status='matched'",
+        "catalogued": "SELECT count(*) FROM books WHERE status<>'source_only'",
+        "compiled": "SELECT count(*) FROM books WHERE status='compiled'",
+        "reference": "SELECT count(*) FROM books WHERE status='reference'",
         "source_only": "SELECT count(*) FROM books WHERE status='source_only'",
         "readable_books": "SELECT count(DISTINCT book_id) FROM items WHERE access<>'catalog_only'",
         "readable_items": "SELECT count(*) FROM items WHERE access<>'catalog_only'",
         "groups": "SELECT count(DISTINCT group_id) FROM items",
         "bytes": "SELECT sum(bytes) FROM items",
-        "work_dated": "SELECT count(*) FROM books WHERE work_period<>'待考'",
+        "work_dated": "SELECT count(*) FROM books WHERE work_period NOT IN ('待考','')",
         "items_dated": "SELECT count(*) FROM items WHERE item_period<>'待考'",
         "books_with_dated_items": "SELECT count(DISTINCT book_id) FROM items WHERE item_period<>'待考'",
         "new_records": "SELECT count(DISTINCT book_id) FROM listings WHERE series='new'",
@@ -215,7 +223,7 @@ def export(db, directory):
 
 
 def compare(db, folder):
-    for k, u in db.execute("SELECT id,source_url FROM books"):
+    for k, u in db.execute("SELECT id,source_url FROM books WHERE source_url IS NOT NULL"):
         page = (folder / k).read_text(encoding="utf-8")
         title, meta = detail(page, u)
         cur = db.execute("SELECT * FROM books WHERE id=?", (k,))
@@ -254,7 +262,7 @@ def compare(db, folder):
 
 def search(db, term):
     sql = """SELECT DISTINCT b.id,b.title,b.work_period,b.item_period,b.item_count,b.source_url
-           FROM books b JOIN listings l ON b.id=l.book_id LEFT JOIN production p ON b.id=p.book_id
+           FROM books b LEFT JOIN listings l ON b.id=l.book_id LEFT JOIN production p ON b.id=p.book_id
            WHERE instr(b.title,?) OR instr(b.source_title,?) OR instr(l.listing_title,?)
               OR instr(b.responsibility,?) OR instr(b.legacy_statement,?) OR instr(p.country,?)
               OR instr(b.source_keywords,?) OR instr(b.description,?) OR instr(b.source_features,?)

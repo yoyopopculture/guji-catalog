@@ -1,20 +1,23 @@
 {
-  "version": "2026.12.28.8",
+  "version": "2026.12.28.9",
   "as_of": "2026-12-28",
   "counts": {
-    "books": 2015,
+    "books": 4562,
     "listings": 2246,
-    "production": 2215,
-    "items": 6947,
+    "production": 7090,
+    "items": 11822,
     "matched": 1971,
+    "catalogued": 4518,
+    "compiled": 2274,
+    "reference": 273,
     "source_only": 44,
-    "readable_books": 1971,
-    "readable_items": 6941,
-    "groups": 2210,
-    "bytes": 2150096946647,
-    "work_dated": 411,
-    "items_dated": 6305,
-    "books_with_dated_items": 1843,
+    "readable_books": 4245,
+    "readable_items": 11813,
+    "groups": 7085,
+    "bytes": 3119558599235,
+    "work_dated": 737,
+    "items_dated": 8459,
+    "books_with_dated_items": 3233,
     "new_records": 774,
     "old_records": 1464
   },
@@ -25,24 +28,26 @@
   ],
   "data_license": "CC-BY-4.0",
   "sha256": {
-    "books": "522e5d42e56e14b2d4a541a9061aa968e5b54065440cc7903028a0428a4fcca3",
+    "books": "218b8aebaabc76669ac827c43be4bdbc9c59c064e2dc4bd428f1417e7c0ccd4f",
     "listings": "630a3785804098eda3483ae4fdbb9af58de8a1067da236b8b59dc6616a7b9c9f",
-    "production": "0b87a12e92e2ed8d4915eaf2201d929d61a0e286d7ade341b0f23c3e16a96aa3",
-    "items": "e0be88df299cbe11b8a7d9816ec1b5a752210656a4e2b5923a899d891a6b62b6",
-    "site": "18630736d4993f543ba1b3a817bbc2f38a0d87f28521850b1655f2630703a212"
+    "production": "17fca366f6fed69c31808cfae3e8fe7853a9b2b5746d615c16d95406431ac6e1",
+    "items": "30d81dc6967d0cdfa48ca8aaa1b68e1d65e1b4669cb4acb332c56e4137220326",
+    "site": "1debd9cd9343430507a63e20402d33afef9f1bb96429b0780509c15692e117af"
   },
   "revised": "2026-12-29",
   "coverage": {
     "inventory_files": 13490,
     "batches": {
-      "initial": 1034,
       "catalog": 3586,
       "supplement": 1969,
       "recheck": 129,
-      "versions": 86,
+      "initial": 1034,
       "sources": 96,
+      "versions": 86,
       "attachments": 16,
-      "holdings": 31
+      "holdings": 31,
+      "addition": 521,
+      "compiled": 4354
     },
     "totals": {
       "catalogued": 4518,
@@ -105,5 +110,6 @@
     "changed": [],
     "missing": []
   },
-  "site_version": "bcdd5672a9b79bb48818ad71c76e37802603a26642c1dd4bc673f7c59d8a22dd"
+  "site_version": "fc3a9235090dd64c796c7f4938aa1e46195225490db1f05d93d105bc5be18ec3",
+  "nas_check_scope": "shuge"
 }

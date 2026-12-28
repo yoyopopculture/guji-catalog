@@ -10,14 +10,14 @@ UTF-8のJSON Lines形式です。出典の空欄は省略でき、出力時にSQ
 
 ## 四つのデータセット
 
-- **books** — 正規URLごとに1件。id はURLのUTF-8バイト列のSHA-256の先頭16桁の十六進表記で、識別専用です。source_url、source_title は元のリンクと題名です。title はサイト内の表示名、なければ元の題名です。matched は資料との照合済み、source_only は出典のみ。reader_url は前者のみ、item_count は照合点数です。
+- **books** 書誌ごとに1件。書格の識別子は正規URLに基づき、matched は照合済み、source_only は未照合です。独自目録 compiled と書誌のみの reference に書格URLはなく、id で関連付けます。
 - **listings** — book_id は books.id を参照します。series の new と old は新旧の目録を表します。page は取得時のページ番号で変わる場合があります。listing_title と entry_url は目録の題名とリンクを重複や転送も含めて残します。引用には books.source_url を使います。
 - **items** — id は資料の識別子、book_id と group_id は書誌と記述グループの識別子です。format、bytes、item_period は形式、バイト数、制作または撮影の年代です。ファイルの場所は公開しません。IDは内容のチェックサムには使えません。
 - **production** — group_id と sequence が複合主キーです。各グループは一つの書誌に属し、複数の制作記録を持てます。scope は domestic（中国国内）、foreign（国外）、unknown（未確定）。country は制作当時の国または政権、period は年代の原表記、edition_date は別途考証した制作年代、event は出版などの出来事、evidence は根拠と留保事項です。作者の出身地、現所蔵地、言語から制作地を推定しません。
 
 ## 書誌の共有と資料別の利用条件
 
-`data/site.json` の `version` は `snapshot.json` の `site_version` と同じです。サイト全体の集計は `totals` と `kinds` にあり、`site_stats` として出力します。明細は当初の書格照合分のみです。`python3 scripts/sync_site.py data/site.json` で再生成し、`make build` を実行します。
+`data/site.json` の `version` は `snapshot.json` の `site_version` と同じです。サイト全体の集計は `totals` と `kinds` にあり、`site_stats` として出力します。items.review_batch の compiled は独自資料、addition は書格の既存書誌に追加した資料です。従来の8回分も区別できます。`python3 scripts/sync_site.py data/site.json` で再生成し、`make build` を実行します。
 
 `books.site_description` と `books.site_rights_note` はサイトの説明と権利注記です。書誌の `access` は閲覧可能な各版の状態をまとめ、`mixed` は条件が異なることを示します。個別に `items.access` と `items.rights_note` を確認してください。`download` はダウンロード可、`read_only` は閲覧のみ、`catalog_only` は書誌のみです。転載条件は別途確認してください。
 
@@ -27,7 +27,7 @@ books.category、era、subjects は種類、分類上の時代、主題です。
 
 work_label と work_period は成立、創作、被写体の年代を表し、item_label と item_period は本版の制作、採拓、撮影の年代を表します。dating_note が判定の根拠です。写真の出版は production.event を参照し、出版年で撮影年を置き換えません。作者の生没年、序跋、所蔵登録、公開の日付だけで作品年を決めません。
 
-1,971組中、作品・被写体の年代があるもの411組、最低1点の資料年代があるもの1,843組、両方あるもの371組、両方未確定のもの88組です。資料6,305点に年代があります。概年、期間、年号も含み、年を確定したとは限りません。
+4,245組中、作品・被写体の年代があるもの737組、最低1点の資料年代があるもの3,231組、両方あるもの619組、両方未確定のもの896組です。資料8,459点に年代があります。概年、期間、年号も含み、年を確定したとは限りません。
 
 ## 照合手順
 
@@ -45,9 +45,9 @@ work_label と work_period は成立、創作、被写体の年代を表し、it
 | spacing | 空白を正規化すると題名が一致 | 1 |
 | redirect | 転送を確認済み | 2 |
 | same_title | 題名は同じで正規URLが異なる | 77 |
-| work_unknown | 作品または被写体の年代未確定 | 1,560 |
-| item_unknown | 少なくとも1点の資料年代が未確定 | 166 |
-| multiple_groups | 一書誌に複数の版の記述グループがある | 152 |
+| work_unknown | 作品または被写体の年代未確定 | 3,508 |
+| item_unknown | 少なくとも1点の資料年代が未確定 | 1,077 |
+| multiple_groups | 一書誌に複数の版の記述グループがある | 406 |
 
 bibliography は書誌単位の集計、review はフラグ付きまたは出典のみの書誌、item_origins は資料と制作記録の結合です。複数の記録があると同じ資料が繰り返されるため、容量と点数は items から集計します。
 
@@ -75,4 +75,4 @@ ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 WHEN 'sup
 
 `books.topics` · `books.custodians` · `books.custody_history` (JSON · date, text) · `books.custody_note` · `books.source_url` · `books.reference_url`
 
-題名と出典の索引語に基づく 20 主題は重複可能です。1,971 件中 1,323 件で少なくとも一つの現所蔵機関を特定し、648 件は未詳です。36 件に 71 件の来歴を記録しました。複数の機関は別の伝本を含み、移管順を示しません。空の配列は来歴未確認を示します。成立・公開日は収蔵日と区別します。
+題名と出典の索引語に基づく 20 主題は重複可能です。4,245 件中 3,166 件で少なくとも一つの現所蔵機関を特定し、1,079 件は未詳です。36 件に 71 件の来歴を記録しました。複数の機関は別の伝本を含み、移管順を示しません。空の配列は来歴未確認を示します。成立・公開日は収蔵日と区別します。
