@@ -14,6 +14,25 @@
 
 Les droits d’accès concernent le site de lecture. Les fiches incluent les éditions retirées. Les 44 notices Shuge sans correspondance sont hors total. Aucun original, aucune image ni aucun chemin de stockage ne sont fournis.
 
+<!-- catalog:categories -->
+
+## Totaux et ajouts par catégorie
+
+Les ajouts cumulés au catalogue initial de Shuge figurent entre parenthèses. Un fichier ajouté à un titre existant augmente uniquement le nombre de fichiers. Les notices communes figurent dans chaque catégorie et une seule fois dans le total.
+
+| Catégorie | Titres | Fiches de fichiers | Titres lisibles | Fichiers consultables |
+| --- | ---: | ---: | ---: | ---: |
+| Livres anciens | 2,310 (+1,110) | 3,985 (+1,344) | 2,170 (+970) | 3,981 (+1,342) |
+| Manuscrits | 204 (+154) | 486 (+141) | 183 (+133) | 486 (+141) |
+| Peintures | 1,336 (+899) | 3,641 (+1,302) | 1,258 (+821) | 3,636 (+1,301) |
+| Calligraphies | 231 (+88) | 329 (+99) | 220 (+77) | 329 (+99) |
+| Estampages | 210 (+159) | 2,262 (+1,505) | 202 (+151) | 2,262 (+1,505) |
+| Cartes | 122 (+108) | 431 (+135) | 117 (+103) | 431 (+135) |
+| Photographies | 117 (+29) | 722 (+350) | 107 (+19) | 722 (+350) |
+| **Total du site** | **4,518 (+2,547)** | **11,822 (+4,875)** | **4,245 (+2,274)** | **11,813 (+4,872)** |
+
+<!-- /catalog:categories -->
+
 À partir d’une notice, comparez les dates et pays de production des éditions, consultez les sources et ouvrez les exemplaires numérisés. Le catalogue réunit les notices publiques des deux sites de Shuge sur les livres anciens, manuscrits, peintures, calligraphies, estampages, cartes et photographies.
 
 [Collection actuelle de Shuge](https://www.shuge.org/collections/) · [Ancien catalogue de Shuge](https://old.shuge.org/ebooks/) · [Lire sur YoyoPop](https://culture.yoyopop.net/guji/shuge/) · [Dictionnaire et contrôles](DATA.md) · [Licence des données](RIGHTS.md)

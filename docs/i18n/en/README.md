@@ -14,6 +14,25 @@
 
 Access labels describe the reading site. Item counts include withdrawn editions. The 44 additional Shuge listings without a match are outside the site total. No originals, images or storage locations are included.
 
+<!-- catalog:categories -->
+
+## Totals and additions by category
+
+Parentheses show cumulative additions to the original Shuge catalogue. New items for an existing title increase only the item count. Each category includes shared records. Site totals count each record once.
+
+| Category | Titles | Item records | Readable titles | Readable items |
+| --- | ---: | ---: | ---: | ---: |
+| Rare books | 2,310 (+1,110) | 3,985 (+1,344) | 2,170 (+970) | 3,981 (+1,342) |
+| Manuscripts | 204 (+154) | 486 (+141) | 183 (+133) | 486 (+141) |
+| Paintings | 1,336 (+899) | 3,641 (+1,302) | 1,258 (+821) | 3,636 (+1,301) |
+| Calligraphy | 231 (+88) | 329 (+99) | 220 (+77) | 329 (+99) |
+| Rubbings | 210 (+159) | 2,262 (+1,505) | 202 (+151) | 2,262 (+1,505) |
+| Maps | 122 (+108) | 431 (+135) | 117 (+103) | 431 (+135) |
+| Photographs | 117 (+29) | 722 (+350) | 107 (+19) | 722 (+350) |
+| **Site total** | **4,518 (+2,547)** | **11,822 (+4,875)** | **4,245 (+2,274)** | **11,813 (+4,872)** |
+
+<!-- /catalog:categories -->
+
 Start with a catalogue record to compare when and where different editions were produced, examine the evidence and open the digital copies. The catalogue draws on both Shuge sites and covers rare books, manuscripts, paintings, calligraphy, rubbings, maps and photographs.
 
 [Current Shuge collection](https://www.shuge.org/collections/) · [Earlier Shuge catalogue](https://old.shuge.org/ebooks/) · [Read on YoyoPop](https://culture.yoyopop.net/guji/shuge/) · [Data dictionary and checks](DATA.md) · [Data licence](RIGHTS.md)
