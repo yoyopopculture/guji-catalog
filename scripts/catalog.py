@@ -85,7 +85,7 @@ def insert(db, table, row):
             )
             require(
                 row.get("reader_url")
-                == (READER + row["id"] if row["status"] == "matched" else None),
+                == (READER + row["id"] if row["status"] == "matched" and row["access"] != "catalog_only" else None),
                 "reader mismatch",
             )
     if table == "listings":

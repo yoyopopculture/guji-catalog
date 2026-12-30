@@ -27,7 +27,7 @@ books.category、era、subjects 為類型、分類分期和主題。新版依標
 
 work_label、work_period 描述成書、創作或所攝對象的年代。item_label、item_period 描述本版製作、拓印或拍攝年代。dating_note 記錄判讀依據。影像的出版年見 production.event，不以出版年替代拍攝年。不要把作者生卒、序跋、館藏登記或上網日期直接當成作品年。
 
-4,245 套中，737 套可列作品或對象分期，3,231 套至少一件可列本件年代，兩者兼有 619 套，兩欄均待考 896 套。共有 8,459 件原件可列本件分期。「可列分期」涵蓋約年、時段及年號，不代表精確年份。
+4,244 套中，737 套可列作品或對象分期，3,230 套至少一件可列本件年代，兩者兼有 619 套，兩欄均待考 896 套。共有 8,461 件原件可列本件分期。「可列分期」涵蓋約年、時段及年號，不代表精確年份。
 
 ## 對照方式
 
@@ -45,7 +45,7 @@ work_label、work_period 描述成書、創作或所攝對象的年代。item_la
 | spacing | 正規化空白後題名一致 | 1 |
 | redirect | 確認轉址 | 2 |
 | same_title | 同題名但規範網址不同 | 77 |
-| work_unknown | 作品或對象年代待考 | 3,508 |
+| work_unknown | 作品或對象年代待考 | 3,507 |
 | item_unknown | 至少一件本件年代待考 | 1,077 |
 | multiple_groups | 同一書目有多組版本著錄 | 406 |
 
@@ -75,4 +75,4 @@ ORDER BY CASE review_batch WHEN 'initial' THEN 1 WHEN 'catalog' THEN 2 WHEN 'sup
 
 `books.topics` · `books.custodians` · `books.custody_history` (JSON · date, text) · `books.custody_note` · `books.source_url` · `books.reference_url`
 
-內容主題依題名和來源關鍵詞整理，20 個主題可交叉統計。4,245 套中 3,166 套至少有一家可辨的現藏機構，1,079 套待考。36 套有 71 條遞藏事件。並列機構可能各藏不同版本，不代表先後轉藏。空陣列表示暫無可靠事件。成書和開放日期不算入藏時間。
+內容主題依題名和來源關鍵詞整理，20 個主題可交叉統計。4,244 套中 3,165 套至少有一家可辨的現藏機構，1,079 套待考。36 套有 71 條遞藏事件。並列機構可能各藏不同版本，不代表先後轉藏。空陣列表示暫無可靠事件。成書和開放日期不算入藏時間。

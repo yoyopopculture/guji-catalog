@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 import tempfile
 
-from catalog import ROOT, TABLES, build, require, safe, totals
+from catalog import READER, ROOT, TABLES, build, require, safe, totals
 
 KINDS = ("古籍", "稿鈔本", "繪畫", "書法", "碑拓", "輿圖", "影像")
 METRICS = ("catalogued", "readable", "files", "remaining")
@@ -65,8 +65,11 @@ def load_site(raw):
         require(isinstance(book["files"], list) and book["access"] in ACCESS | {"mixed"}, "book access")
         source = book["source"]
         require(source in ("shuge", "compiled", "reference"), "book source")
-        require((source == "reference") == (book["access"] == "catalog_only"), "reference access")
+        # A matched Shuge book keeps its provenance when its last item is held.
+        if source != "shuge":
+            require((source == "reference") == (book["access"] == "catalog_only"), "reference access")
         require(book["files"] or source == "reference", "empty book")
+        available = set()
         for item in book["files"]:
             require(set(item) == {"id", "item_period", "access", "rights_note", "origins", "source", "format", "bytes"}, "item fields")
             safe({k: v for k, v in item.items() if k != "origins"})
@@ -84,7 +87,9 @@ def load_site(raw):
                 safe(origin)
                 require(all(isinstance(v, str) for v in origin.values()), "origin text")
             if item["access"] != "catalog_only":
-                require(book["access"] in ("mixed", item["access"]), "book and item access conflict")
+                available.add(item["access"])
+        access = "mixed" if len(available) > 1 else next(iter(available), "catalog_only")
+        require(book["access"] == access, "book and item access conflict")
     books = site["books"]
     totals = site["totals"]
     files = [item for b in books for item in b["files"]]
@@ -152,6 +157,10 @@ def project(books, items, site):
             groups[item["group_id"]][origins].append(item)
         if book["source"] == "shuge":
             row["description"] = summary(row, readable)
+            if readable:
+                row["reader_url"] = READER + key
+            else:
+                row.pop("reader_url", None)
         for group, partitions in groups.items():
             for origins, part in partitions.items():
                 gid = group

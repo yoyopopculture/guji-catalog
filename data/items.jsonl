@@ -2844,7 +2844,7 @@
 {"id":"6a7a7ff30fbf89f0","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":35825146,"item_period":"約1949至1988年","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"6a9c7bb609a471ca","book_id":"04840afffb9f48e3","group_id":"3b2835ab84a7b458","format":"jpeg","bytes":10451225,"item_period":"約1949至1988年","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"6a9e5b2dd0058fd3","book_id":"706b0ac0a90e575c","group_id":"b8946ec663aa0684","format":"pdf","bytes":1295860205,"item_period":"清乾隆二十八年","review_batch":"initial","access":"download","rights_note":""}
-{"id":"6aa465618cd52457","book_id":"c9afe7e373c7fea7","group_id":"86b6f342c173cd4e","format":"pdf","bytes":1771523647,"item_period":"元代","review_batch":"catalog","access":"download","rights_note":""}
+{"id":"6aa465618cd52457","book_id":"c9afe7e373c7fea7","group_id":"86b6f342c173cd4e","format":"pdf","bytes":1771523647,"item_period":"元代","review_batch":"catalog","access":"catalog_only","rights_note":"晉杜預撰，唐陸德明釋文。元相臺岳氏荊溪家塾刊本，卷十九至二十配明刻本。上下二件同出中華古籍智慧化服務平台，館方禁止公開轉載，請至館方閱覽。"}
 {"id":"6aaa78777a75c762","book_id":"340f197c65496e6f","group_id":"b24fdd2ffdb3a157","format":"pdf","bytes":297436734,"item_period":"南宋","review_batch":"catalog","access":"download","rights_note":""}
 {"id":"6aaeafb05e8a72b4","book_id":"455d5d23f5238ab0","group_id":"2d2dd0eb948307b5","format":"jpeg","bytes":10004673,"item_period":"待考","review_batch":"supplement","access":"download","rights_note":""}
 {"id":"6ab195357275678a","book_id":"818703466ea39094","group_id":"68c218d939f22b3d","format":"pdf","bytes":1578949923,"item_period":"清乾隆四年（1739）","review_batch":"initial","access":"download","rights_note":""}
@@ -6981,6 +6981,7 @@
 {"id":"59dee6f9bf133ff0","book_id":"8805be7df4948a77","group_id":"ff182d2206bd0253","format":"jpeg","bytes":8164154,"review_batch":"addition","access":"read_only","rights_note":"歷史原件影印","item_period":"清康熙十三年（1674）"}
 {"id":"3469c7e71295408d","book_id":"8805be7df4948a77","group_id":"93cb004259cae306","format":"jpeg","bytes":7633267,"review_batch":"addition","access":"read_only","rights_note":"歷史原件影印","item_period":"清康熙十三年（1674）"}
 {"id":"ba1233108864254d","book_id":"8805be7df4948a77","group_id":"944b0fb9ef9aa577","format":"jpeg","bytes":6756856,"review_batch":"addition","access":"read_only","rights_note":"歷史原件影印","item_period":"清康熙十三年（1674）"}
+{"id":"724fcc9aac3abe6b","book_id":"3b3587a29da2820c","group_id":"ca72ed8c1ddbeca9","format":"pdf","bytes":1806740287,"review_batch":"addition","access":"read_only","rights_note":"國立故宮博物院藏 · 宋淳熙八年尤袤貴池刊宋遞修本 · 書格整理（shuge.org） · 限非商業教育低解析度閱覽","item_period":"南宋淳熙八年（1181）"}
 {"id":"8bbd90f134213cce","book_id":"d4d3953caf688879","group_id":"a35c6025cdea6060","format":"pdf","bytes":117107352,"review_batch":"addition","access":"read_only","rights_note":"東京國立博物館藏 · 書格整理（shuge.org）","item_period":"江戶時代"}
 {"id":"ae65d86e524b16cb","book_id":"0eb849c647e2c070","group_id":"2e0968f0301e91df","format":"jpeg","bytes":40305087,"review_batch":"addition","access":"read_only","rights_note":"東京國立博物館 · 書格整理（shuge.org） · 僅供非商業研習","item_period":"待考"}
 {"id":"de4cacf542a9834e","book_id":"f909d617c71be6fd","group_id":"d634f48594c34430","format":"jpeg","bytes":1649797,"review_batch":"addition","access":"read_only","rights_note":"Ernst Boerschmann · Baukunst und Landschaft in China · 書格整理（shuge.org）","item_period":"1906至1909年"}
@@ -10024,7 +10025,6 @@
 {"id":"f55502ca61525b0a","book_id":"b151b99efe9f6615","group_id":"df38c97954976d95","format":"pdf","bytes":59509428,"review_batch":"compiled","access":"read_only","rights_note":"","item_period":"清代"}
 {"id":"17399e4217921a65","book_id":"302048a041fe0c1b","group_id":"b96e28353495baa8","format":"pdf","bytes":139186957,"review_batch":"compiled","access":"read_only","rights_note":"","item_period":"清代"}
 {"id":"5e50a6a36d0bda77","book_id":"e60b5c4338bbec68","group_id":"e75f0421767ebe5d","format":"pdf","bytes":174075423,"review_batch":"compiled","access":"read_only","rights_note":"","item_period":"明代"}
-{"id":"a1f4d5d97845bde5","book_id":"733ebc38e8ada93e","group_id":"44330829929b9d16","format":"pdf","bytes":638328511,"review_batch":"compiled","access":"read_only","rights_note":"","item_period":"南宋淳熙七年（1180）"}
 {"id":"92ff7aaad1e5f600","book_id":"290b4b4ff310db80","group_id":"cb05922ee17ddd77","format":"pdf","bytes":403064974,"review_batch":"compiled","access":"read_only","rights_note":"","item_period":"明代"}
 {"id":"52d1fa6c246316fb","book_id":"fa0deabfe569667e","group_id":"a8624f69a5c5ddea","format":"pdf","bytes":522366524,"review_batch":"compiled","access":"read_only","rights_note":"","item_period":"明代"}
 {"id":"7f4867460e793235","book_id":"d3a6b5606969c30e","group_id":"55c45d0c5f424b69","format":"pdf","bytes":463863288,"review_batch":"compiled","access":"read_only","rights_note":"","item_period":"明代"}
@@ -11817,6 +11817,8 @@
 {"id":"343d5c3eda898cc7","book_id":"319655780ffc53fa","group_id":"de5b51c5f8f3e0f8","format":"pdf","bytes":276208354,"review_batch":"compiled","access":"read_only","rights_note":"","item_period":"北宋"}
 {"id":"e798eebcae0e317e","book_id":"c88a243e823023f1","group_id":"136478c98c524c38","format":"pdf","bytes":8097805,"review_batch":"compiled","access":"read_only","rights_note":"","item_period":"待考"}
 {"id":"1a1d892b5580bd32","book_id":"4e8d594b7bc1e733","group_id":"baa8aefdfed21adf","format":"pdf","bytes":14778525,"review_batch":"compiled","access":"read_only","rights_note":"","item_period":"待考"}
+{"id":"bcaae715e68e4dec","book_id":"28fd08e44046cd0c","group_id":"c774d106a2c2c34a","format":"pdf","bytes":448760932,"review_batch":"compiled","access":"read_only","rights_note":"","item_period":"宋代"}
 {"id":"25cbcdffa2d9542a","book_id":"ref-f4a5d0692c623aaf","group_id":"90cbaaaabb011e10","format":"pdf","bytes":807806847,"review_batch":"compiled","access":"catalog_only","rights_note":"靜嘉堂宋元版灰度影像限個人研習，J-DAC 不允許向未獲授權者提供複本。","item_period":"南宋"}
 {"id":"7497e49d5cf7efbc","book_id":"ref-bd0a91ba2a0e07a6","group_id":"9c494f0133b7f112","format":"pdf","bytes":23896526,"review_batch":"compiled","access":"catalog_only","rights_note":"同檔圖籤見ハ5 560，館號、刻年仍待確證。早稻田大學圖書館網站刊圖須先申請，學術連結不含自行供圖。","item_period":"宋代"}
 {"id":"710ad2ea4a411431","book_id":"ref-d93f38c110eb5ed6","group_id":"9fe054254ec076c1","format":"pdf","bytes":12194278,"review_batch":"compiled","access":"catalog_only","rights_note":"F1911.505a-h 館頁標示使用條件，未確認第三方網站整件供閱許可。","item_period":"待考"}
+{"id":"a1f4d5d97845bde5","book_id":"ref-733ebc38e8ada93e","group_id":"6c9a72fe9f2aca8d","format":"pdf","bytes":638328511,"review_batch":"compiled","access":"catalog_only","rights_note":"十八卷，晉郭璞注，宋淳熙七年池陽郡齋刊本。原供閱檔已被替換，新影像依中華古籍智慧化服務平台聲明僅引導至館方閱覽。","item_period":"南宋淳熙七年（1180）"}

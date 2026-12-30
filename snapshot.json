@@ -1,23 +1,23 @@
 {
-  "version": "2026.12.28.9",
+  "version": "2026.12.28.10",
   "as_of": "2026-12-28",
   "counts": {
-    "books": 4562,
+    "books": 4563,
     "listings": 2246,
-    "production": 7090,
-    "items": 11822,
+    "production": 7092,
+    "items": 11824,
     "matched": 1971,
-    "catalogued": 4518,
+    "catalogued": 4519,
     "compiled": 2274,
-    "reference": 273,
+    "reference": 274,
     "source_only": 44,
-    "readable_books": 4245,
+    "readable_books": 4244,
     "readable_items": 11813,
-    "groups": 7085,
-    "bytes": 3119558599235,
+    "groups": 7087,
+    "bytes": 3121814100454,
     "work_dated": 737,
-    "items_dated": 8459,
-    "books_with_dated_items": 3233,
+    "items_dated": 8461,
+    "books_with_dated_items": 3234,
     "new_records": 774,
     "old_records": 1464
   },
@@ -28,13 +28,13 @@
   ],
   "data_license": "CC-BY-4.0",
   "sha256": {
-    "books": "218b8aebaabc76669ac827c43be4bdbc9c59c064e2dc4bd428f1417e7c0ccd4f",
+    "books": "512e298e7c3a09192c26e6c9e60177ea7b38f44801b12d1e049aecc832657ed7",
     "listings": "630a3785804098eda3483ae4fdbb9af58de8a1067da236b8b59dc6616a7b9c9f",
-    "production": "17fca366f6fed69c31808cfae3e8fe7853a9b2b5746d615c16d95406431ac6e1",
-    "items": "30d81dc6967d0cdfa48ca8aaa1b68e1d65e1b4669cb4acb332c56e4137220326",
-    "site": "1debd9cd9343430507a63e20402d33afef9f1bb96429b0780509c15692e117af"
+    "production": "7b5fb80ea8d2314c214e6d8428d39f04d3df5c9b7515d4c37bb49f552c08dda9",
+    "items": "1b4b0e696a2ead5fb734610a9543eadecdaf0cccfb9e3bd7a822310370f8663d",
+    "site": "5af604c8ba670ac902b4147461259ffae4da5016363db43b6023912196f3ef6a"
   },
-  "revised": "2026-12-29",
+  "revised": "2026-12-30",
   "coverage": {
     "inventory_files": 13490,
     "batches": {
@@ -46,24 +46,24 @@
       "versions": 86,
       "attachments": 16,
       "holdings": 31,
-      "addition": 521,
-      "compiled": 4354
+      "addition": 522,
+      "compiled": 4355
     },
     "totals": {
-      "catalogued": 4518,
+      "catalogued": 4519,
       "filed": 1087,
       "files": 11813,
-      "readable": 4245,
-      "remaining": 572,
+      "readable": 4244,
+      "remaining": 575,
       "scanned": 13490,
-      "system": 18
+      "system": 15
     },
     "kinds": {
       "古籍": {
-        "catalogued": 2310,
+        "catalogued": 2311,
         "files": 3981,
-        "readable": 2170,
-        "remaining": 193
+        "readable": 2169,
+        "remaining": 196
       },
       "影像": {
         "catalogued": 117,
@@ -110,6 +110,6 @@
     "changed": [],
     "missing": []
   },
-  "site_version": "fc3a9235090dd64c796c7f4938aa1e46195225490db1f05d93d105bc5be18ec3",
+  "site_version": "395d1ca1e5c6bc51d51637a28fa55580252ba15852649a459e13cea15aca4cd0",
   "nas_check_scope": "shuge"
 }

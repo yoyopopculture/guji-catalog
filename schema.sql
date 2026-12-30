@@ -14,7 +14,8 @@ CREATE TABLE books(
  CHECK((status='compiled' AND access='read_only' AND item_count>0 AND source_url IS NULL AND reader_url IS NULL)
     OR (status='reference' AND access='catalog_only' AND source_url IS NULL AND reader_url IS NULL)
     OR (status='source_only' AND access='catalog_only' AND item_count=0 AND reader_url IS NULL)
-    OR (status='matched' AND topics IS NOT NULL AND custodians IS NOT NULL AND custody_history IS NOT NULL AND item_count>0 AND reader_url IS NOT NULL AND work_period IS NOT NULL
+    OR (status='matched' AND topics IS NOT NULL AND custodians IS NOT NULL AND custody_history IS NOT NULL AND item_count>0 AND work_period IS NOT NULL
+        AND (reader_url IS NULL)=(access='catalog_only')
         AND item_period IS NOT NULL AND category IS NOT NULL))
 );
 CREATE TABLE listings(

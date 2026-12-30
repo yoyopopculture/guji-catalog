@@ -1879,7 +1879,6 @@
 {"group_id":"441e847f2f63d2f1","book_id":"88688add47f40d2f","sequence":1,"scope":"domestic","country":"中國","period":"1926年","evidence":"英文冊，上海土山灣印書館分卷著錄，按原件所錄卷次及刊期分列。"}
 {"group_id":"442f2de484865f49","book_id":"d26299436b523de9","sequence":1,"scope":"unknown"}
 {"group_id":"44317a41847ca704","book_id":"0e40303d94237728","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"版本著錄 · 清光緒二十七年浙江書局重刊本"}
-{"group_id":"44330829929b9d16","book_id":"733ebc38e8ada93e","sequence":1,"scope":"domestic","country":"中國","period":"南宋淳熙七年（1180）","evidence":"本件著錄「宋淳熙七年池陽郡齋刊本」。"}
 {"group_id":"443bd70d574a8cef","book_id":"0d2e7b87c61118d0","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"版本著錄 · 明末種德堂刊本"}
 {"group_id":"4441a62cb422f553","book_id":"4c8ef0abb2272fd5","sequence":1,"scope":"domestic","country":"中國","period":"清乾隆時期","evidence":"書格版本著錄「清乾隆時期蔣氏紅雪樓刊本」。"}
 {"group_id":"4442c70f6205a732","book_id":"4b17ef983024c871","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"本件著錄「清朱格抄本」。"}
@@ -2945,6 +2944,7 @@
 {"group_id":"6c7f39d5b305d036","book_id":"422c1d86fc928efc","sequence":1,"scope":"unknown"}
 {"group_id":"6c8158d35d35ee1f","book_id":"5eac9f13e1755d33","sequence":1,"scope":"domestic","country":"中國","period":"明萬曆三十年","evidence":"原件著錄「明萬曆三十年沈儆炌延津刊本」。"}
 {"group_id":"6c86bdd35b1d126f","book_id":"0765318e0b446c5e","sequence":1,"scope":"unknown"}
+{"group_id":"6c9a72fe9f2aca8d","book_id":"ref-733ebc38e8ada93e","sequence":1,"scope":"domestic","country":"中國","period":"南宋淳熙七年（1180）","evidence":"本件著錄「宋淳熙七年池陽郡齋刊本」。"}
 {"group_id":"6ca0898c9d5f8176","book_id":"8daaf14ca559e16c","sequence":1,"scope":"unknown"}
 {"group_id":"6ca68f33844d04e7","book_id":"fa2d2e9101be72fe","sequence":1,"scope":"unknown"}
 {"group_id":"6cb2c54b7f872f3f","book_id":"0930b4152c5de7a4","sequence":1,"scope":"unknown"}
@@ -5462,6 +5462,7 @@
 {"group_id":"c764bf47f95a93c8","book_id":"45d3028cfaadd228","sequence":1,"scope":"unknown"}
 {"group_id":"c766165dee210f7e","book_id":"72ac69d702b7486e","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"版本著錄 · 明末清初書林楊素卿刊本"}
 {"group_id":"c76a39aca014244c","book_id":"de10e73517677e13","sequence":1,"scope":"domestic","country":"中國","period":"明代","evidence":"書格版本著錄「明代」。"}
+{"group_id":"c774d106a2c2c34a","book_id":"28fd08e44046cd0c","sequence":1,"scope":"domestic","country":"中國","period":"宋代","evidence":"據蘇州圖書館藏本著錄為宋刻本，補葉為後出影刻。"}
 {"group_id":"c7766fe71419d854","book_id":"4916185f59a9f041","sequence":1,"scope":"unknown"}
 {"group_id":"c7797630b18cbf03","book_id":"f909d617c71be6fd","sequence":1,"scope":"unknown"}
 {"group_id":"c781da9a156b8e3d","book_id":"9af56ae78f069c96","sequence":1,"scope":"domestic","country":"中國","period":"清代","evidence":"原件著錄，本幅紙本分期。"}
@@ -5548,6 +5549,7 @@
 {"group_id":"ca36ac6b358f3dee","book_id":"fd458d5035ddfb48","sequence":1,"scope":"domestic","country":"中國","period":"南宋","evidence":"書格版本著錄「南宋時期刊刻」。"}
 {"group_id":"ca43d570d495880e","book_id":"1ed841ffcdd233bf","sequence":1,"scope":"unknown"}
 {"group_id":"ca544ae0fcd1e2db","book_id":"654c56190bdd9a9e","sequence":1,"scope":"domestic","country":"中國","period":"清乾隆八年（重刊）","evidence":"據原件著錄及書格版本說明，製作時間為清乾隆八年（重刊）。"}
+{"group_id":"ca72ed8c1ddbeca9","book_id":"3b3587a29da2820c","sequence":1,"scope":"domestic","country":"中國","period":"南宋淳熙八年（1181）","evidence":"梁蕭統編，唐李善注，六十卷，尤袤貴池刊宋遞修本。"}
 {"group_id":"ca7c2e6a9fb63791","book_id":"86ce7e334bb0d29c","sequence":1,"scope":"unknown"}
 {"group_id":"ca7e8efc8285a185","book_id":"02b974ce36259a45","sequence":1,"scope":"domestic","country":"中國","period":"清道光21年","evidence":"原件著錄「清道光21年刊本」。"}
 {"group_id":"ca814f727ddc0311","book_id":"455bbb9889d83bc9","sequence":1,"scope":"domestic","country":"中國","period":"明萬曆時期","evidence":"書格版本著錄「明萬曆時期潭邑劉龍田刊本」。"}

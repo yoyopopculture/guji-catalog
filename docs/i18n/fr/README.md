@@ -10,7 +10,7 @@
 
 | Titres | Lisibles | Catalogués localement et lisibles | Notices seules | Fiches de fichiers | Consultables | Fonds local | Ajouts à Shuge | Retirés |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 4,518 | 4,245 | 2,274 | 273 | 11,822 | 11,813 | 4,354 | 521 | 9 |
+| 4,519 | 4,244 | 2,274 | 275 | 11,824 | 11,813 | 4,355 | 522 | 11 |
 
 Les droits d’accès concernent le site de lecture. Les fiches incluent les éditions retirées. Les 44 notices Shuge sans correspondance sont hors total. Aucun original, aucune image ni aucun chemin de stockage ne sont fournis.
 
@@ -22,14 +22,14 @@ Les ajouts cumulés au catalogue initial de Shuge figurent entre parenthèses. U
 
 | Catégorie | Titres | Fiches de fichiers | Titres lisibles | Fichiers consultables |
 | --- | ---: | ---: | ---: | ---: |
-| Livres anciens | 2,310 (+1,110) | 3,985 (+1,344) | 2,170 (+970) | 3,981 (+1,342) |
+| Livres anciens | 2,311 (+1,111) | 3,987 (+1,346) | 2,169 (+970) | 3,981 (+1,343) |
 | Manuscrits | 204 (+154) | 486 (+141) | 183 (+133) | 486 (+141) |
 | Peintures | 1,336 (+899) | 3,641 (+1,302) | 1,258 (+821) | 3,636 (+1,301) |
 | Calligraphies | 231 (+88) | 329 (+99) | 220 (+77) | 329 (+99) |
 | Estampages | 210 (+159) | 2,262 (+1,505) | 202 (+151) | 2,262 (+1,505) |
 | Cartes | 122 (+108) | 431 (+135) | 117 (+103) | 431 (+135) |
 | Photographies | 117 (+29) | 722 (+350) | 107 (+19) | 722 (+350) |
-| **Total du site** | **4,518 (+2,547)** | **11,822 (+4,875)** | **4,245 (+2,274)** | **11,813 (+4,872)** |
+| **Total du site** | **4,519 (+2,548)** | **11,824 (+4,877)** | **4,244 (+2,274)** | **11,813 (+4,873)** |
 
 <!-- /catalog:categories -->
 
@@ -114,7 +114,7 @@ Sur 229 fichiers vérifiés, 96 rejoignent cinq notices. Pour 133 autres, l’é
 
 [Library of Congress · 2021668851](https://www.loc.gov/item/2021668851/) · [Cleveland Museum of Art · 1977.5 · CC0](https://www.clevelandart.org/art/1977.5) · [国立公文書館 · 二次利用](https://www.digital.archives.go.jp/secondary-use)
 
-Les 20 thèmes issus des titres et des mots-clés peuvent se recouper. Sur 4 245 notices, 3 166 identifient au moins une institution de conservation actuelle et 1,079 restent à préciser. Nous avons relevé 71 événements de provenance pour 36 notices. Les institutions peuvent détenir des exemplaires distincts. Leur ordre ne suppose aucun transfert. Un tableau vide indique une provenance sans événement vérifié. Les dates de création et de diffusion sont distinctes des dates d’acquisition.
+Les 20 thèmes issus des titres et des mots-clés peuvent se recouper. Sur 4 244 notices, 3 165 identifient au moins une institution de conservation actuelle et 1,079 restent à préciser. Nous avons relevé 71 événements de provenance pour 36 notices. Les institutions peuvent détenir des exemplaires distincts. Leur ordre ne suppose aucun transfert. Un tableau vide indique une provenance sans événement vérifié. Les dates de création et de diffusion sont distinctes des dates d’acquisition.
 
 ### Cinquième vérification des éditions
 

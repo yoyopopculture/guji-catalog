@@ -159,6 +159,31 @@ class TestCatalogue(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "remaining total"):
             sync.check_stats(site["totals"], site["kinds"])
 
+    def test_last_matched_item_hold_and_reinstatement(self):
+        site = json.loads((c.ROOT / "data/site.json").read_bytes())
+        b = next(r for r in site["books"] if r["source"] == "shuge"
+                 and len(r["files"]) == 1 and r["access"] == "download")
+        original = next(r for r in map(json.loads, (c.ROOT / "data/books.jsonl").read_text().splitlines())
+                        if r["id"] == b["id"])
+        item = next(r for r in map(json.loads, (c.ROOT / "data/items.jsonl").read_text().splitlines())
+                    if r["book_id"] == b["id"])
+        source_url = original["source_url"]
+        b["files"][0]["access"] = "catalog_only"
+        site.pop("version")
+        raw = json.dumps(site, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+        site["version"] = hashlib.sha256(raw.encode()).hexdigest()
+        with self.assertRaisesRegex(ValueError, "book and item access conflict"):
+            sync.load_site(sync.encode(site))
+        for access in ("catalog_only", "download"):
+            b["access"] = b["files"][0]["access"] = access
+            projected = sync.project([original], [item], {"books": [b]})
+            row = projected["books"][0]
+            self.assertEqual((row["id"], row["status"], row["source_url"], row["item_count"]),
+                             (b["id"], "matched", source_url, 1))
+            self.assertEqual(row.get("reader_url"), None if access == "catalog_only" else c.READER + b["id"])
+            self.assertEqual(projected["items"][0]["access"], access)
+            self.assertEqual("其中現可閱 0 件。" in row["description"], access == "catalog_only")
+
     def test_source_boundary(self):
         first = next(b for b in json.loads((c.ROOT / "data/site.json").read_bytes())["books"]
                      if b["source"] == "shuge")

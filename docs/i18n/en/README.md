@@ -10,7 +10,7 @@
 
 | Titles | Readable titles | Locally catalogued, readable | Catalogue only | Item records | Readable items | Local items | Additions to Shuge titles | Withdrawn items |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 4,518 | 4,245 | 2,274 | 273 | 11,822 | 11,813 | 4,354 | 521 | 9 |
+| 4,519 | 4,244 | 2,274 | 275 | 11,824 | 11,813 | 4,355 | 522 | 11 |
 
 Access labels describe the reading site. Item counts include withdrawn editions. The 44 additional Shuge listings without a match are outside the site total. No originals, images or storage locations are included.
 
@@ -22,14 +22,14 @@ Parentheses show cumulative additions to the original Shuge catalogue. New items
 
 | Category | Titles | Item records | Readable titles | Readable items |
 | --- | ---: | ---: | ---: | ---: |
-| Rare books | 2,310 (+1,110) | 3,985 (+1,344) | 2,170 (+970) | 3,981 (+1,342) |
+| Rare books | 2,311 (+1,111) | 3,987 (+1,346) | 2,169 (+970) | 3,981 (+1,343) |
 | Manuscripts | 204 (+154) | 486 (+141) | 183 (+133) | 486 (+141) |
 | Paintings | 1,336 (+899) | 3,641 (+1,302) | 1,258 (+821) | 3,636 (+1,301) |
 | Calligraphy | 231 (+88) | 329 (+99) | 220 (+77) | 329 (+99) |
 | Rubbings | 210 (+159) | 2,262 (+1,505) | 202 (+151) | 2,262 (+1,505) |
 | Maps | 122 (+108) | 431 (+135) | 117 (+103) | 431 (+135) |
 | Photographs | 117 (+29) | 722 (+350) | 107 (+19) | 722 (+350) |
-| **Site total** | **4,518 (+2,547)** | **11,822 (+4,875)** | **4,245 (+2,274)** | **11,813 (+4,872)** |
+| **Site total** | **4,519 (+2,548)** | **11,824 (+4,877)** | **4,244 (+2,274)** | **11,813 (+4,873)** |
 
 <!-- /catalog:categories -->
 
@@ -114,7 +114,7 @@ Of 229 files checked individually, 96 join five existing records. For 133, the e
 
 [Library of Congress · 2021668851](https://www.loc.gov/item/2021668851/) · [Cleveland Museum of Art · 1977.5 · CC0](https://www.clevelandart.org/art/1977.5) · [国立公文書館 · 二次利用](https://www.digital.archives.go.jp/secondary-use)
 
-The 20 overlapping topics derive from titles and source keywords. Of 4,245 records, 3,166 identify at least one current holder and 1,079 are unresolved. There are 71 documented custody events for 36 records. Institutions may hold separate copies. Their order does not imply transfers. An empty array means no verified event. Creation and publication dates are distinct from acquisition dates.
+The 20 overlapping topics derive from titles and source keywords. Of 4,244 records, 3,165 identify at least one current holder and 1,079 are unresolved. There are 71 documented custody events for 36 records. Institutions may hold separate copies. Their order does not imply transfers. An empty array means no verified event. Creation and publication dates are distinct from acquisition dates.
 
 ### Fifth review of editions
 
